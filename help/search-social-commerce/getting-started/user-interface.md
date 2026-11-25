@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: d7f8cc382d053cc8acc5a81acf01c2058d4b1161
+source-git-commit: 45feac9171ac5cffc301e3a24ba487c1d73ed027
 workflow-type: tm+mt
 source-wordcount: '1327'
 ht-degree: 0%
@@ -29,11 +29,11 @@ ht-degree: 0%
 
 *Beta機能*
 
-![&#x200B; ユーザーインターフェイス &#x200B;](/help/search-social-commerce/assets/ui-new.png " ユーザーインターフェイス ")
+![ ユーザーインターフェイス ](/help/search-social-commerce/assets/ui-new.png " ユーザーインターフェイス ")
 
 各ページには、メインメニューと、その他のタスクおよび情報ベースのメニューが含まれています。
 
-ご利用の[製品プロファイル &#x200B;](/help/search-social-commerce/user-administration.md#default-product-profiles)によって、各ビュー内で利用可能な機能を含め、利用可能なオプションが決まります。
+ご利用の[製品プロファイル ](/help/search-social-commerce/user-administration.md#default-product-profiles)によって、各ビュー内で利用可能な機能を含め、利用可能なオプションが決まります。
 
 ## メインメニュー
 
@@ -119,7 +119,7 @@ ht-degree: 0%
 
   * **[!UICONTROL Extensions]** コールアウト拡張機能、サイトリンク拡張機能、および広告拡張機能とアカウントエンティティの関連付けを一覧表示および管理します。
 
-  * **[!UICONTROL Products]**&#x200B;既存のマーチャント センターのアカウントと製品の読み取り専用ビューを開きます。 マーチャント センターのアカウントを追加するには、従来の[!UICONTROL Campaigns] > [!UICONTROL Products] ビューを使用します。 [[!UICONTROL Switch to Old UI] ボタン &#x200B;](/help/search-social-commerce/getting-started/ui-switch.md)をクリックして、従来のユーザーインターフェイスに戻ります。
+  * **[!UICONTROL Products]**&#x200B;既存のマーチャント センターのアカウントと製品の読み取り専用ビューを開きます。 マーチャント センターのアカウントを追加するには、従来の[!UICONTROL Campaigns] > [!UICONTROL Products] ビューを使用します。 [[!UICONTROL Switch to Old UI] ボタン ](/help/search-social-commerce/getting-started/ui-switch.md)をクリックして、従来のユーザーインターフェイスに戻ります。
 
 <!--
  What's happening to these?
@@ -151,13 +151,13 @@ Tools > Admin > Data Source Setup
 
 * アクセスできるCX Enterprise組織の選択可能なリスト。
 
-* ![&#x200B; ヘルプセンター](/help/search-social-commerce/assets/help-main-menu.png " ヘルプセンター") ドキュメントやその他の情報へのリンクが含まれたヘルプメニュー。
+* ![ ヘルプセンター](/help/search-social-commerce/assets/help-main-menu.png " ヘルプセンター") ドキュメントやその他の情報へのリンクが含まれたヘルプメニュー。
 
 * ![通知](/help/search-social-commerce/assets/notifications-aec.png "通知") CX Enterpriseからのリクエスト、通知、通知を一覧表示するパネル。
 
-* ![&#x200B; アプリ &#x200B;](/help/search-social-commerce/assets/apps.png " アプリ ")切り替え可能なAdobe CX Enterprise ソリューションとサービスの一覧。
+* ![ アプリ ](/help/search-social-commerce/assets/apps.png " アプリ ")切り替え可能なAdobe CX Enterprise ソリューションとサービスの一覧。
 
-* ![&#x200B; アカウント &#x200B;](/help/search-social-commerce/assets/account.png " アカウント ")設定を変更してログアウトできる、CX Enterprise アカウントのプロファイルに関する情報。
+* ![ アカウント ](/help/search-social-commerce/assets/account.png " アカウント ")設定を変更してログアウトできる、CX Enterprise アカウントのプロファイルに関する情報。
 
 ### 2行目：その他の検索、ソーシャル、Commerce メニュー
 
@@ -167,23 +167,23 @@ Tools > Admin > Data Source Setup
 
 * ![古いUIに切り替え](/help/search-social-commerce/assets/switch-to-old-ui.png "古いUIに切り替え")新しいタブまたはウィンドウでレガシーユーザーインターフェイスを開きます。
 
-* ![&#x200B; カスタムアラート &#x200B;](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ") パネルでカスタムアラートを作成または表示できます。
+* ![ カスタムアラート ](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ") パネルでカスタムアラートを作成または表示できます。
 
-* ![&#x200B; グローバル同期ステータス &#x200B;](/help/search-social-commerce/assets/global-sync-status.png " グローバル同期ステータス ") <!--what kind -->件の一括操作ジョブのリストを開きます。
+* ![ グローバル同期ステータス ](/help/search-social-commerce/assets/global-sync-status.png " グローバル同期ステータス ") <!--what kind -->件の一括操作ジョブのリストを開きます。
 
 * ![通知](/help/search-social-commerce/assets/notifications.png "通知")検索、ソーシャル、Commerceの通知を一覧表示するパネルを開きます。 リストのフィルター、通知設定の編集、または[!UICONTROL Notification Center].mを開くことができます
 
 ## レガシーユーザーインターフェイス
 
-![&#x200B; ユーザーインターフェイス &#x200B;](/help/search-social-commerce/assets/ui.png " ユーザーインターフェイス ")
+![ ユーザーインターフェイス ](/help/search-social-commerce/assets/ui.png " ユーザーインターフェイス ")
 
 各ページの上部には、メインメニューやその他のタスクおよび情報ベースのメニューが表示されます。
 
-## メインメニュー
+### メインメニュー
 
 * **[!UICONTROL Search, Social, & Commerce]** \> — Search, Social, &amp; Commerce内の広告ネットワークアカウントを管理します。これには、Search, Social, &amp; Commerceがトラッキングしているが入札していないアカウントも含まれます。
 
-## [!UICONTROL Search] メニュー
+### [!UICONTROL Search] メニュー
 
 [!UICONTROL Search] オプションには、次のサブメニューが含まれます。 役割によって、使用可能なオプションが決まります。
 
@@ -191,7 +191,7 @@ Tools > Admin > Data Source Setup
 
 * **[!UICONTROL Optimization]** – このメニューには、ビジネス目標の管理、ビジネス目標に基づくポートフォリオの管理、ポートフォリオのパフォーマンスの監視、クロスポートフォリオ [!UICONTROL Spend Recommendation Report]の生成、入札制限の管理、[!DNL Google Ads]のコンバージョン値ルールの表示および管理（一部のユーザー）のオプションがあります。
 
-  これらの機能に関する個別のドキュメントは、[!UICONTROL Help] メニュー（![&#x200B; ヘルプメニュー](/help/search-social-commerce/assets/help-main-menu.png " ヘルプメニュー")）から入手できます。
+  これらの機能に関する個別のドキュメントは、[!UICONTROL Help] メニュー（![ ヘルプメニュー](/help/search-social-commerce/assets/help-main-menu.png " ヘルプメニュー")）から入手できます。
 
 * **[!UICONTROL Insights & Reports]** – このメニューには、詳細なインサイトとレポートの生成、スプレッドシート フィードを使用したレポート作成の自動化、アラートの作成と監視、通知設定の設定、広告ネットワークのレコメンデーションの表示、広告主アカウントに対して行われた変更のログの表示などのオプションが含まれます。
 
@@ -199,24 +199,24 @@ Tools > Admin > Data Source Setup
 
 * **[!UICONTROL Admin]** - [!UICONTROL Admin] メニューには、データテーブルおよびレポート内の広告主のコンバージョン指標の表示名を変更するオプション、Adobe Audience Manager アカウントと同期するように設定するオプション、特定の[!DNL Google Analytics] アカウント、プロパティ、ビューの組み合わせのコンバージョン指標を同期するオプションが含まれています。 役割に応じて、広告主アカウント、代理店アカウント、ユーザー役割、ユーザーアカウントを管理できる場合があります。
 
-## その他のタスクおよび情報ベースのメニュー
+### その他のタスクおよび情報ベースのメニュー
 
 * （該当する場合）管理中の広告主の選択可能なリスト。
 
-* ![&#x200B; アラート通知](/help/search-social-commerce/assets/notifications-panel.png " アラート通知")検索、ソーシャル、Commerceの通知を一覧表示するパネル。
+* ![ アラート通知](/help/search-social-commerce/assets/notifications-panel.png " アラート通知")検索、ソーシャル、Commerceの通知を一覧表示するパネル。
 
-  Adobe CX Enterprise[&#128279;](sign-in.md)を通じて ログインすると、このパネルにCX Enterpriseからの通知が表示されます。
+  Adobe CX Enterprise](sign-in.md)を通じて[ ログインすると、このパネルにCX Enterpriseからの通知が表示されます。
 
-* ![&#x200B; ヘルプメニュー](/help/search-social-commerce/assets/help-main-menu.png " ヘルプメニュー") ドキュメントやその他の情報へのリンクが含まれるヘルプメニュー。
+* ![ ヘルプメニュー](/help/search-social-commerce/assets/help-main-menu.png " ヘルプメニュー") ドキュメントやその他の情報へのリンクが含まれるヘルプメニュー。
 
-* ![&#x200B; ソリューションスイッチャー](/help/search-social-commerce/assets/menu-icon.png " ソリューションスイッチャー")切り替え可能なAdobe CX Enterprise ソリューションとサービスの一覧。
+* ![ ソリューションスイッチャー](/help/search-social-commerce/assets/menu-icon.png " ソリューションスイッチャー")切り替え可能なAdobe CX Enterprise ソリューションとサービスの一覧。
 
-* ![&#x200B; ユーザープロファイル &#x200B;](/help/search-social-commerce/assets/user-profile.png " ユーザープロファイル ")あなたのプロファイルへのリンクで、ログアウトできます。
+* ![ ユーザープロファイル ](/help/search-social-commerce/assets/user-profile.png " ユーザープロファイル ")あなたのプロファイルへのリンクで、ログアウトできます。
 
-  Adobe CX Enterprise[&#128279;](sign-in.md)を使用して ログインしている場合は、CX Enterpriseのパスワードと通知設定を含むCX Enterprise プロファイルを編集することもできます。
+  Adobe CX Enterprise](sign-in.md)を使用して[ ログインしている場合は、CX Enterpriseのパスワードと通知設定を含むCX Enterprise プロファイルを編集することもできます。
 
 >[!MORELIKETHIS]
 >
->* [&#x200B; ログイン &#x200B;](sign-in.md)
->* [&#x200B; ログアウト &#x200B;](sign-out.md)
+>* [ ログイン ](sign-in.md)
+>* [ ログアウト ](sign-out.md)
 >* [新しいUIと従来のUIを切り替える](ui-switch.md)
