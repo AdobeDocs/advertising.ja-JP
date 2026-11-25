@@ -9,9 +9,9 @@ product_v2:
 feature_v2:
   - id: 76ac9ff6-5d89-5acb-bc0b-875761bb3320
     internal-label: Search Campaign Management
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
 workflow-type: tm+mt
-source-wordcount: '3141'
+source-wordcount: '3256'
 ht-degree: 0%
 ---
 # （新しいUI） API接続による広告ネットワークアカウントの管理
@@ -67,6 +67,22 @@ ht-degree: 0%
 * [[!UICONTROL Accounts] ビューでのパフォーマンス グラフの表示](#account-performance-graph)
 
 * [[!UICONTROL Accounts] ビューからのデータビューレポートの管理](#account-reports)
+
+## [!DNL Meta Ads] トークンの拡張と有効期限の通知 {#meta-token-expiration}
+
+[!DNL Meta Ads] アカウントの場合、Search, Social, &amp; Commerceは、有効期限が切れる14日前に認証トークンを自動的に拡張しようとします。 拡張機能が成功した場合、アラートは送信されず、ユーザーの操作は必要ありません。
+
+拡張機能が失敗した場合、[!UICONTROL Accounts] ビューにはトークン有効期限の警告が表示され、[!UICONTROL Notification Center]は有効期限の7、5、2、および1日前にアカウントにアクセスできるすべてのユーザーにメール通知を送信します。
+
+各メールには次が含まれます。
+
+* アカウント名とトークンの有効期限までの日数。
+
+* 認証されたユーザーの名前とメールアドレス。これにより、受信者は誰が行動する必要があるのかを把握できます。
+
+* [への直接リンクは、アカウントを再認証します](#reauthenticate)。
+
+* トークンの有効期限が切れると機能が停止します。
 
 ## 広告ネットワークアカウントの詳細の作成 {#create-account}
 

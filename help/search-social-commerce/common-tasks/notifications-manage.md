@@ -8,9 +8,9 @@ product_v2:
 feature_v2:
   - id: 4a019b9f-6dd0-5c07-a60f-b60f67fd80d0
     internal-label: Search Notifications
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
 workflow-type: tm+mt
-source-wordcount: '1724'
+source-wordcount: '1760'
 ht-degree: 0%
 ---
 # （新しいUI）通知の管理
@@ -32,6 +32,10 @@ ht-degree: 0%
   プッシュ通知を有効にすると、プッシュ通知はブラウザーの通知規則に従って表示されます。
 
 通知を表示したり、通知を既読または未読としてマークしたり、通知を削除したりできます。
+
+>[!NOTE]
+>
+>また、[!DNL Meta Ads] アカウントの認証トークンが有効期限に近づいているときに、トークンの自動拡張が失敗した場合にも、メール通知が送信されます。 これらの通知では、以下に説明する通知設定は使用されません。 詳しくは、「[Meta トークン拡張機能と有効期限の通知](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#meta-token-expiration)」を参照してください。
 
 ## 通知タイプ
 
