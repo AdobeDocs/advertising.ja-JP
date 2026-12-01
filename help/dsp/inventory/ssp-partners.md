@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 9d4ed06ec7196fc10be86a3e8c5c94701c90d170
+source-git-commit: 614514eee66295625b946002378ac8e4a7c284f0
 workflow-type: tm+mt
-source-wordcount: '471'
+source-wordcount: '473'
 ht-degree: 3%
 ---
 # SSP パートナー
@@ -44,7 +44,7 @@ ht-degree: 3%
 | [!DNL FreeWheel] | [!DNL Comcast] | [!DNL TubeMogul]またはAdobe Advertising | PG サポート | グローバル | USD、EUR、AUD、GBP | ビデオデスクトップ、モバイル、CTV |
 | [!DNL Google Authorized Buyers] （以前の[!DNL Google AdX]） | [!DNL Google] | Adobe NA - 44912714<br>Adobe APACおよびEU - 89185975 | PG サポート | グローバル | USD、BRL | オーディオ デスクトップとモバイル <br><br> ディスプレイ デスクトップとモバイル <br><br> ビデオ デスクトップ、モバイル、およびCTV |
 | [!DNL GumGum] |  | Adobe Advertising | — | グローバル | USD | デスクトップとモバイルの表示<br><br> デスクトップとモバイルのビデオ |
-| [!DNL Index] | [!DNL Index] | [!DNL Adobe Display]<br>[!DNL Adobe Video] | — | グローバル | USD | デスクトップとモバイルの表示<br><br> ビデオデスクトップ、モバイル、およびCTV |
+| [!DNL Index] | [!DNL Index] | Adobe Advertising | — | グローバル | USD | デスクトップとモバイルの表示<br><br> ビデオデスクトップ、モバイル、およびCTV |
 | [!DNL Magnite DV+] | [!DNL Magnite] （以前の[!DNL Rubicon]） | [!DNL TubeMogul]またはAdobe Advertising | PG サポート | グローバル | USD | オーディオ デスクトップとモバイル <br><br> ディスプレイ デスクトップとモバイル <br><br> ビデオ デスクトップ、モバイル、およびCTV |
 | [!DNL Magnite SpringServe (formerly Magnite Streaming)] | [!DNL Magnite] （以前の[!DNL Telaria]および[!DNL Tremor]） | [!DNL TubeMogul]またはAdobe Advertising | PG サポート | グローバル | AUD、USD | ビデオデスクトップ、モバイル、CTV |
 | [!DNL Microsoft Monetize] | [!DNL Microsoft] （以前の[!DNL Xandr]、[!DNL AppNexus]） | ビデオシート ID: 9094<br> ディスプレイシート ID: 3939 | — | グローバル | USD | デスクトップとモバイルの表示<br><br> ビデオデスクトップ、モバイル、およびCTV |
