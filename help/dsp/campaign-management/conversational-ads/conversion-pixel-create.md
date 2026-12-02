@@ -19,7 +19,7 @@ ht-degree: 0%
 
 *Beta機能*
 
-Web サイトのアクティビティを[!DNL ChatGPT Ads]に送信するためのトラッキングピクセルを作成します。 ピクセルは1つの[会話型広告アカウント ](account-manage.md)に属しており、アカウント間で共有することはできません。 ピクセルを作成したら、[ ピクセルを使用するコンバージョンイベントを作成します](conversion-event-create.md)。 各キャンペーンは、に向けて最適化するか、または追跡するためのコンバージョンイベントを指定できます。
+Web サイトのアクティビティを[!DNL ChatGPT Ads]に送信するためのトラッキングピクセルを作成します。 ピクセルは1つの[会話型広告アカウント &#x200B;](account-manage.md)に属しており、アカウント間で共有することはできません。 ピクセルを作成したら、[&#x200B; ピクセルを使用するコンバージョンイベントを作成します](conversion-event-create.md)。 各キャンペーンは、に向けて最適化するか、または追跡するためのコンバージョンイベントを指定できます。
 
 これらのトラッキングピクセルは、DSPの[!UICONTROL Settings] > [!UICONTROL Conversions] ビューのコンバージョン指標とは別に管理されます。
 
@@ -45,11 +45,11 @@ Web サイトのアクティビティを[!DNL ChatGPT Ads]に送信するため�
 
 1. アクティビティを測定するweb サイトのすべてのページにピクセルコードを追加します。
 
-ピクセルの実装とイベントの送信について詳しくは、[!DNL OpenAI] [ コンバージョン測定ドキュメント ](https://help.openai.com/en/articles/20001409-conversion-measurement){target="_blank"}を参照してください。
+ピクセルの実装とイベントの送信について詳しくは、[!DNL OpenAI] [&#x200B; コンバージョン測定ドキュメント &#x200B;](https://help.openai.com/en/articles/20001409-conversion-measurement){target="_blank"}を参照してください。
 
-次に、[ ピクセル ](conversion-event-create.md)を使用するコンバージョンイベントを作成します。
+次に、[&#x200B; ピクセル &#x200B;](conversion-event-create.md)を使用するコンバージョンイベントを作成します。
 
 >[!MORELIKETHIS]
 >
->* [ コンバージョンイベントの作成](conversion-event-create.md)
+>* [&#x200B; コンバージョンイベントの作成](conversion-event-create.md)
 >* [会話型広告キャンペーンの管理](campaign-manage.md)

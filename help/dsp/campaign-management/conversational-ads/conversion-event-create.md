@@ -19,9 +19,9 @@ ht-degree: 0%
 
 *Beta機能*
 
-コンバージョンイベントは、[!DNL ChatGPT Ads] キャンペーンを測定するためのweb サイトのアクションを定義します。 [ キャンペーン ](campaign-manage.md#campaign-settings)を設定する際に、コンバージョンイベントを選択して、キャンペーンのコンバージョンとしてカウントするweb サイトアクションを定義できます。
+コンバージョンイベントは、[!DNL ChatGPT Ads] キャンペーンを測定するためのweb サイトのアクションを定義します。 [&#x200B; キャンペーン &#x200B;](campaign-manage.md#campaign-settings)を設定する際に、コンバージョンイベントを選択して、キャンペーンのコンバージョンとしてカウントするweb サイトアクションを定義できます。
 
-イベントを作成する前に、コンバージョンアクティビティのソースとして使用する会話型広告アカウントに対して、[ トラッキングピクセル ](conversion-pixel-create.md)を作成します。
+イベントを作成する前に、コンバージョンアクティビティのソースとして使用する会話型広告アカウントに対して、[&#x200B; トラッキングピクセル &#x200B;](conversion-pixel-create.md)を作成します。
 
 1. メインメニューで、**[!UICONTROL Conversational Ads Beta]**&#x200B;をクリックします。
 
@@ -47,5 +47,5 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
->* [ トラッキングピクセルの作成](conversion-pixel-create.md)
+>* [&#x200B; トラッキングピクセルの作成](conversion-pixel-create.md)
 >* [会話型広告キャンペーンの管理](campaign-manage.md)

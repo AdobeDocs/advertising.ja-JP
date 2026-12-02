@@ -19,13 +19,13 @@ ht-degree: 0%
 
 *Beta機能*
 
-顧客リストからカスタムオーディエンスを作成して、[!DNL ChatGPT Ads] キャンペーンのユーザーをターゲットにしたり除外したりできます。 これらのオーディエンスは、選択した[会話型広告アカウント ](account-manage.md)に属しており、通常のDSP オーディエンスとは別に管理されます。
+顧客リストからカスタムオーディエンスを作成して、[!DNL ChatGPT Ads] キャンペーンのユーザーをターゲットにしたり除外したりできます。 これらのオーディエンスは、選択した[会話型広告アカウント &#x200B;](account-manage.md)に属しており、通常のDSP オーディエンスとは別に管理されます。
 
 [!UICONTROL Conversational Ads Beta] > [!UICONTROL Audiences] ビューには、各オーディエンスのステータス、一致したユーザー数、説明、オーディエンス IDが一覧表示されます。 一致したユーザー数は、アップロードした識別子の数ではなく、範囲として表示されます。
 
 ## カスタムオーディエンスの作成 {#audience-create}
 
-作成後にオーディエンスを編集することはできません。 別の顧客リストを使用するには、新しいオーディエンスを作成し、[ キャンペーンターゲティング ](campaign-manage.md#campaign-settings)を更新します。
+作成後にオーディエンスを編集することはできません。 別の顧客リストを使用するには、新しいオーディエンスを作成し、[&#x200B; キャンペーンターゲティング &#x200B;](campaign-manage.md#campaign-settings)を更新します。
 
 ### オーディエンスファイルの準備
 
@@ -59,7 +59,7 @@ ht-degree: 0%
 
 ### キャンペーンでのオーディエンスの使用 {#audience-eligibility}
 
-[ キャンペーン設定](campaign-manage.md#campaign-settings)の[!UICONTROL Include audience]および[!UICONTROL Exclude audience] フィールドを使用します。
+[&#x200B; キャンペーン設定](campaign-manage.md#campaign-settings)の[!UICONTROL Include audience]および[!UICONTROL Exclude audience] フィールドを使用します。
 
 * **インクルージョン：** オーディエンスの準備が整っており、少なくとも25,000人のユーザーが一致している必要があります。
 
