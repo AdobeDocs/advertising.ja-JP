@@ -1,5 +1,5 @@
 ---
-title: キャンペーンと広告グループのオーディエンス除外の管理
+title: '[!DNL Google Ads]と[!DNL Microsoft Advertising]のオーディエンス除外の管理'
 description: Google広告の除外を削除する方法など、Google AdsとMicrosoft Advertisingのオーディエンスの除外について説明します。
 feature: Search Campaign Management
 product_v2:
@@ -16,22 +16,26 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '269'
+source-wordcount: '288'
 ht-degree: 0%
 ---
-# キャンペーンと広告グループのオーディエンス除外の管理
+# [!DNL Google Ads]と[!DNL Microsoft Advertising]のオーディエンス除外の管理
 
 *[!DNL Google Ads]および[!DNL Microsoft Advertising] アカウントのみ*
 
-オーディエンスの除外は、キャンペーンまたは広告グループ内の広告が、特定の[&#x200B; オーディエンス &#x200B;](audience-manage.md)のユーザーに表示されるのを防ぎます。
+>[!NOTE]
+>
+>このページの手順は[!DNL ChatGPT Ads]には適用されません。 [!DNL ChatGPT Ads] キャンペーンからカスタムオーディエンスを除外するには、[!UICONTROL Exclusions] ビューではなく、[ キャンペーン設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)の「[!UICONTROL Exclude audience]」設定でカスタムオーディエンスを選択します。
+
+オーディエンスの除外は、キャンペーンまたは広告グループ内の広告が、特定の[ オーディエンス ](audience-manage.md)のユーザーに表示されるのを防ぎます。
 
 [!DNL Google Ads] アカウントの場合、任意のオーディエンスタイプを除外できます。 [!DNL Microsoft Advertising] アカウントの場合、動的リマーケティングオーディエンスのみを除外できます。
 
 >[!NOTE]
 >
->除外は常に[&#x200B; オーディエンスターゲット &#x200B;](audience-targets-manage.md)を上書きします。
+>除外は常に[ オーディエンスターゲット ](audience-targets-manage.md)を上書きします。
 
 ## [!UICONTROL Exclusions] ビューについて {#audience-exclusions-view-about}
 
@@ -93,9 +97,9 @@ Creating exclusions requires the [!UICONTROL Edit Audience Exclusions] permissio
 
 1. （オプション）特定のオーディエンス除外を含めるようにリストをフィルタリングします。
 
-1. 削除する各[!DNL Google Ads]除外の横にあるチェックボックスをオンにします。 選択範囲に別の広告ネットワークからの除外を含めないでください。
+1. 削除する各[!DNL Google Ads]除外項目の横にあるチェックボックスをSelectします。 選択範囲に別の広告ネットワークからの除外を含めないでください。
 
-   複数の行を選択する際のヒントについては、「[複数の行を選択](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)」を参照してください。
+   複数行を選択する際のヒントについては、「[Select複数行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)」を参照してください。
 
 1. 一括操作ツールバーで、**[!UICONTROL Delete]**&#x200B;をクリックします。
 
@@ -105,11 +109,11 @@ Creating exclusions requires the [!UICONTROL Edit Audience Exclusions] permissio
 
 ビューに表示されるフィルターと列に従って、選択した行に表示される情報をコピーします。 情報はタブ区切り値（TSV）として保存されます。
 
-1. データをコピーする各行の横にあるチェックボックスをオンにします。
+1. データをコピーする各行の横にあるチェックボックスをSelectします。
 
 1. 一括操作ツールバーで、**[!UICONTROL Copy]**&#x200B;をクリックします。
 
 >[!MORELIKETHIS]
 >
->* [&#x200B; オーディエンスの管理](audience-manage.md)
->* [&#x200B; キャンペーンと広告グループのオーディエンスターゲットの管理](audience-targets-manage.md)
+>* [ オーディエンスの管理](audience-manage.md)
+>* [および [!DNL Microsoft Advertising]](audience-targets-manage.md)のオーディエンスターゲットを管理 [!DNL Google Ads] 

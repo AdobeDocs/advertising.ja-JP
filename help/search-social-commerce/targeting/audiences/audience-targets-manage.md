@@ -1,5 +1,5 @@
 ---
-title: キャンペーンと広告グループのオーディエンスターゲットの管理
+title: '[!DNL Google Ads]と[!DNL Microsoft Advertising]のオーディエンス目標を管理'
 description: Google AdsおよびMicrosoft Advertisingのオーディエンスのターゲットと入札調整を管理する方法について説明します。
 feature: Search Campaign Management
 product_v2:
@@ -16,22 +16,26 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '562'
+source-wordcount: '580'
 ht-degree: 0%
 ---
-# キャンペーンと広告グループのオーディエンスターゲットの管理
+# [!DNL Google Ads]と[!DNL Microsoft Advertising]のオーディエンス目標を管理
 
 *[!DNL Google Ads]および[!DNL Microsoft Advertising] アカウントのみ*
 
-[!DNL Google Ads]件のキャンペーンと広告グループ、および[!DNL Microsoft Advertising]件の広告グループは、同じ広告ネットワークから特定の[&#x200B; オーディエンス &#x200B;](audience-manage.md)をターゲットにできます。 広告ネットワークは、ターゲティングできるオーディエンスの規模を決定します。
+>[!NOTE]
+>
+>このページの手順は[!DNL ChatGPT Ads]には適用されません。 [!DNL ChatGPT Ads] キャンペーンのカスタムオーディエンスをターゲットにするには、[!UICONTROL Targets] ビューではなく、[ キャンペーン設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)の「[!UICONTROL Include audience]」設定で選択します。
+
+[!DNL Google Ads]件のキャンペーンと広告グループ、および[!DNL Microsoft Advertising]件の広告グループは、同じ広告ネットワークから特定の[ オーディエンス ](audience-manage.md)をターゲットにできます。 広告ネットワークは、ターゲティングできるオーディエンスの規模を決定します。
 
 オーディエンスターゲットは、既存のオーディエンスをキャンペーンまたは広告グループに関連付けます。 既存のターゲットの入札調整とステータスを編集できます。
 
 >[!NOTE]
 >
->[&#x200B; オーディエンスの除外](audience-exclusions.md)は、常にターゲットを上書きします。
+>[ オーディエンスの除外](audience-exclusions.md)は、常にターゲットを上書きします。
 
 ## [!UICONTROL Targets] ビューについて {#audience-targets-view-about}
 
@@ -99,9 +103,9 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 
 1. メインメニューで、**[!UICONTROL Targeting]>[!UICONTROL Audiences]**&#x200B;をクリックし、**[!UICONTROL Targets]** タブをクリックします。
 
-1. 編集する各ターゲットの横にあるチェックボックスをオンにします。
+1. 編集する各ターゲットの横にあるチェックボックスをSelectします。
 
-   複数の行を選択する際のヒントについては、「[複数の行を選択](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)」を参照してください。
+   複数行を選択する際のヒントについては、「[Select複数行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)」を参照してください。
 
 1. 一括操作ツールバーで、**[!UICONTROL Edit]**&#x200B;をクリックします。
 
@@ -123,7 +127,7 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 
 1. （オプション）特定のオーディエンスターゲットを含めるようにリストをフィルタリングします。
 
-1. ステータスを変更する各ターゲットの横にあるチェックボックスをオンにします。
+1. ステータスを変更する各ターゲットの横にあるチェックボックスをSelectします。
 
 1. 一括操作ツールバーで、次のいずれかをクリックします。
 
@@ -139,7 +143,7 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 
 ビューに表示されるフィルターと列に従って、選択した行に表示される情報をコピーします。 情報はタブ区切り値（TSV）として保存されます。
 
-1. データをコピーする各行の横にあるチェックボックスをオンにします。
+1. データをコピーする各行の横にあるチェックボックスをSelectします。
 
 1. 一括操作ツールバーで、**[!UICONTROL Copy]**&#x200B;をクリックします。
 
@@ -157,9 +161,9 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 
 設定された値の場合、0%は入札を調整しません。 サポートされているその他の値の範囲は–90%から900%です。 例えば、キーワードレベルの入札が1 USDで、オーディエンスの入札調整が50%の場合、そのオーディエンスの入札は1.50 USDに増加します。
 
-**[!UICONTROL Status]:**&#x200B;入札を有効にするには&#x200B;**[!UICONTROL Active]**&#x200B;を選択し、ターゲットの入札を無効にするには&#x200B;**[!UICONTROL Paused]**&#x200B;を選択します。
+**[!UICONTROL Status]:** Select **[!UICONTROL Active]**&#x200B;を使用して入札を有効にするか、**[!UICONTROL Paused]**&#x200B;を使用してターゲットの入札を無効にします。
 
 >[!MORELIKETHIS]
 >
->* [&#x200B; オーディエンスの管理](audience-manage.md)
->* [&#x200B; キャンペーンと広告グループのオーディエンス除外の管理](audience-exclusions.md)
+>* [ オーディエンスの管理](audience-manage.md)
+>* [および [!DNL Microsoft Advertising]](audience-exclusions.md)のオーディエンス除外の管理 [!DNL Google Ads] 

@@ -1,6 +1,6 @@
 ---
 title: オーディエンスの管理
-description: オーディエンスライブラリと、Google AdsおよびMicrosoft Advertisingでサポートされているオーディエンスを管理する方法について説明します。
+description: オーディエンスライブラリと、[!DNL Google Ads]、[!DNL Microsoft Advertising]および[!DNL ChatGPT Ads]でサポートされているオーディエンスを管理する方法について説明します。
 feature: Search Campaign Management
 product_v2:
   - id: a829a185-511f-4bf8-8dcf-9e684f8011cf
@@ -19,26 +19,44 @@ role_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '630'
+source-wordcount: '928'
 ht-degree: 0%
 ---
 # オーディエンスの管理
 
-*[!DNL Google Ads]および[!DNL Microsoft Advertising] アカウントのみ*
+*[!DNL Google Ads]、[!DNL Microsoft Advertising]、[!DNL ChatGPT Ads] アカウントのみ*
 
-オーディエンスは、[&#x200B; ターゲット &#x200B;](audience-targets-manage.md)または[除外](audience-exclusions.md)として、同じ広告ネットワークでサポートされているキャンペーンと広告グループに使用できるユーザーグループです。 広告ネットワークは、ターゲティングできるオーディエンスの規模を決定します。
+オーディエンスは、[ ターゲット ](audience-targets-manage.md)または[除外](audience-exclusions.md)として、同じ広告ネットワークでサポートされているキャンペーンと広告グループに使用できるユーザーグループです。 広告ネットワークは、ターゲティングできるオーディエンスの規模を決定します。
+
+[!DNL ChatGPT Ads]の場合、[!UICONTROL Targets]と[!UICONTROL Exclusions]のビューではなく、[ キャンペーン設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)に含めるオーディエンスまたは除外するオーディエンスを選択します。
 
 ## [!UICONTROL Library] ビューについて {#audience-view-about}
 
-[!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Library] ビューには、選択した広告主のオーディエンスが一覧表示されます。 [!DNL Google Ads]と[!DNL Microsoft Advertising]のオーディエンスを表示するには、**[!UICONTROL Network]** メニューから&#x200B;**[!UICONTROL All Other Network]**&#x200B;を選択します。
+[!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Library] ビューには、選択した広告主のオーディエンスが一覧表示されます。
 
-ライブラリには、[!DNL Google Ads]個の顧客データベース、市場内、類似オーディエンスと[!DNL Microsoft Advertising]個のリマーケティング、動的リマーケティング、カスタム、顧客照合、市場内、類似オーディエンスが含まれています。
+### ネットワーク別オーディエンス
 
-データを表示するには、[!UICONTROL View Audiences]権限が必要です。 行を選択し、サポートされているオーディエンスを削除するには、[!UICONTROL Edit Audience Library]権限が必要です。
+**[!UICONTROL Network]** メニューを使用して、表示するオーディエンスを選択します。
+
+* **[!UICONTROL All Other Network]:** [!DNL Google Ads]および[!DNL Microsoft Advertising] オーディエンス （以下を含む）:
+
+  * **[!DNL Google Ads]:**&#x200B;顧客データ ベース、市場内、類似オーディエンス。
+
+  * **[!DNL Microsoft Advertising]:** リマーケティング、動的リマーケティング、カスタム、カスタマーマッチ、市場内などの類似オーディエンス。
+
+* **[!UICONTROL ChatGPT Ads]:**&#x200B;個々の[!DNL ChatGPT Ads] アカウントに属する顧客リスト オーディエンス。
+
+### 必要な権限
+
+* **[!UICONTROL View Audiences]:** オーディエンスデータを表示します。
+
+* **[!UICONTROL Edit Audience Library]:** オーディエンスを作成し、行を選択し、サポートされているオーディエンスを削除します。
 
 ### 使用可能なアクション
+
+* [顧客リストから [!DNL ChatGPT Ads]  カスタムオーディエンスを作成](#audience-chatgpt-create)
 
 <!--
 Restricted to internal beta users:
@@ -68,13 +86,13 @@ Restricted to internal beta users:
 
   * Audience Manager アカウントを持つ広告主の場合、オーディエンスは、Search、Social、およびCommerceを宛先とするAudience Manager セグメントのユーザーIDを使用します。 これには、Adobe CX Enterpriseに公開された[!DNL Analytics]個のセグメントと、Adobe CX Enterprise Audience Libraryを使用して作成されたセグメントが含まれます。
 
-  [!DNL Google Ads] アカウントは、[顧客の一致](https://support.google.com/adspolicy/answer/6299717)の対象で、[&#x200B; ユーザーID セグメント &#x200B;](https://support.google.com/google-ads/answer/9199250)に対してオプトインしている必要があります。 Search, Social, &amp; Commerceの広告主アカウントも、カスタマーマッチオーディエンスの作成を許可するように設定する必要があります。 この機能を有効にするには、Adobe アカウントチームにお問い合わせください。
+  [!DNL Google Ads] アカウントは、[顧客の一致](https://support.google.com/adspolicy/answer/6299717)の対象で、[ ユーザーID セグメント ](https://support.google.com/google-ads/answer/9199250)に対してオプトインしている必要があります。 Search, Social, &amp; Commerceの広告主アカウントも、カスタマーマッチオーディエンスの作成を許可するように設定する必要があります。 この機能を有効にするには、Adobe アカウントチームにお問い合わせください。
 
   顧客データベースのオーディエンスの[!DNL Adobe]個のセグメントデータとcookie同期ファイルは、毎日[!DNL Google Ads]個に同期されます。
 
 * **Adobe Campaignのメールリスト：** Adobe アカウントチームは、[!DNL Campaign]のメールリストから[!DNL Google Ads]のカスタマーマッチオーディエンスを作成および更新するワークフローを設定できます。 ワークフローは、オーディエンスライブラリではなく、[!DNL Campaign]で設定されています。 「[Adobe Campaign メールリストからカスタマーマッチオーディエンスを作成](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/google-audience-from-campaign-email-list.md)」を参照してください。
 
-* **顧客データリスト：**&#x200B;対象アカウントが[!DNL Google Ads]または[!DNL Microsoft Advertising]の広告主は、顧客関係管理（CRM）システムのプライマリ IDを含むCSV ファイルに基づいて、顧客照合オーディエンスを使用できます。
+* **顧客データリスト：**&#x200B;対象アカウントが[!DNL Google Ads]または[!DNL Microsoft Advertising]の広告主は、顧客関係管理（CRM）システムのプライマリ IDを含むCSV ファイルに基づいて、顧客照合オーディエンスを使用できます。 [!DNL ChatGPT Ads]個のアカウントでは、CSVまたはTXT カスタマーリスト ](#audience-chatgpt-create)から作成された[ カスタムオーディエンスをサポートしています。
 
 * **動的リマーケティングリスト：** [!DNL Microsoft Advertising] アカウントを持つ広告主は、製品の閲覧者や過去の購入者など、最近製品を操作したユーザーに基づいてオーディエンスを使用できます。 これらのオーディエンスを活用するには、関連するweb ページに広告ネットワークのJavaScriptコンバージョンタグとオーディエンストラッキングタグが必要です。
 
@@ -86,7 +104,53 @@ Restricted to internal beta users:
 
 >[!NOTE]
 >
->Search, Social, &amp; Commerceには、オーディエンスの作成や編集に使用した[!DNL Adobe] セグメントからアップロードした顧客データや顧客データは保存されません。
+>[!DNL Google Ads]および[!DNL Microsoft Advertising] オーディエンスの場合、Search, Social, &amp; Commerceには、オーディエンスの作成または編集に使用した[!DNL Adobe] セグメントからアップロードした顧客データや顧客データは保存されません。
+
+## 顧客リストから[!DNL ChatGPT Ads] カスタムオーディエンスを作成 {#audience-chatgpt-create}
+
+[!DNL ChatGPT]の&#x200B;*広告は、[!DNL OpenAI]*&#x200B;による試験的な機能です
+
+顧客リストからカスタムオーディエンスを作成して、[!DNL ChatGPT Ads] キャンペーンのユーザーをターゲットまたは除外します。 オーディエンスを作成するには、[!UICONTROL Edit Audience Library]権限が必要です。
+
+作成後に[!DNL ChatGPT Ads] オーディエンスを編集することはできません。 別の顧客リストを使用するには、新しいオーディエンスを作成し、[ キャンペーン設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)を更新します。
+
+### オーディエンスファイルの準備
+
+最大500 MBのCSV ファイルまたはTXT ファイルを使用します。 サポートされるIDには、生またはSHA-256でハッシュ化されたメールアドレスと電話番号、生のAndroid広告ID （GAID）が含まれます。
+
+* **CSV:**&#x200B;各列のデータを識別するヘッダーを含めます。 サポートされているヘッダーは`email`、`phone_number`、`phone`、`email_sha256`、`phone_number_sha256`および`gaid`です。
+
+* **TXT:** ヘッダー行なしで、行ごとに1つの識別子を含めます。 ファイルをアップロードするときに識別子の種類を選択します。
+
+### リストをアップロードし、オーディエンスを作成します
+
+1. メインメニューで、**[!UICONTROL Targeting]>[!UICONTROL Audiences]**&#x200B;をクリックし、**[!UICONTROL Library]** タブをクリックします。
+
+1. **[!UICONTROL Network]** メニューのSelect **[!UICONTROL ChatGPT Ads]**。
+
+1. **[!UICONTROL Create Audience]**&#x200B;をクリックします。
+
+1. **[!UICONTROL Basic Settings]**&#x200B;で、[!DNL ChatGPT Ads]とアカウントを選択します。
+
+1. **[!UICONTROL Audience Details]**&#x200B;に、**[!UICONTROL Audience Name]**&#x200B;とオプションの&#x200B;**[!UICONTROL Description]**&#x200B;を入力します。
+
+1. リンクされた[!DNL Adobe]と[!DNL ChatGPT]個のプライバシーポリシーを読み、チェックボックスを選択して、その条件に同意していることを示します。
+
+1. **[!UICONTROL Audience file]**&#x200B;で、デバイスまたはネットワークからファイルを選択します。
+
+1. （TXT ファイルのみ） **[!UICONTROL Identifier type]**&#x200B;をSelect: *[!UICONTROL Email]*、*[!UICONTROL Phone]*、*[!UICONTROL Android advertising ID (GAID)]*、*[!UICONTROL Hashed Email (SHA-256)]*、または&#x200B;*[!UICONTROL Hashed Phone (SHA-256)]*。
+
+1. **[!UICONTROL Upload File]**&#x200B;をクリックし、アップロードが完了するのを待ちます。
+
+1. **[!UICONTROL Review and Save]**&#x200B;をクリックします。
+
+1. 設定を確認します。 設定を変更するには、該当するセクションの&#x200B;**[!UICONTROL Edit]**&#x200B;をクリックします。
+
+1. **[!UICONTROL Create]**&#x200B;をクリックします。
+
+処理には時間がかかる場合があります。 [!UICONTROL Library] ビューで、**[!UICONTROL Refresh]**&#x200B;をクリックしてオーディエンスデータを更新します。
+
+処理後、[ キャンペーン設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)で&#x200B;**[!UICONTROL Include audience]**&#x200B;または&#x200B;**[!UICONTROL Exclude audience]**&#x200B;のオーディエンスを選択します。 オーディエンスは、キャンペーンと同じアカウントに属し、含める場合と除外する場合の適格要件を満たす必要があります。
 
 <!--
 Restricted to internal beta users: audience creation and library editing.
@@ -157,7 +221,7 @@ Each [!DNL Adobe] audience can be used for only one [!DNL Google Ads] audience. 
 
    1. Ask an [!DNL Adobe] administrator or account manager to enable customer match audiences for the advertiser.
 
-   1. Implement the [Adobe Experience Platform Identity Service](https://experienceleague.adobe.com/docs/id-service/using/home.html?lang=ja){target="_blank"} version 2.0 or higher.
+   1. Implement the [Adobe Experience Platform Identity Service](https://experienceleague.adobe.com/docs/id-service/using/home.html){target="_blank"} version 2.0 or higher.
 
    1. Deploy the following tag as high as possible on the advertiser's webpages from which the audience should be tracked:
 
@@ -270,9 +334,9 @@ You can change a [!DNL Microsoft Advertising] dynamic remarketing audience's nam
 
 1. メインメニューで、**[!UICONTROL Targeting]>[!UICONTROL Audiences]**&#x200B;をクリックし、**[!UICONTROL Library]** タブをクリックします。
 
-1. **[!UICONTROL Network]** メニューから&#x200B;**[!UICONTROL All Other Network]**&#x200B;を選択します。
+1. **[!UICONTROL Network]** メニューのSelect **[!UICONTROL All Other Network]**。
 
-1. 1つの動的リマーケティングオーディエンスの横にあるチェックボックスをオンにします。
+1. 動的リマーケティングオーディエンスの横にあるチェックボックスをSelectに設定します。
 
 1. 一括操作ツールバーで、**[!UICONTROL Delete]**&#x200B;をクリックします。
 
@@ -282,11 +346,11 @@ You can change a [!DNL Microsoft Advertising] dynamic remarketing audience's nam
 
 ビューに表示されるフィルターと列に従って、選択した行に表示される情報をコピーします。 情報はタブ区切り値（TSV）として保存されます。
 
-1. データをコピーする各行の横にあるチェックボックスをオンにします。
+1. データをコピーする各行の横にあるチェックボックスをSelectします。
 
 1. 一括操作ツールバーで、**[!UICONTROL Copy]**&#x200B;をクリックします。
 
 >[!MORELIKETHIS]
 >
->* [&#x200B; キャンペーンと広告グループのオーディエンスターゲットの管理](audience-targets-manage.md)
->* [&#x200B; キャンペーンと広告グループのオーディエンス除外の管理](audience-exclusions.md)
+>* [および [!DNL Microsoft Advertising]](audience-targets-manage.md)のオーディエンスターゲットを管理 [!DNL Google Ads] 
+>* [および [!DNL Microsoft Advertising]](audience-exclusions.md)のオーディエンス除外の管理 [!DNL Google Ads] 
