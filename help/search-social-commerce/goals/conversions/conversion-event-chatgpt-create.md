@@ -24,7 +24,7 @@ ht-degree: 0%
 
 コンバージョンイベントは、購入や登録など、測定するアクションを定義します。 [!DNL ChatGPT Ads] アカウントのイベントを作成し、キャンペーンに関連付けます。
 
-開始する前に、[ アカウントのピクセル ](conversion-pixel-chatgpt-create.md)を作成して実装します。 コンバージョンイベントを作成するには、コンバージョンを編集するための権限が必要です。
+開始する前に、[&#x200B; アカウントのピクセル &#x200B;](conversion-pixel-chatgpt-create.md)を作成して実装します。 コンバージョンイベントを作成するには、コンバージョンを編集するための権限が必要です。
 
 ## コンバージョンイベントの作成
 
@@ -36,17 +36,17 @@ ht-degree: 0%
 
 1. **[!UICONTROL Conversion Events]**&#x200B;をクリックし、右上の&#x200B;**[!UICONTROL Create conversion event]**&#x200B;をクリックします。
 
-1. [ コンバージョンイベント設定](#conversion-event-settings)を指定します。
+1. [&#x200B; コンバージョンイベント設定](#conversion-event-settings)を指定します。
 
 1. **[!UICONTROL Create event]**&#x200B;をクリックします。
 
-Search, Social, &amp; Commerceでイベントを作成しても、web サイト上でイベントが実装されることはありません。 [!DNL OpenAI] [ コンバージョン測定の指示](https://help.openai.com/en/articles/20001409-conversion-measurement)に従って、対応するイベントをweb サイトから送信します。
+Search, Social, &amp; Commerceでイベントを作成しても、web サイト上でイベントが実装されることはありません。 [!DNL OpenAI] [&#x200B; コンバージョン測定の指示](https://help.openai.com/en/articles/20001409-conversion-measurement)に従って、対応するイベントをweb サイトから送信します。
 
 ## コンバージョンイベント設定 {#conversion-event-settings}
 
 **[!UICONTROL Conversion name]:** 1 ～ 30文字の名前。 名前は、レポートとキャンペーン設定に表示されます。
 
-**[!UICONTROL Data source]:** イベントを送信するピクセル。 Select アカウントの既存のピクセル。 使用できるピクセルがない場合は、まず[ ピクセルを作成します](conversion-pixel-chatgpt-create.md)。
+**[!UICONTROL Data source]:** イベントを送信するピクセル。 Select アカウントの既存のピクセル。 使用できるピクセルがない場合は、まず[&#x200B; ピクセルを作成します](conversion-pixel-chatgpt-create.md)。
 
 **[!UICONTROL Base event]:**&#x200B;追跡するアクション（*[!UICONTROL Order created]*&#x200B;や&#x200B;*[!UICONTROL Registration completed]*&#x200B;など）。
 
@@ -62,9 +62,9 @@ Search, Social, &amp; Commerceでイベントを作成しても、web サイト�
 
 * 目的が&#x200B;*[!UICONTROL Clicks]*&#x200B;または&#x200B;*[!UICONTROL Reach]*&#x200B;のキャンペーンの場合は、オプションで複数のイベントを選択できます。
 
-コンバージョンパフォーマンスを表示するには、[ コンバージョン指標をキャンペーンビューに追加します](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-set-edit-sort-icon.md)。
+コンバージョンパフォーマンスを表示するには、[&#x200B; コンバージョン指標をキャンペーンビューに追加します](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-set-edit-sort-icon.md)。
 
 >[!MORELIKETHIS]
 >
->* [ ピクセル  [!DNL ChatGPT Ads] を作成](conversion-pixel-chatgpt-create.md)
+>* [&#x200B; ピクセル  [!DNL ChatGPT Ads] を作成](conversion-pixel-chatgpt-create.md)
 >* [[!DNL ChatGPT Ads]  キャンペーン設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)

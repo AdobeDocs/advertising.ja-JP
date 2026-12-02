@@ -39,7 +39,7 @@ ht-degree: 0%
 
 **[!UICONTROL Status]:** キャンペーンの表示ステータス：*アクティブ*&#x200B;または&#x200B;*一時停止*。 新規広告キャンペーンのデフォルトは&#x200B;*アクティブ*&#x200B;です。
 
-**[!UICONTROL Objective]:** キャンペーン目標：*[!UICONTROL Reach]*、*[!UICONTROL Clicks]*、または&#x200B;*[!UICONTROL Conversions]*。 目標は、使用可能な[広告グループ入札オプション ](/help/search-social-commerce/manage/ad-groups/ad-group-settings-chatgpt.md)を決定します。ターゲット CPC入札はクリックに対してサポートされ、ターゲット CPA入札はコンバージョンに対してサポートされます。 ターゲット CPCおよびターゲット CPA入札は、リーチキャンペーンでは使用できません。 キャンペーンを保存した後で目的を変更することはできません。
+**[!UICONTROL Objective]:** キャンペーン目標：*[!UICONTROL Reach]*、*[!UICONTROL Clicks]*、または&#x200B;*[!UICONTROL Conversions]*。 目標は、使用可能な[広告グループ入札オプション &#x200B;](/help/search-social-commerce/manage/ad-groups/ad-group-settings-chatgpt.md)を決定します。ターゲット CPC入札はクリックに対してサポートされ、ターゲット CPA入札はコンバージョンに対してサポートされます。 ターゲット CPCおよびターゲット CPA入札は、リーチキャンペーンでは使用できません。 キャンペーンを保存した後で目的を変更することはできません。
 
 **[!UICONTROL Billing Event]:** （目標を持つキャンペーン [!UICONTROL Conversions]）請求の基準が&#x200B;*[!UICONTROL Impressions (CPM)]*&#x200B;か&#x200B;*[!UICONTROL Clicks (CPC)]*&#x200B;かのどちらかです。 新規キャンペーンのデフォルトは&#x200B;*[!UICONTROL Impressions (CPM)]*&#x200B;です。 目標によってキャンペーンの最適化対象が決まり、請求イベントによって請求方法が決まります。
 
@@ -49,7 +49,7 @@ ht-degree: 0%
 
 * 目的が&#x200B;*[!UICONTROL Clicks]*&#x200B;または&#x200B;*[!UICONTROL Reach]*&#x200B;のキャンペーンの場合は、オプションで複数のイベントを選択できます。
 
-[ コンバージョンイベント ](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)を[!UICONTROL Goals] > [!UICONTROL Conversions] > [!UICONTROL ChatGPT Ads]から作成できます。 パフォーマンスを表示するには、[ コンバージョン指標をキャンペーンビュー](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-set-edit-sort-icon.md)に追加します。
+[&#x200B; コンバージョンイベント &#x200B;](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)を[!UICONTROL Goals] > [!UICONTROL Conversions] > [!UICONTROL ChatGPT Ads]から作成できます。 パフォーマンスを表示するには、[&#x200B; コンバージョン指標をキャンペーンビュー](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-set-edit-sort-icon.md)に追加します。
 
 **[!UICONTROL Location Targets]:** ターゲットとして含めるか、キャンペーンから除外するユーザーの地理的な場所をサポートしています。 デフォルトでは、サポートされているすべての場所がターゲットになっています。
 
@@ -67,9 +67,9 @@ ht-degree: 0%
 
 **[!UICONTROL Landing Page Suffix]:** （オプション）情報を追跡するためにランディングページ URLの末尾に追加するパラメーター。 例：`param1=value1&param2=value2`。
 
-**[!UICONTROL Include audience]:** （オプション） ユーザーがキャンペーンで広告を表示する資格があるアカウントの既存の[ カスタムオーディエンス ](/help/search-social-commerce/targeting/audiences/audience-manage.md#audience-chatgpt-create)。 準備が整い、少なくとも25,000人のユーザーが一致するオーディエンスのみが選択可能です。 オーディエンスサイズは、正確なカウントではなく範囲として表示されます。
+**[!UICONTROL Include audience]:** （オプション） ユーザーがキャンペーンで広告を表示する資格があるアカウントの既存の[&#x200B; カスタムオーディエンス &#x200B;](/help/search-social-commerce/targeting/audiences/audience-manage.md#audience-chatgpt-create)。 準備が整い、少なくとも25,000人のユーザーが一致するオーディエンスのみが選択可能です。 オーディエンスサイズは、正確なカウントではなく範囲として表示されます。
 
-**[!UICONTROL Exclude audience]:** （オプション）ユーザーがキャンペーンで広告を表示しないアカウントの既存の[ カスタムオーディエンス ](/help/search-social-commerce/targeting/audiences/audience-manage.md#audience-chatgpt-create)です。 準備ができているオーディエンスのみが選択可能です。 マッチングされたユーザーが25,000人未満の「準備完了」オーディエンスは、含めることができませんが除外できます。
+**[!UICONTROL Exclude audience]:** （オプション）ユーザーがキャンペーンで広告を表示しないアカウントの既存の[&#x200B; カスタムオーディエンス &#x200B;](/help/search-social-commerce/targeting/audiences/audience-manage.md#audience-chatgpt-create)です。 準備ができているオーディエンスのみが選択可能です。 マッチングされたユーザーが25,000人未満の「準備完了」オーディエンスは、含めることができませんが除外できます。
 
 処理中のオーディエンス、一致したユーザーがいないオーディエンス、処理に失敗したオーディエンスは、含めたり除外したりできません。
 
@@ -89,10 +89,10 @@ ht-degree: 0%
 
 **[!UICONTROL Enable Tracking]:** キャンペーンの[!UICONTROL Search, Social, & Commerce Tracking]からランディングページ サフィックスベースのトラッキングを有効にするかどうかを指定します。 新しいキャンペーンでは、まずアカウントのトラッキング設定を使用します。 個々のキャンペーンの設定を変更できます。
 
-キャンペーンデータを[!DNL Adobe Analytics]に送信するには、アカウント設定](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#adobe-analytics)の「[[!UICONTROL Set up Adobe Analytics]」タブでレポートスイートも選択します。
+キャンペーンデータを[!DNL Adobe Analytics]に送信するには、アカウント設定[&#128279;](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#adobe-analytics)の「[!UICONTROL Set up Adobe Analytics]」タブでレポートスイートも選択します。
 
 >[!MORELIKETHIS]
 >
->* [ キャンペーンの管理](campaign-manage.md)
->* [ ピクセル  [!DNL ChatGPT Ads] を作成](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)
->* [ コンバージョンイベントを作成 [!DNL ChatGPT Ads] します](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)
+>* [&#x200B; キャンペーンの管理](campaign-manage.md)
+>* [&#x200B; ピクセル  [!DNL ChatGPT Ads] を作成](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)
+>* [&#x200B; コンバージョンイベントを作成 [!DNL ChatGPT Ads] します](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)

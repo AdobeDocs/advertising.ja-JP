@@ -22,11 +22,11 @@ ht-degree: 0%
 
 [!DNL ChatGPT]の&#x200B;*広告は、[!DNL OpenAI]*&#x200B;による試験的な機能です
 
-[!DNL ChatGPT Ads] ピクセルは、[!DNL ChatGPT Ads] アカウントのweb サイトのアクティビティを測定します。 ピクセルを作成して実装した後、[ コンバージョンイベント ](conversion-event-chatgpt-create.md)のデータソースとして使用できます。 各ピクセルは、選択した広告主用に保存され、広告主間で共有することはできません。
+[!DNL ChatGPT Ads] ピクセルは、[!DNL ChatGPT Ads] アカウントのweb サイトのアクティビティを測定します。 ピクセルを作成して実装した後、[&#x200B; コンバージョンイベント &#x200B;](conversion-event-chatgpt-create.md)のデータソースとして使用できます。 各ピクセルは、選択した広告主用に保存され、広告主間で共有することはできません。
 
 開始する前に、[広告アカウントをSearch, Social, &amp; Commerceに接続します](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#create-account)。 ピクセルを作成するには、コンバージョンを編集する権限が必要です。
 
-[!DNL ChatGPT Ads]でのコンバージョン測定の仕組みと測定品質の改善方法について詳しくは、[[!DNL ChatGPT Ads]  コンバージョン測定に関するドキュメント ](https://help.openai.com/en/articles/20001409-conversion-measurement)を参照してください。
+[!DNL ChatGPT Ads]でのコンバージョン測定の仕組みと測定品質の改善方法について詳しくは、[[!DNL ChatGPT Ads]  コンバージョン測定に関するドキュメント &#x200B;](https://help.openai.com/en/articles/20001409-conversion-measurement)を参照してください。
 
 1. メインメニューで、**[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;をクリックします。
 
@@ -40,15 +40,15 @@ ht-degree: 0%
 
 1. **[!UICONTROL Create pixel]**&#x200B;をクリックします。
 
-1. **[!UICONTROL Copy Pixel Code]** ダイアログで、コードの横にある![ ピクセルコードをコピー](/help/search-social-commerce/assets/clone-new.png " ピクセルコードをコピー&#x200B;")**[!UICONTROL Copy pixel code]**をクリックします。
+1. **[!UICONTROL Copy Pixel Code]** ダイアログで、コードの横にある![&#x200B; ピクセルコードをコピー](/help/search-social-commerce/assets/clone-new.png " ピクセルコードをコピー&#x200B;")**[!UICONTROL Copy pixel code]**&#x200B;をクリックします。
 
-   **[!UICONTROL Pixel ID]**&#x200B;を個別にコピーするには、IDの横にある![ ピクセル IDをコピー](/help/search-social-commerce/assets/clone-new.png " ピクセル IDをコピー&#x200B;")**[!UICONTROL Copy pixel ID]**をクリックします。
+   **[!UICONTROL Pixel ID]**&#x200B;を個別にコピーするには、IDの横にある![&#x200B; ピクセル IDをコピー](/help/search-social-commerce/assets/clone-new.png " ピクセル IDをコピー&#x200B;")**[!UICONTROL Copy pixel ID]**&#x200B;をクリックします。
 
-1. コピーしたコードを、アクティビティやコンバージョンを測定するweb サイトの各ページに追加します。 [!DNL OpenAI] [ コンバージョン測定手順](https://help.openai.com/en/articles/20001409-conversion-measurement)に従って、追跡するピクセルとイベントを実装します。
+1. コピーしたコードを、アクティビティやコンバージョンを測定するweb サイトの各ページに追加します。 [!DNL OpenAI] [&#x200B; コンバージョン測定手順](https://help.openai.com/en/articles/20001409-conversion-measurement)に従って、追跡するピクセルとイベントを実装します。
 
-次に、[ ピクセルをデータソースとして使用するコンバージョンイベント ](conversion-event-chatgpt-create.md)を作成します。
+次に、[&#x200B; ピクセルをデータソースとして使用するコンバージョンイベント &#x200B;](conversion-event-chatgpt-create.md)を作成します。
 
 >[!MORELIKETHIS]
 >
->* [ コンバージョンイベントを作成 [!DNL ChatGPT Ads] します](conversion-event-chatgpt-create.md)
+>* [&#x200B; コンバージョンイベントを作成 [!DNL ChatGPT Ads] します](conversion-event-chatgpt-create.md)
 >* [[!DNL ChatGPT Ads]  キャンペーン設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)
