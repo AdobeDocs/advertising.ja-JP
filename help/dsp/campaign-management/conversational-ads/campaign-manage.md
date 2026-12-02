@@ -10,26 +10,24 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cb25ab04e8fef5d00935e5325a897b1de97e2674
+source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
 workflow-type: tm+mt
-source-wordcount: '1188'
+source-wordcount: '1539'
 ht-degree: 0%
 ---
 # [!DNL ChatGPT Ads]件の会話型広告キャンペーン、広告グループ、広告を管理
 
 *Beta機能*
 
-[会話型広告アカウント &#x200B;](account-manage.md)内の[!DNL ChatGPT Ads]件のキャンペーン、広告グループ、チャットカード広告を管理します。
+[会話型広告アカウント ](account-manage.md)内の[!DNL ChatGPT Ads]件のキャンペーン、広告グループ、チャットカード広告を管理します。
 
 月末に、他の請求書とともに[!DNL ChatGPT Ads]の使用状況に対する請求が行われます。 お支払いに関するご質問は、Adobeのアカウントチームにお問い合わせください。
 
 ## [!UICONTROL Conversational Ads Beta] > [!UICONTROL Campaigns] ビュー {#campaign-views-about}
 
-[!UICONTROL Conversational Ads Beta] > [!UICONTROL Campaigns] ビューには、[!UICONTROL Campaigns]、[!UICONTROL Ad Groups]、[!UICONTROL Ads]の3つのタブがあります。 各タブには、選択したアカウントのキャンペーン、広告グループ、広告と、選択した日付範囲のパフォーマンスデータが一覧表示されます。 キャンペーン、広告グループおよび広告レベルのパフォーマンスデータには、[!UICONTROL Impressions]、[!UICONTROL Clicks]、[!UICONTROL Spend]、[!UICONTROL CTR]、[!UICONTROL Avg CPC]、および[!UICONTROL Avg CPM]が含まれます。
+[!UICONTROL Conversational Ads Beta] > [!UICONTROL Campaigns] ビューには、[!UICONTROL Campaigns]、[!UICONTROL Ad Groups]、[!UICONTROL Ads]の3つのタブがあります。 各タブには、選択したアカウントのキャンペーン、広告グループ、広告と、選択した日付範囲のパフォーマンスデータが一覧表示されます。 キャンペーン、広告グループおよび広告レベルのパフォーマンスデータには、[!UICONTROL Impressions]、[!UICONTROL Clicks]、[!UICONTROL Conversions]、[!UICONTROL Media Cost]、[!UICONTROL Total Cost]、[!UICONTROL CTR]、[!UICONTROL Avg CPC]、および[!UICONTROL Avg CPM]が含まれます。
 
->[!NOTE]
->
->* レポートビューで税額を表示するように設定されている組織は、[!DNL ChatGPT Ads]の税額を表示しません。 税額を手動で計算します。
+[!UICONTROL Media Cost]はメディア支出です。 [!UICONTROL Total Cost]には、メディア費用、[!DNL Adobe]の技術費、および推定税が含まれます。 コスト値は[!DNL ChatGPT Ads] アカウントの通貨です。
 
 ### 使用可能なアクション
 
@@ -55,6 +53,8 @@ ht-degree: 0%
 
 キャンペーンを作成する際は、オプションで最初の広告グループと広告を作成できます。 各ステップでは、**[!UICONTROL Next]**&#x200B;をクリックするとすぐにエンティティが作成されるので、前のステップに戻すことはできません。後で変更する必要がある場合は、ウィザードを閉じたら編集します。
 
+[!UICONTROL Conversions]目標を持つキャンペーンの場合、最初に[ アカウントのコンバージョンイベント ](conversion-event-create.md)を作成します。
+
 1. メインメニューで、**[!UICONTROL Conversational Ads Beta]**&#x200B;をクリックします。
 
 1. サブメニューで、「**[!UICONTROL Campaigns]**」タブをクリックします。
@@ -63,7 +63,7 @@ ht-degree: 0%
 
 1. 右上で、**[!UICONTROL Create]>[!UICONTROL Campaign]**&#x200B;をクリックします。
 
-1. [&#x200B; キャンペーン設定](#campaign-settings)を指定します。
+1. [ キャンペーン設定](#campaign-settings)を指定します。
 
 1. **[!UICONTROL Next]**&#x200B;をクリックして、キャンペーン設定を保存します。
 
@@ -101,7 +101,7 @@ ht-degree: 0%
 
 1. 行の上にカーソルを置き、**[!UICONTROL ...]>[!UICONTROL Edit]**&#x200B;をクリックします。
 
-1. [&#x200B; キャンペーン設定](#campaign-settings)、[広告グループ設定](#ad-group-settings)、[広告設定](#ad-settings)のいずれかを編集します。
+1. [ キャンペーン設定](#campaign-settings)を編集します。
 
 1. **[!UICONTROL Save]**&#x200B;をクリックします。
 
@@ -111,13 +111,29 @@ ht-degree: 0%
 
 **[!UICONTROL Campaign type]:** （読み取り専用） *標準*&#x200B;は使用可能なタイプだけです。
 
-**[!UICONTROL Objective]:** キャンペーンをフォーカスする指標：*リーチ*&#x200B;または&#x200B;*クリック*。 目的は、キャンペーンの広告グループの入札タイプを決定します。
+**[!UICONTROL Objective]:** キャンペーンをフォーカスする指標：*リーチ*、*クリック*、または&#x200B;*コンバージョン*。 目標は、使用可能な[広告グループ入札戦略](#ad-group-settings)を決定します。 キャンペーン作成後に目的を変更することはできません。
 
-**[!UICONTROL Locations]:** （オプション）ターゲットにする1つ以上の特定の場所。 すべての場所をターゲットにするには、この設定を空のままにします。 特定の場所を指定するには、名前の任意の場所に表示される2つ以上の文字を入力し、検索結果内の名前をクリックします。
+**[!UICONTROL Billing event]:** （目標が[!UICONTROL Conversions]のキャンペーンのみ）請求方法：*クリック （CPC）* （デフォルト）または&#x200B;*インプレッション （CPM）*。 キャンペーンの作成後に請求イベントを変更することはできません。 目標が[!UICONTROL Reach]のキャンペーンはインプレッションに対して課金され、目標が[!UICONTROL Clicks]のキャンペーンはクリックに対して課金されます。
+
+**[!UICONTROL Conversion event]**&#x200B;または&#x200B;**[!UICONTROL Conversion events]:** キャンペーンに使用するアカウントの[ コンバージョンイベント ](conversion-event-create.md):
+
+* [!UICONTROL Conversions]目標を持つキャンペーンでは、1つのイベントで最適化する必要があります。 キャンペーンの作成後にイベントを変更することはできません。
+
+* [!UICONTROL Reach]または[!UICONTROL Clicks]目標を持つキャンペーンは、オプションで複数のイベントを追跡できます。 選択したイベントは後で変更できます。
+
+**[!UICONTROL Locations]:** （オプション）対象となる1つ以上の国、州、または都市。 除外を除くすべてのサポートされている場所をターゲットにするには、この設定を空のままにします。 場所を検索するには、名前に少なくとも2文字を入力し、検索結果で場所を選択します。
+
+**[!UICONTROL Excluded locations]:** （オプション）広告を表示しない1つ以上の国、州、または都市。 [!UICONTROL Locations]と同じ方法で場所を検索して選択します。
+
+**[!UICONTROL Platforms]:**&#x200B;広告を実行するプラットフォーム：*Android アプリ*、*Android web*、*デスクトップ web*、*iOS アプリ*、*iOS web*。 デフォルトでは、すべてのプラットフォームが選択されています。 Selectを導入しましょう。
+
+**[!UICONTROL Include audience]:** （オプション）ターゲットにする1つ以上の[ カスタムオーディエンス ](audience-manage.md)。 対応オーディエンスは、少なくとも25,000人のマッチングされたユーザーを含むだけです。
+
+**[!UICONTROL Exclude audience]:** （オプション）除外する1つ以上の[ カスタムオーディエンス ](audience-manage.md)。 オーディエンスの準備は必要ですが、除外のために一致するユーザーの最小数はありません。 同じオーディエンスを含めることも除外することもできません。
 
 **[!UICONTROL Budget type]:** *日別予算*&#x200B;または&#x200B;*生涯予算*。
 
-**[!UICONTROL Budget]:**&#x200B;指定した予算タイプの予算。 値は0より大きくなければなりません。
+**[!UICONTROL Budget]:** アカウントの通貨で、指定された予算タイプの予算。 値は0より大きくなければなりません。
 
 **[!UICONTROL Start date]:** アカウントのタイムゾーンで、キャンペーンが開始された日付。
 
@@ -151,7 +167,7 @@ ht-degree: 0%
 
 1. 行の上にカーソルを置き、**[!UICONTROL ...]>[!UICONTROL Edit]**&#x200B;をクリックします。
 
-1. [広告グループ &#x200B;](#ad-group-settings)の設定を編集します。
+1. [広告グループ ](#ad-group-settings)の設定を編集します。
 
 1. **[!UICONTROL Save]**&#x200B;をクリックします。
 
@@ -161,11 +177,19 @@ ht-degree: 0%
 
 **[!UICONTROL Ad group name]:**&#x200B;広告グループの一意の名前。 名前には少なくとも3文字を含める必要があります。
 
-**[!UICONTROL Maximum CPC bid]**&#x200B;または&#x200B;**[!UICONTROL Maximum CPM bid]:** クリックごと、または1,000回のインプレッションに対して支払う最大金額。 値は0より大きくなければなりません。 キャンペーンの目的によって入札フィールドが決まります：*クリック数* キャンペーンが&#x200B;**[!UICONTROL Maximum CPC bid]**&#x200B;件を示し、*リーチ* キャンペーンが&#x200B;**[!UICONTROL Maximum CPM bid]**&#x200B;件を示します。
+**[!UICONTROL Bid strategy]:** （目標が[!UICONTROL Clicks]または[!UICONTROL Conversions]のキャンペーンのみ）入札方法：
 
->[!TIP]
->
->より高い入札はより多くのオークションを獲得する可能性があります。
+* **[!UICONTROL Autobid]:** （新しい広告グループのデフォルト）は、キャンペーンの目的に応じて、キャンペーンの予算内で最も多くのクリック数またはコンバージョン数を取得するために、入札額を自動的に設定します。
+
+* **[!UICONTROL Target CPC]:** （目標が[!UICONTROL Clicks]のキャンペーンのみ）は、クリックあたりの平均コストに向けて最適化されます。
+
+* **[!UICONTROL Target CPA]:** （目標が[!UICONTROL Conversions]のキャンペーンのみ）は、コンバージョンあたりの平均コストに向けて最適化されます。
+
+手動最大入札を使用する既存の広告グループにも[!UICONTROL Manual: Max bid]が表示されます。 入札金額は読み取り専用で、必要に応じて[!UICONTROL Autobid]、[!UICONTROL Target CPC]、または[!UICONTROL Target CPA]に切り替えない限り保持されます。
+
+**[!UICONTROL Target CPC]**&#x200B;または&#x200B;**[!UICONTROL Target CPA]:** （ターゲット入札戦略を選択した場合）アカウントの通貨で、クリックまたはコンバージョンごとに支払う平均金額。 値は0より大きくなければなりません。 個々のクリック数やコンバージョン数は、ターゲットよりも多かれ少なかれ費用がかかることがあります。ターゲットは最大入札額ではありません。
+
+**[!UICONTROL Maximum CPM bid]:** （目標が[!UICONTROL Reach]のキャンペーンのみ）アカウントの通貨で1,000 インプレッションに対して支払う最大金額。 値は0より大きくなければなりません。 より高い入札はより多くのオークションを獲得する可能性があります。
 
 **[!UICONTROL Context hints]:** （オプション）製品またはサービスが関連する会話、トピック、またはキーワードの説明。 これらのヒントはマッチングを導きますが、完全一致のターゲティングルールではありません。
 
@@ -262,3 +286,6 @@ ht-degree: 0%
 >[!MORELIKETHIS]
 >
 >* [会話型広告アカウントの管理](account-manage.md)
+>* [ コンバージョンイベントの作成](conversion-event-create.md)
+>* [ カスタムオーディエンスの管理](audience-manage.md)
+>* [変更履歴を表示](change-history-view.md)

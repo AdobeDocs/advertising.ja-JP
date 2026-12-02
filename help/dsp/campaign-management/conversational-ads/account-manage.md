@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
 workflow-type: tm+mt
-source-wordcount: '898'
+source-wordcount: '1062'
 ht-degree: 0%
 ---
 # [!DNL ChatGPT Ads]個の会話型広告アカウントを管理
@@ -21,7 +21,9 @@ ht-degree: 0%
 
 Adobe DSPと[!DNL OpenAI Ads]との統合により、[!DNL ChatGPT Ads]件のチャットカード広告を実行することができ、[!DNL ChatGPT]件の会話内に表示されます。 DSPは、この機能のために会話型の広告アカウントを作成し、組織の代わりにメディアを購入します。 ads.openai.comから広告アカウントにアクセスすることはできません。 この機能を使用すると、[!DNL ChatGPT Ads]との直接的な関係を確立せずにAI メディアをテストできます。
 
-キャンペーン、広告グループ、広告を含む[!DNL ChatGPT Ads]個の会話型広告アカウントを、構造化が異なる通常のDSP キャンペーンとは別に管理します。 また、DSP キャンペーンとは別に、 [!DNL ChatGPT Ads]  キャンペーン、広告グループ、広告[&#128279;](campaign-manage.md#campaign-views-about)のパフォーマンスデータを表示できます。
+キャンペーン、広告グループ、広告を含む[!DNL ChatGPT Ads]個の会話型広告アカウントを、構造化が異なる通常のDSP キャンペーンとは別に管理します。 また、DSP キャンペーンとは別に、 [!DNL ChatGPT Ads]  キャンペーン、広告グループ、広告](campaign-manage.md#campaign-views-about)のパフォーマンスデータを[表示できます。
+
+[!UICONTROL Conversational Ads]内で、[ トラッキングピクセル ](conversion-pixel-create.md)および[ コンバージョンイベント ](conversion-event-create.md)を作成し、[ カスタムオーディエンスを管理](audience-manage.md)し、[ アカウントの変更履歴](change-history-view.md)を表示することもできます。
 
 ## 実施要件
 
@@ -29,7 +31,7 @@ Adobe DSPと[!DNL OpenAI Ads]との統合により、[!DNL ChatGPT Ads]件のチ
 
 * **既存の[!DNL Search, Social, & Commerce]のお客様：**&#x200B;広告主が既に[!DNL Search, Social, & Commerce]を使用している場合、[DSPではなく、検索、ソーシャル、Commerce](/help/search-social-commerce/manage/campaigns/campaign-manage.md)で [!DNL ChatGPT Ads]  キャンペーンを作成および管理します。
 
-* **制限付き業界：**&#x200B;制限付きカテゴリー（金融や医療など）の広告主は、会話型の広告アカウントやキャンペーンを作成できません。
+* **制限付き業界：**&#x200B;すべてのカテゴリの広告主は、会話型の広告アカウントを作成できます。 金融サービスや医療などの制限付きカテゴリーは、追加の[!DNL OpenAI]件のレビューが必要で、ケースバイケースで承認されます。 アカウント作成が広告配信を保証するわけではありません。
 
 選択した広告主が対象外の場合、[!UICONTROL Accounts]と[!UICONTROL Campaigns]のタブはその理由を示します。 広告主セレクターを使用して、別の広告主に切り替えることができます。
 
@@ -37,7 +39,7 @@ Adobe DSPと[!DNL OpenAI Ads]との統合により、[!DNL ChatGPT Ads]件のチ
 
 ## 課金
 
-DSP アカウントの請求通貨と請求タイムゾーンを使用して、他の請求書と共に月末に[!DNL ChatGPT Ads]の使用量に対して請求されます（ [!DNL ChatGPT Ads]  アカウント [&#128279;](#account-settings)に使用される通貨とタイムゾーンに関係なく）。 お支払いに関するご質問は、Adobeのアカウントチームにお問い合わせください。
+DSP アカウントの請求通貨と請求タイムゾーンを使用して、他の請求書と共に月末に[!DNL ChatGPT Ads]の使用量に対して請求されます（ [!DNL ChatGPT Ads]  アカウント ](#account-settings)に使用される[通貨とタイムゾーンに関係なく）。 お支払いに関するご質問は、Adobeのアカウントチームにお問い合わせください。
 
 ## [!UICONTROL Conversational Ads Beta] > [!UICONTROL Accounts] ビュー {#accounts-view}
 
@@ -49,7 +51,11 @@ DSP アカウントの請求通貨と請求タイムゾーンを使用して、�
 
 **[!UICONTROL Active campaigns]:** アカウント内で現在アクティブなキャンペーンの数。
 
-**[!UICONTROL Cost]:** アカウントの総支出。
+**[!UICONTROL Media Cost]:** アカウントのメディア支出。
+
+**[!UICONTROL Total Cost]:** アカウントのメディア費用に[!DNL Adobe]の技術費と推定税が加算されています。
+
+**[!UICONTROL Conversions]:** アカウントで報告されたコンバージョン数。
 
 ### 使用可能なアクション
 
@@ -85,7 +91,7 @@ DSP アカウントの請求通貨と請求タイムゾーンを使用して、�
 
 **[!UICONTROL Status]:** *アクティブ*、*予定*、または&#x200B;*完了*。
 
-**[!UICONTROL Spent]:**&#x200B;制限期間内にこれまで費やした金額。
+**[!UICONTROL Media Cost]:**&#x200B;制限期間内にこれまで費やした金額。
 
 >[!NOTE]
 >
@@ -103,9 +109,9 @@ DSP アカウントの請求通貨と請求タイムゾーンを使用して、�
 
    * **[!UICONTROL Accounts]** ビューで、広告主を選択し、**[!UICONTROL Create Account]**&#x200B;をクリックします。
 
-1. [&#x200B; アカウント設定](#account-settings)を指定します。
+1. [ アカウント設定](#account-settings)を指定します。
 
-1. 「**[!UICONTROL I agree to the Terms and Conditions]**」チェックボックスを選択します。
+1. 「**[!UICONTROL I agree to these terms and conditions.]**」チェックボックスをSelectします。
 
 1. **[!UICONTROL Create account]**&#x200B;をクリックします。
 
@@ -113,19 +119,19 @@ DSP アカウントの請求通貨と請求タイムゾーンを使用して、�
 
 ### [!DNL ChatGPT Ads]の会話型広告アカウントを編集 {#account-edit}
 
-アカウントの法人名とweb サイトは、作成後に編集できます。
+アカウントを作成した後、アカウントのアカウント名、法的なビジネス名、ブランド名、web サイト、およびファビコンを編集できます。
 
 1. メインメニューで、**[!UICONTROL Conversational Ads Beta]**&#x200B;をクリックします。
 
 1. **[!UICONTROL Accounts]** ビューで、アカウント行の上にカーソルを置き、**[!UICONTROL ...]>[!UICONTROL Edit account]**&#x200B;をクリックします。
 
-1. **[!UICONTROL Legal Business Name]**&#x200B;または&#x200B;**[!UICONTROL Advertiser Website]**&#x200B;を編集します。 フィールドについて詳しくは、「[&#x200B; アカウント設定](#account-settings)」を参照してください。
+1. [ アカウント設定](#account-settings)を編集します。
 
 1. **[!UICONTROL Save changes]**&#x200B;をクリックします。
 
 >[!IMPORTANT]
 >
->変更を保存すると、アカウントの[!DNL OpenAI]さんのレビューが再開されます。 アカウントが再度承認されるまで、アカウントは広告を配信しません。
+>法人名、ブランド名、web サイト、またはファビコンを変更すると、アカウントの[!DNL OpenAI]のレビューが再開されます。 アカウントが再度承認されるまで、アカウントは広告を配信しません。
 
 ### アカウントリストを更新する {#account-refresh}
 
@@ -141,7 +147,15 @@ DSP アカウントの請求通貨と請求タイムゾーンを使用して、�
 
 ### [!DNL ChatGPT Ads]個の対話型広告アカウント設定 {#account-settings}
 
-**[!UICONTROL Legal Business Name]:**&#x200B;組織の登録済みビジネス名。
+**[!UICONTROL Account name]:**&#x200B;広告アカウントを管理する際に広告アカウントを識別するために使用される名前。
+
+**[!UICONTROL Use this as your brand and legal business name]:** アカウント名をブランド名と法的ビジネス名の両方として使用します。 このオプションはデフォルトで選択されています。 別の名前を入力するには、チェックボックスをオフにします。
+
+**[!UICONTROL Legal business name]:** （別の名前を使用する場合）公式ドキュメントに示されているように、組織の登録済みビジネス名。 [!DNL OpenAI]は、この名前を検証と請求に使用します。
+
+**[!UICONTROL Brand name]:** （別の名前を使用する場合）広告を[!DNL ChatGPT]で表示するユーザーに表示される名前。
+
+アカウント、法人、ブランド名はそれぞれ2～1,000文字である必要があり、`<`または`>`を含めることはできません。
 
 **[!UICONTROL Advertiser Website]:**&#x200B;広告主のweb サイトのURL （`http://`または`https://`から始まる）。
 
@@ -151,11 +165,15 @@ DSP アカウントの請求通貨と請求タイムゾーンを使用して、�
 
 **[!UICONTROL Timezone]:** （読み取り専用） Adobe アカウントチームが[!DNL ChatGPT Ads] アカウントに設定したタイムゾーン。 これは、DSP内の他の場所に表示されるDSP アカウントに使用されるタイムゾーンとは異なる場合があります。 **注：**&#x200B;この値にかかわらず、すべての使用料金は、DSP アカウントに使用される&#x200B;*請求タイムゾーン*&#x200B;を表します。
 
-**[!UICONTROL Favicon]:** アカウントのweb サイトのファビコンとして使用する画像ファイル。<!-- How is this used within this context? --> ブラウザーは、アドレスバー、タブ、ブックマークなど、さまざまな場所にファビコンを表示します。 ファイルは、JPG、PNGまたはWEBP形式で、256 x 256 ピクセル以上である必要があります。
+**[!UICONTROL Favicon]:**&#x200B;広告にブランド名と共に表示される画像。 ファイルは、JPG、PNGまたはWEBP形式で、256 x 256 ピクセル以上である必要があります。
 
-アイコンをアップロードするには、**[!UICONTROL Upload favicon]**&#x200B;をクリックし、デバイスまたはネットワーク上のファイルを見つけて選択します。
+アイコンをアップロードするには、**[!UICONTROL Upload favicon]** （新規アカウント）または&#x200B;**[!UICONTROL Replace favicon]** （既存アカウント）をクリックし、デバイスまたはネットワーク上のファイルを見つけて選択します。
 
-**[!UICONTROL I agree to the Terms and Conditions]:**&#x200B;すべての法的条件に同意することを示すチェックボックス。 チェックボックスを選択して、アカウントを作成するか、アカウント設定を更新します。
+**[!UICONTROL Enable Tracking]:**&#x200B;新しいキャンペーンのトラッキングを既定で有効にするかどうかを指定します。 設定はデフォルトでオフになっています。 新しいキャンペーンは、この設定から開始します。
+
+ピクセルベースのコンバージョン測定には、個別の[ トラッキングピクセル ](conversion-pixel-create.md)と[ コンバージョンイベント ](conversion-event-create.md)が必要です。
+
+**[!UICONTROL I agree to these terms and conditions.]:** （新規アカウントのみ）法的条件に同意することを示すチェックボックス。 「Select」チェックボックスをオンにして、アカウントを作成します。
 
 >[!MORELIKETHIS]
 >
