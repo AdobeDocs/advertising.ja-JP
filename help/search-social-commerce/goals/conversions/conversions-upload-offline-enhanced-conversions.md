@@ -13,9 +13,9 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
 workflow-type: tm+mt
-source-wordcount: '905'
+source-wordcount: '908'
 ht-degree: 0%
 ---
 # オフラインのコンバージョンデータをアップロードしてコンバージョンを向上
@@ -30,15 +30,17 @@ ht-degree: 0%
 
 1. メインメニューで、**[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;をクリックします。
 
+1. 「**[!UICONTROL Other Networks]**」タブをクリックします。
+
 1. データテーブルの上で、**[!UICONTROL Set up Conversion]**&#x200B;をクリックします。
 
 1. データアップロード設定を指定します。
 
    1. 「[!UICONTROL Basic Details]」タブ：
 
-      1. [!UICONTROL Setup Method] *[!UICONTROL Data Upload]*&#x200B;を選択します。
+      1. [!UICONTROL Setup Method] *[!UICONTROL Data Upload]*&#x200B;をSelectします。
 
-      1. [!UICONTROL Platform]: *[!UICONTROL Google]*&#x200B;または&#x200B;*[!UICONTROL Microsoft]*&#x200B;を選択します。
+      1. [!UICONTROL Platform]のSelect: *[!UICONTROL Google]*&#x200B;または&#x200B;*[!UICONTROL Microsoft]*。
 
       1. **[!UICONTROL Next]**&#x200B;をクリックします。
 
@@ -48,7 +50,7 @@ ht-degree: 0%
 
          データを含めるようにファイルを編集し、変更を保存してから、指定した広告ネットワークアカウントにファイルをアップロードできます。
 
-      1. データをアップロードする広告ネットワークアカウントを選択します。
+      1. Select データがアップロードされるアドネットワークアカウント。
 
       1. [!UICONTROL Upload Conversion File] ボックスで、次のいずれかの操作を行います。
 
@@ -64,7 +66,7 @@ ht-degree: 0%
 
 1. メインメニューで、**[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Admin] >[!UICONTROL Conversions]**&#x200B;をクリックし、**[!UICONTROL Upload]** タブをクリックします。
 
-1. 広告ネットワークを選択し、アカウントを選択します。
+1. Selectを設定し、次にアカウントを設定します。
 
 1. （オプション）すべての[必須データフィールド &#x200B;](#enhanced-conversions-leads-data)を[!DNL Microsoft Excel]形式で含むテンプレートをダウンロードするには、**[!UICONTROL View Template]**&#x200B;をクリックし、ブラウザーの通常の手順に従ってファイルをダウンロードします。
 

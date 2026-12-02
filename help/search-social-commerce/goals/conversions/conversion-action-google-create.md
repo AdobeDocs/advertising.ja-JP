@@ -13,9 +13,9 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '512'
+source-wordcount: '515'
 ht-degree: 0%
 ---
 # （新しいUI）リードの[!DNL Google Ads]強化コンバージョンのコンバージョンアクションを作成
@@ -34,13 +34,15 @@ ht-degree: 0%
 
 1. メインメニューで、**[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;をクリックします。
 
+1. 「**[!UICONTROL Other Networks]**」タブをクリックします。
+
 1. データテーブルの上で、**[!UICONTROL Set up Conversion]**&#x200B;をクリックします。
 
 1. [&#x200B; コンバージョンアクション設定](#conversion-action-settings-google)を指定します。
 
-   1. [!UICONTROL Setup Method] *[!UICONTROL Create Conversion]*&#x200B;を選択します。
+   1. [!UICONTROL Setup Method] *[!UICONTROL Create Conversion]*&#x200B;をSelectします。
 
-   1. アカウントを選択し、変換タイプを選択します：*[!UICONTROL Import conversion]*。
+   1. アカウントをSelectし、コンバージョンタイプを選択します：*[!UICONTROL Import conversion]*。
 
    1. **[!UICONTROL Next]**&#x200B;をクリックします。
 
@@ -70,7 +72,7 @@ ht-degree: 0%
 
 **[!UICONTROL Select Account]:**&#x200B;該当する[!DNL Google Ads] アカウント。
 
-**[!UICONTROL Type of conversions]:**&#x200B;追跡するコンバージョンの種類：*[!UICONTROL Import conversion]*&#x200B;を選択します。 他のすべてのタイプは、他のタイプのコンバージョンのコンバージョントラッキングタグ（コンバージョンアクションではなく）を作成するために使用されます。
+**[!UICONTROL Type of conversions]:**&#x200B;追跡するコンバージョンの種類：Select *[!UICONTROL Import conversion]*。 他のすべてのタイプは、他のタイプのコンバージョンのコンバージョントラッキングタグ（コンバージョンアクションではなく）を作成するために使用されます。
 
 ### 「コンバージョン設定」セクション
 
@@ -90,9 +92,9 @@ ht-degree: 0%
 
 **[!UICONTROL Count]:** [&#x200B; クリックまたはインタラクションごとにカウントするコンバージョン数](https://support.google.com/google-ads/answer/3438531): *[!UICONTROL Every (Recommended for every purchases because every purchase is valuable)]*&#x200B;または&#x200B;*[!UICONTROL One (Recommended for leads, sign-ups and other conversions for which only the first interaction is valuable)]*。
 
-**[!UICONTROL Click-Through Conversion Window]:** コンバージョンを記録する広告インタラクションの後最大日数。 検索キャンペーン、ディスプレイキャンペーン、ショッピングキャンペーンの場合、ウィンドウは1～90日です。 数値を選択するか、**[!UICONTROL Custom]**&#x200B;を選択して数値を入力します。
+**[!UICONTROL Click-Through Conversion Window]:** コンバージョンを記録する広告インタラクションの後最大日数。 検索キャンペーン、ディスプレイキャンペーン、ショッピングキャンペーンの場合、ウィンドウは1～90日です。 数字をSelectするか、**[!UICONTROL Custom]**&#x200B;を選択して数字を入力します。
 
-**[!UICONTROL View-Through Conversion Window]:** ビュースルーコンバージョンが記録される、ユーザーが広告を表示してから経過した最大日数。 検索キャンペーン、ディスプレイキャンペーン、ショッピングキャンペーンの場合、ウィンドウは1～90日です。 数値を選択するか、**[!UICONTROL Custom]**&#x200B;を選択して数値を入力します。
+**[!UICONTROL View-Through Conversion Window]:** ビュースルーコンバージョンが記録される、ユーザーが広告を表示してから経過した最大日数。 検索キャンペーン、ディスプレイキャンペーン、ショッピングキャンペーンの場合、ウィンドウは1～90日です。 数字をSelectするか、**[!UICONTROL Custom]**&#x200B;を選択して数字を入力します。
 
 **[!UICONTROL Attribution Model]:** [各広告インタラクションのクレジットを決定するアトリビューションモデル &#x200B;](https://support.google.com/google-ads/answer/6259715?sjid=8211249329930775138): *[!UICONTROL Data driven]*&#x200B;または&#x200B;*[!UICONTROL Last click]*。
 

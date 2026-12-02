@@ -9,9 +9,9 @@ product_v2:
 feature_v2:
   - id: 76ac9ff6-5d89-5acb-bc0b-875761bb3320
     internal-label: Search Campaign Management
-source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '3256'
+source-wordcount: '3377'
 ht-degree: 0%
 ---
 # （新しいUI） API接続による広告ネットワークアカウントの管理
@@ -122,9 +122,9 @@ ht-degree: 0%
 
 1. メインメニューで、**[!UICONTROL Manage]** \> **[!UICONTROL Accounts]**&#x200B;をクリックします。
 
-1. 次のいずれかの方法でアカウントを選択します。
+1. 次のいずれかの方法でアカウントをSelectします。
 
-   * アカウント名の横にあるチェックボックスを選択し、一括操作ツールバーの「**[!UICONTROL Edit]**」をクリックします。
+   * アカウント名の横にあるチェックボックスをSelectし、一括操作ツールバーの「**[!UICONTROL Edit]**」をクリックします。
 
    * アカウント名の上にカーソルを置き、**...**&#x200B;をクリックしてから、**[!UICONTROL Edit]**&#x200B;をクリックします。
 
@@ -154,7 +154,7 @@ ht-degree: 0%
 
    * （権限がない場合） **[!UICONTROL Access Level]**&#x200B;列の警告アイコンをクリックし、**[!UICONTROL Update Access]**&#x200B;をクリックします。
 
-   * （アカウント設定から）アカウント名の横にあるチェックボックスを選択し、一括アクションツールバーの&#x200B;**[!UICONTROL Edit]**&#x200B;をクリックするか、アカウント名にカーソルを合わせたまま、**...**&#x200B;をクリックし、**[!UICONTROL Edit]**&#x200B;をクリックします。 **[!UICONTROL Account Details]** タブの&#x200B;**[!UICONTROL Account Authentication]**&#x200B;で、**[!UICONTROL Re authenticate]**&#x200B;をクリックします。
+   * （アカウント設定から）アカウント名の横にあるチェックボックスをSelectし、一括操作ツールバーの&#x200B;**[!UICONTROL Edit]**&#x200B;をクリックするか、アカウント名にカーソルを合わせたまま、**...**&#x200B;をクリックし、**[!UICONTROL Edit]**&#x200B;をクリックします。 **[!UICONTROL Account Details]** タブの&#x200B;**[!UICONTROL Account Authentication]**&#x200B;で、**[!UICONTROL Re authenticate]**&#x200B;をクリックします。
 
 1. 広告主の資格情報を使用してポップアップウィンドウでサインインを完了し、要求されたアカウントアクセスを許可します。
 
@@ -172,17 +172,17 @@ ht-degree: 0%
 
    * （[!UICONTROL Accounts] ビューから）:
 
-     * （アカウントを有効にするには） アカウント名の横にあるチェックボックスを選択し、一括操作ツールバーの「**[!UICONTROL Enable]**」をクリックします。
+     * （アカウントを有効にするには） Select アカウント名の横にあるチェックボックスをオンにし、一括操作ツールバーの「**[!UICONTROL Enable]**」をクリックします。
 
-     * （アカウントを無効にするには） アカウント名の横にあるチェックボックスを選択し、一括操作ツールバーの「**[!UICONTROL Disable]**」をクリックします。
+     * （アカウントを無効にするには） アカウント名の横にあるチェックボックスをSelectし、一括操作ツールバーの「**[!UICONTROL Disable]**」をクリックします。
 
    * （アカウント設定から）:
 
-     1. 次のいずれかの方法でアカウントを選択します。
+     1. 次のいずれかの方法でアカウントをSelectします。
 
         * アカウント名の上にカーソルを置き、**...**&#x200B;をクリックしてから、**[!UICONTROL Edit]**&#x200B;をクリックします。
 
-        * アカウント名の横にあるチェックボックスを選択し、一括操作ツールバーの「**[!UICONTROL Edit]**」をクリックします。
+        * アカウント名の横にあるチェックボックスをSelectし、一括操作ツールバーの「**[!UICONTROL Edit]**」をクリックします。
 
      1. 「**[!UICONTROL Account Details]**」タブで、**[!UICONTROL Account Enabled]**&#x200B;をオンにしてアカウントを有効にするか、オフにしてアカウントを無効にします。
 
@@ -262,7 +262,9 @@ ht-degree: 0%
 
 （ポップアップ認証を使用するアカウントの作成中に表示）広告主の資格情報を使用して広告ネットワークに接続します。 タブには接続ステータスが表示され、ログインポップアップを再度開くための&#x200B;**[!UICONTROL Open login again]**&#x200B;が含まれています。
 
-### [!UICONTROL Select Accounts]/[!UICONTROL Account Details] タブ
+### [!UICONTROL Select Accounts]/[!UICONTROL Account Details] タブ {#account-details}
+
+[!DNL ChatGPT Ads] アカウントの場合、タブの名前は&#x200B;**[!UICONTROL Enter Account Details]**&#x200B;です。
 
 **[!UICONTROL Account Name]:**&#x200B;検索、ソーシャル、およびCommerce内のアカウントに表示される名前。
 
@@ -271,6 +273,16 @@ ht-degree: 0%
 >Search、Social、CommerceとAdobe Analyticsの統合があり、検索アカウントの名前を変更した場合は、Adobe アカウントチームにマッピングを更新するように依頼します。
 
 **[!UICONTROL Linked Ad Accounts]:** （ポップアップ認証を使用するアカウントの作成中に表示）同期する広告ネットワークアカウント。 ネットワークログインにリンクされている広告アカウントから選択します。
+
+**[!UICONTROL Access Key]:** （[!DNL ChatGPT Ads] アカウントのみ。必須）広告アカウントへの接続に使用されるアクセスキー。 [!DNL ChatGPT Ads] アカウントはポップアップ認証を使用していません。
+
+**[!UICONTROL Search, Social, & Commerce Tracking]> [!UICONTROL Enable Tracking]:** （[!DNL ChatGPT Ads] アカウントのみ）ランディングページのサフィックス ベースのトラッキングを有効にするかどうかを指定します。 新規アカウントのトラッキングはデフォルトでオフになっています。 [&#x200B; キャンペーンの[!UICONTROL Campaign Tracking] タブ &#x200B;](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)で、個々のキャンペーンのトラッキングを設定することもできます。
+
+追加のランディングページ URL パラメーターを指定するには、[&#x200B; キャンペーンレベル [!UICONTROL Landing Page Suffix]](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)または[広告グループレベル [!UICONTROL Landing Page Suffix]](/help/search-social-commerce/manage/ad-groups/ad-group-settings-chatgpt.md)を使用します。
+
+>[!NOTE]
+>
+>[!DNL ChatGPT Ads]の場合、このトラッキング設定は、[&#x200B; ピクセル &#x200B;](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)および[&#x200B; コンバージョンイベント &#x200B;](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)の作成とは別です。 キャンペーンデータを[!DNL Adobe Analytics]に送信するには、[[!UICONTROL Set up Adobe Analytics] タブ &#x200B;](#adobe-analytics)でレポートスイートも選択します。
 
 **[ログインの詳細]:** （[!DNL Yandex] アカウントのみ）使用するアカウント資格情報：
 
@@ -297,6 +309,8 @@ ht-degree: 0%
 **[!UICONTROL Account Authentication]> [!UICONTROL Re authenticate]:** （ポップアップ認証を使用するアカウントの編集中に表示）接続を更新するか、アカウント権限を更新します。 新しいアクセストークンは、再認証が成功すると自動的に保存されます。
 
 ## [!UICONTROL Setup Tracking] タブ
+
+*[!DNL ChatGPT Ads] アカウントでは利用できません。 代わりに[[!UICONTROL Enter Account Details] タブ &#x200B;](#account-details)でトラッキングを設定します。*
 
 <!-- This should be the name of the whole left side of options -- they're all enabled/disabled depending on whether you enable our tracking -->
 
@@ -365,11 +379,13 @@ Adobe Advertising クリック トラッキングを使用するアカウント�
 >* 最も詳細なレベルのトラッキングテンプレートは、より高いレベルのすべての値を上書きします。 例えば、アカウント設定とキーワード設定の両方に値が含まれている場合、キーワード値が適用されます。
 >* 広告、サイトリンク、またはキーワードレベルでトラッキングテンプレートを更新すると、関連する広告がレビュー用に再送信されます。 承認のために広告を再送信することなく、アカウントレベル、キャンペーンレベル、広告グループレベルでトラッキングテンプレートを更新できます。
 
-## [!UICONTROL Set up Adobe Analytics] タブ
+## [!UICONTROL Set up Adobe Analytics] タブ {#adobe-analytics}
 
 これらの設定は、[[!DNL Adobe Analytics for Advertising] 統合](/help/integrations/analytics/overview.md)を持つ広告主が使用できます。
 
 **[!UICONTROL Adobe Analytics Report Suite]:** （オプション） Search, Social, &amp; Commerceがアドネットワークから収集したデータを送信する1つ以上のAnalytics レポートスイート （アカウントのエンティティ分類とクリックデータを含む）。 この機能は、サポートされている広告ネットワークでのみ使用できます。<!-- What are the repercussions of changing the suites? Timing of updated data? -->
+
+[!DNL ChatGPT Ads] アカウントの場合、キャンペーンデータを受信するレポートスイートを選択し、[[!UICONTROL Enter Account Details] タブ &#x200B;](#account-details)で&#x200B;**[!UICONTROL Enable Tracking]**&#x200B;をオンにします。
 
 レポートスイートにデータを表示するには、（a）アカウントにサーバーサイド AMO ID機能を設定するか、（b）広告主レベルの「[!UICONTROL Enable Advertising reporting in Analytics]」設定を有効にする必要があります。 さらに、広告主の[!DNL Analytics] アカウントは、Search、Social、およびCommerceからデータを受信するように設定する必要があります。 詳しくは、Adobe アカウントチームにお問い合わせください。
 

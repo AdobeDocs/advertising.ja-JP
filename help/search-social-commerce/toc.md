@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '2452'
+source-wordcount: '2449'
 ht-degree: 2%
 ---
 # Adobe Advertising Search, Social &amp; Commerce ガイド {#search-social-commerce}
@@ -64,7 +64,7 @@ ht-degree: 2%
     + [カスタム指標の削除](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-delete.md)
     + [カスタム指標の設定](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-settings.md)
   + 一般的なナビゲーション、編集、選択タスク {#navigation-editing-selection}
-    + [複数の行を選択](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)
+    + [Select複数行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)
     + [カレンダーを使用して日付を指定](/help/search-social-commerce/common-tasks/navigation-editing-selection/calendar.md)
     + [トレンドチャートの表示と非表示](/help/search-social-commerce/common-tasks/navigation-editing-selection/trend-chard-show-hide.md)
     + [管理ビューでのデータの更新](/help/search-social-commerce/common-tasks/navigation-editing-selection/refresh.md)
@@ -256,6 +256,8 @@ ht-degree: 2%
     + [コンバージョン指標を管理するために利用できる機能](/help/search-social-commerce/goals/conversions/conversions-about.md)
     + [Adobe Advertisingのコンバージョン追跡タグを生成して実装する](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)
     + [広告主のコンバージョン指標の管理](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)
+    + [&#x200B; [!DNL ChatGPT Ads]  ピクセルを作成](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)
+    + [&#x200B; [!DNL ChatGPT Ads]  コンバージョンイベントの作成](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)
     + コンバージョンの向上 {#enhanced-conversions}
       + [リードの [!DNL Google Ads] 強化コンバージョンのコンバージョンアクションを作成します](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)
       + [オフラインのコンバージョンデータをアップロードしてコンバージョンを向上](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)
@@ -264,8 +266,8 @@ ht-degree: 2%
 + ターゲティング {#targeting}
   + オーディエンス {#audiences-new-ui}
     + [オーディエンスの管理](/help/search-social-commerce/targeting/audiences/audience-manage.md)
-    + [キャンペーンと広告グループのオーディエンスターゲットの管理](/help/search-social-commerce/targeting/audiences/audience-targets-manage.md)
-    + [キャンペーンと広告グループのオーディエンス除外の管理](/help/search-social-commerce/targeting/audiences/audience-exclusions.md)
+    + [&#x200B; [!DNL Google Ads] および [!DNL Microsoft Advertising]のオーディエンス目標の管理](/help/search-social-commerce/targeting/audiences/audience-targets-manage.md)
+    + [&#x200B; [!DNL Google Ads] および [!DNL Microsoft Advertising]のオーディエンス除外の管理](/help/search-social-commerce/targeting/audiences/audience-exclusions.md)
   + [&#x200B; [!DNL Google Ads] 動的検索ターゲットの管理](/help/search-social-commerce/targeting/dynamic-search-target-manage.md)
   + [プレースメントの管理](/help/search-social-commerce/targeting/placement-manage.md)
 + Library {#library}

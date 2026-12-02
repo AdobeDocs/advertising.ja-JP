@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Optimization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 3c5c46f9f0255612e6caa6e255c79995ef2597bd
+source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
 workflow-type: tm+mt
-source-wordcount: '854'
+source-wordcount: '894'
 ht-degree: 0%
 ---
 # Search、Social、Commerceのコンバージョントラッキングオプション
@@ -34,6 +34,8 @@ Search, Social, &amp; Commerceでは、次の方法で追跡されたコンバ�
 * **Adobe Analytics コンバージョン：**&#x200B;広告主は、すべてのコンバージョンにAdobe Analytics トラッキングを使用します。 このオプションを使用するには、Adobe AdvertisingとAdobe Analyticsの統合が必要です。 詳しくは、「[Adobe Analytics コンバージョントラッキング &#x200B;](conversion-tracking-analytics.md)」を参照してください。
 
 * **[!DNL Google Analytics]コンバージョン：**&#x200B;広告主は[!DNL Google Analytics] タグを使用してすべてのコンバージョンを追跡します。 自動同期されるコンバージョンについて詳しくは、「[[!DNL Google Ads] Search, Social, &amp; Commerce](google-conversion-data.md)」のコンバージョンデータを参照してください。
+
+* **[!DNL ChatGPT Ads]コンバージョン：**&#x200B;広告主[が広告アカウントのコンバージョンイベント &#x200B;](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)を [!DNL ChatGPT Ads]  ピクセル [&#128279;](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)作成および実装します。 [!DNL ChatGPT Ads]で追跡されたコンバージョン、クリックスルーのコンバージョン、およびビュースルーコンバージョンは、[[!UICONTROL Campaigns] ビュー](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-view-about)で利用できます。 この設定は、[&#x200B; ランディングページのサフィックスベースのトラッキングおよび [!DNL Analytics]  レポート &#x200B;](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#account-details)とは別です。
 
 * **広告主によるコンバージョンのトラッキング：** （Search, Social, &amp; Commerce クライアントのみ）広告主は、オンラインとオフラインのコンバージョンデータを任意に組み合わせて、Search, Social, &amp; Commerceにフィードファイルを提供します。 「[EF ID フィードを使用したコンバージョン追跡](feed-efid.md)」および「[&#x200B; トランザクション ID フィードを使用したコンバージョン追跡](feed-transaction-id.md)」を参照してください。
 

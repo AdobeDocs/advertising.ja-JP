@@ -10,9 +10,9 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '1023'
+source-wordcount: '1026'
 ht-degree: 0%
 ---
 # （新しいUI） Adobe Advertising コンバージョントラッキングタグの生成と実装
@@ -28,6 +28,8 @@ ht-degree: 0%
 >この機能は、広告主のweb ページに画像タグまたは[!DNL JavaScript] タグを追加しません。 広告主または代理店に、各タグを挿入するweb ページのリストを提供します。 タグは、web ページを更新するための広告主の通常の手順に従って追加する必要があります。
 
 1. メインメニューで、**[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;をクリックします。
+
+1. 「**[!UICONTROL Other Networks]**」タブをクリックします。
 
 1. メインツールバーで、**[!UICONTROL Conversion Tag]**&#x200B;をクリックします。
 
@@ -99,7 +101,7 @@ Experience Platform ユーザーインターフェイスまたはExperience Plat
 
    1. 「イベント設定」セクションで、次の操作を行います。
 
-      1. 次の値を選択します。
+      1. 次の値をSelectします。
 
          **拡張機能：** `Core`
 

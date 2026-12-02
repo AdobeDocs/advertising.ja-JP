@@ -4,9 +4,9 @@ user-guide-title: Advertising DSP ガイド
 user-guide-description: Advertising DSP を使用してディスプレイ広告戦略を管理、最適化およびレポートするために必要となる、主な機能、タスク、設定およびその他のリソースについて学習します。
 breadcrumb-title: DSP ガイド
 index: true
-source-git-commit: bb51f0b99f757eb01d3132c1c998479600f3f487
+source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
 workflow-type: tm+mt
-source-wordcount: '1116'
+source-wordcount: '1135'
 ht-degree: 3%
 ---
 
@@ -112,6 +112,10 @@ ht-degree: 3%
 + 会話型広告（Beta） {#conversational-ads}
   + [&#x200B; [!DNL ChatGPT] 会話型広告アカウントの管理](/help/dsp/campaign-management/conversational-ads/account-manage.md)
   + [&#x200B; [!DNL ChatGPT] 会話型広告キャンペーン、広告グループ、広告の管理](/help/dsp/campaign-management/conversational-ads/campaign-manage.md)
+  + [&#x200B; [!DNL ChatGPT Ads]のトラッキングピクセルを作成](/help/dsp/campaign-management/conversational-ads/conversion-pixel-create.md)
+  + [&#x200B; [!DNL ChatGPT Ads]のコンバージョンイベントを作成](/help/dsp/campaign-management/conversational-ads/conversion-event-create.md)
+  + [&#x200B; [!DNL ChatGPT Ads]のカスタムオーディエンスの管理](/help/dsp/campaign-management/conversational-ads/audience-manage.md)
+  + [&#x200B; [!DNL ChatGPT Ads]の変更履歴を表示](/help/dsp/campaign-management/conversational-ads/change-history-view.md)
 + 最適化 {#optimization}
   + [Advertising DSPによる施策の最適化](/help/dsp/optimization/optimization-how-dsp-optimizes-campaigns.md)
   + [最適化目標とその活用方法](/help/dsp/optimization/optimization-goals.md)

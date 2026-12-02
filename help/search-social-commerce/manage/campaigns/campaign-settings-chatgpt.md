@@ -14,9 +14,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: dfc12744c168faf53a8ed7e4719e4512f0a1609f
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '296'
+source-wordcount: '543'
 ht-degree: 0%
 ---
 # [!DNL ChatGPT Ads] キャンペーン設定
@@ -39,25 +39,43 @@ ht-degree: 0%
 
 **[!UICONTROL Status]:** キャンペーンの表示ステータス：*アクティブ*&#x200B;または&#x200B;*一時停止*。 新規広告キャンペーンのデフォルトは&#x200B;*アクティブ*&#x200B;です。
 
-**[!UICONTROL Objective]:** キャンペーン目標：*[!UICONTROL Reach]*、*[!UICONTROL Clicks]*、または&#x200B;*[!UICONTROL Conversions]*。 目標は、使用可能な[広告グループ入札オプション &#x200B;](/help/search-social-commerce/manage/ad-groups/ad-group-settings-chatgpt.md)を決定します。ターゲット CPC入札はクリックに対してサポートされ、ターゲット CPA入札はコンバージョンに対してサポートされます。 ターゲット CPCおよびターゲット CPA入札は、リーチキャンペーンでは使用できません。
+**[!UICONTROL Objective]:** キャンペーン目標：*[!UICONTROL Reach]*、*[!UICONTROL Clicks]*、または&#x200B;*[!UICONTROL Conversions]*。 目標は、使用可能な[広告グループ入札オプション &#x200B;](/help/search-social-commerce/manage/ad-groups/ad-group-settings-chatgpt.md)を決定します。ターゲット CPC入札はクリックに対してサポートされ、ターゲット CPA入札はコンバージョンに対してサポートされます。 ターゲット CPCおよびターゲット CPA入札は、リーチキャンペーンでは使用できません。 キャンペーンを保存した後で目的を変更することはできません。
 
-**[!UICONTROL Billing event]:** （目標[!UICONTROL Conversions]を持つ新しいキャンペーン）クリック数またはインプレッション数に基づいて課金されているかどうか。 デフォルトはクリック数です。 目標によってキャンペーンの最適化対象が決まり、請求イベントによって請求方法が決まります。 キャンペーンを保存した後に請求イベントを変更することはできません。
+**[!UICONTROL Billing Event]:** （目標を持つキャンペーン [!UICONTROL Conversions]）請求の基準が&#x200B;*[!UICONTROL Impressions (CPM)]*&#x200B;か&#x200B;*[!UICONTROL Clicks (CPC)]*&#x200B;かのどちらかです。 新規キャンペーンのデフォルトは&#x200B;*[!UICONTROL Impressions (CPM)]*&#x200B;です。 目標によってキャンペーンの最適化対象が決まり、請求イベントによって請求方法が決まります。
 
-**[!UICONTROL Location Targets]:** ターゲットとして含めるユーザーの地理的な場所をサポートしています。 デフォルトでは、サポートされているすべての場所がターゲットになっています。 場所の任意の組み合わせにユーザーを含める（ただし、除外しない）対象を絞り込むことができます。
+**[!UICONTROL Conversion events]:** キャンペーンに関連付けるアカウントの既存のコンバージョンイベント：
+
+* 目的&#x200B;*[!UICONTROL Conversions]*&#x200B;を持つ新しいキャンペーンの場合は、イベントを1つだけ選択します。 キャンペーンを保存した後でイベントを変更することはできません。
+
+* 目的が&#x200B;*[!UICONTROL Clicks]*&#x200B;または&#x200B;*[!UICONTROL Reach]*&#x200B;のキャンペーンの場合は、オプションで複数のイベントを選択できます。
+
+[&#x200B; コンバージョンイベント &#x200B;](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)を[!UICONTROL Goals] > [!UICONTROL Conversions] > [!UICONTROL ChatGPT Ads]から作成できます。 パフォーマンスを表示するには、[&#x200B; コンバージョン指標をキャンペーンビュー](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-set-edit-sort-icon.md)に追加します。
+
+**[!UICONTROL Location Targets]:** ターゲットとして含めるか、キャンペーンから除外するユーザーの地理的な場所をサポートしています。 デフォルトでは、サポートされているすべての場所がターゲットになっています。
 
 * すべての場所をターゲットにするには、場所を選択しないでください。
 
-* 場所とその子の場所を含めるには、隣接する円をクリックします。
+* 場所とその子の場所を含めるには、隣接する円を1回クリックします。
+
+* 場所とその子の場所を除外するには、隣接する円を2回クリックします。
 
 * 場所をサブコンポーネント（地域、地域、都市など）に展開するには、場所名をクリックします。
 
 * 場所を検索するには、入力フィールドに場所の最初の3文字を入力または貼り付けます。
 
-**[!UICONTROL Budget Type]:** キャンペーン予算の種類：*日別予算*&#x200B;または&#x200B;*生涯*。 キャンペーンを保存した後で予算タイプを変更することはできません。
+**[!UICONTROL Platform Targets]:** （オプション）広告を実行できるデバイス プラットフォーム：*[!UICONTROL Android app]*、*[!UICONTROL Android web]*、*[!UICONTROL Desktop web]*、*[!UICONTROL iOS app]*、および&#x200B;*[!UICONTROL iOS web]*。 デフォルトでは、すべてのプラットフォームが選択されています。 ターゲティングを絞り込むには、ターゲットにしないプラットフォームを削除します。 少なくとも1つのプラットフォームをターゲットにする必要があります。
 
-**[!UICONTROL Budget]:**&#x200B;指定したキャンペーンタイプの予算。
+**[!UICONTROL Landing Page Suffix]:** （オプション）情報を追跡するためにランディングページ URLの末尾に追加するパラメーター。 例：`param1=value1&param2=value2`。
 
-**[!UICONTROL Conversion events]:** （オプション）キャンペーンに関連付けるために[!DNL ChatGPT Ads]内で設定された既存のコンバージョンイベント。 **注：**&#x200B;追跡された[!DNL OpenAI]件のコンバージョンのパフォーマンスデータは、Search, Social, &amp; Commerceでは利用できません。 [!DNL ChatGPT Ads Manager]内の[!DNL OpenAI]で追跡されたコンバージョンを監視します。
+**[!UICONTROL Include audience]:** （オプション） ユーザーがキャンペーンで広告を表示する資格があるアカウントの既存の[&#x200B; カスタムオーディエンス &#x200B;](/help/search-social-commerce/targeting/audiences/audience-manage.md#audience-chatgpt-create)。 準備が整い、少なくとも25,000人のユーザーが一致するオーディエンスのみが選択可能です。 オーディエンスサイズは、正確なカウントではなく範囲として表示されます。
+
+**[!UICONTROL Exclude audience]:** （オプション）ユーザーがキャンペーンで広告を表示しないアカウントの既存の[&#x200B; カスタムオーディエンス &#x200B;](/help/search-social-commerce/targeting/audiences/audience-manage.md#audience-chatgpt-create)です。 準備ができているオーディエンスのみが選択可能です。 マッチングされたユーザーが25,000人未満の「準備完了」オーディエンスは、含めることができませんが除外できます。
+
+処理中のオーディエンス、一致したユーザーがいないオーディエンス、処理に失敗したオーディエンスは、含めたり除外したりできません。
+
+**[!UICONTROL Budget type]:** キャンペーン予算の種類：*[!UICONTROL Daily budget]*&#x200B;または&#x200B;*[!UICONTROL Campaign total budget]*。 キャンペーンを保存した後で予算タイプを変更することはできません。
+
+**[!UICONTROL Budget]:** アカウントの通貨で、指定された予算タイプの予算。 1日当たりの予算は25件、キャンペーン総予算は100件までです。
 
 <!-- **[!UICONTROL Start Date]:** -->
 
@@ -67,6 +85,14 @@ ht-degree: 0%
 
 {{$include /help/_includes/end-date.md}}
 
+## [!UICONTROL Campaign Tracking] タブ
+
+**[!UICONTROL Enable Tracking]:** キャンペーンの[!UICONTROL Search, Social, & Commerce Tracking]からランディングページ サフィックスベースのトラッキングを有効にするかどうかを指定します。 新しいキャンペーンでは、まずアカウントのトラッキング設定を使用します。 個々のキャンペーンの設定を変更できます。
+
+キャンペーンデータを[!DNL Adobe Analytics]に送信するには、アカウント設定[&#128279;](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#adobe-analytics)の「[!UICONTROL Set up Adobe Analytics]」タブでレポートスイートも選択します。
+
 >[!MORELIKETHIS]
 >
 >* [&#x200B; キャンペーンの管理](campaign-manage.md)
+>* [&#x200B; ピクセル  [!DNL ChatGPT Ads] を作成](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)
+>* [&#x200B; コンバージョンイベントを作成 [!DNL ChatGPT Ads] します](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)

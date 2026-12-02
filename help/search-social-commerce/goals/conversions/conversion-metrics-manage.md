@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '932'
+source-wordcount: '950'
 ht-degree: 0%
 ---
 # （新しいUI）広告主のコンバージョン指標の管理
@@ -59,7 +59,9 @@ ht-degree: 0%
 
 ## 広告主が追跡したコンバージョン指標の表示
 
-* メインメニューで、**[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;をクリックします。
+1. メインメニューで、**[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;をクリックします。
+
+1. 「**[!UICONTROL Other Networks]**」タブをクリックします。
 
 広告主向けに収集されたすべてのコンバージョン指標と、それらに割り当てられたさまざまな表示名が一覧表示されます。 各指標の行には、指標のソースが含まれます。
 
@@ -74,6 +76,8 @@ ht-degree: 0%
 > [!DNL Google Analytics]&#x200B;[&#128279;](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-about.md)からの指標の場合、統合を更新または再認証すると、表示名に対する手動での変更はすべて上書きされます。 同様に、[!DNL Google Analytics]内の名前の変更は、統合を[更新](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-edit.md)または[再認証](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-reauthenticate.md)しない限り無視されます。
 
 1. メインメニューで、**[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;をクリックします。
+
+1. 「**[!UICONTROL Other Networks]**」タブをクリックします。
 
 1. リスト [をツールバー](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md)または[列の見出し](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md)からフィルタリングします。
 
@@ -91,6 +95,8 @@ ht-degree: 0%
 
 1. メインメニューで、**[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;をクリックします。
 
+1. 「**[!UICONTROL Other Networks]**」タブをクリックします。
+
    広告主向けに収集されたすべてのコンバージョン指標と、表示用に指定されたさまざまな名前が一覧表示されます。
 
 1. （オプション）ツールバー[&#128279;](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md)または[列の見出し](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md)からリスト をフィルタリングします。
@@ -101,9 +107,9 @@ ht-degree: 0%
 
    * 複数の指標を表示または非表示にするには、次の操作を行います。
 
-     1. 各コンバージョン指標の横にあるチェックボックスをオンにします。
+     1. 各コンバージョン指標の横にあるチェックボックスをSelectします。
 
-        複数の行を選択する際のヒントについては、「[複数の行を選択](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)」を参照してください。
+        複数行を選択する際のヒントについては、「[Select複数行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)」を参照してください。
 
      1. バルクアクションツールバーで、![表示](/help/search-social-commerce/assets/visible.png "表示")をクリックして指標を表示するか、![表示オフ](/help/search-social-commerce/assets/visibility-off.png "表示オフ")をクリックして指標を非表示にします。
 
@@ -116,6 +122,8 @@ ht-degree: 0%
 ### フィルタリングされたデータ行を含むレポートを生成する
 
 1. メインメニューで、**[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;をクリックします。
+
+1. 「**[!UICONTROL Other Networks]**」タブをクリックします。
 
 1. データをダウンロードするコンバージョンを指定します。
 
@@ -139,6 +147,8 @@ ht-degree: 0%
 
 1. メインメニューで、**[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;をクリックします。
 
+1. 「**[!UICONTROL Other Networks]**」タブをクリックします。
+
 1. データテーブルの上にあるツールバーで、![&#x200B; レポートをダウンロード &#x200B;](/help/search-social-commerce/assets/download.png " レポートをダウンロード ") **[!UICONTROL Reports]**&#x200B;をクリックします。
 
 1. [!UICONTROL Grid Reports] ダイアログの[!UICONTROL Recently Generated] リストで、ファイル名の横にある![&#x200B; ダウンロード &#x200B;](/help/search-social-commerce/assets/download.png " ダウンロード ")をクリックします。
@@ -148,6 +158,8 @@ ht-degree: 0%
 ### 完了済みレポートの削除
 
 1. メインメニューで、**[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;をクリックします。
+
+1. 「**[!UICONTROL Other Networks]**」タブをクリックします。
 
 1. データテーブルの上にあるツールバーで、![&#x200B; ダウンロード &#x200B;](/help/search-social-commerce/assets/download.png " ダウンロード ")**[!UICONTROL Reports]**&#x200B;をクリックします。
 
