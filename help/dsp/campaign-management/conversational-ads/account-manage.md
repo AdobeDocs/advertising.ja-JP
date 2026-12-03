@@ -19,7 +19,7 @@ ht-degree: 0%
 
 *Beta機能*
 
-DSP](about.md)で[[!DNL ChatGPT Ads] 会話型広告アカウントを作成および管理します。」
+DSP[&#128279;](about.md)で[!DNL ChatGPT Ads] 会話型広告アカウントを作成および管理します。」
 
 ## [!UICONTROL Conversational Ads Beta] > [!UICONTROL Accounts] ビュー {#accounts-view}
 
@@ -89,7 +89,7 @@ DSP](about.md)で[[!DNL ChatGPT Ads] 会話型広告アカウントを作成お�
 
    * **[!UICONTROL Accounts]** ビューで、広告主を選択し、**[!UICONTROL Create Account]**&#x200B;をクリックします。
 
-1. [ アカウント設定](#account-settings)を指定します。
+1. [&#x200B; アカウント設定](#account-settings)を指定します。
 
 1. 「**[!UICONTROL I agree to these terms and conditions.]**」チェックボックスをSelectします。
 
@@ -105,7 +105,7 @@ DSP](about.md)で[[!DNL ChatGPT Ads] 会話型広告アカウントを作成お�
 
 1. **[!UICONTROL Accounts]** ビューで、アカウント行の上にカーソルを置き、**[!UICONTROL ...]>[!UICONTROL Edit account]**&#x200B;をクリックします。
 
-1. [ アカウント設定](#account-settings)を編集します。
+1. [&#x200B; アカウント設定](#account-settings)を編集します。
 
 1. **[!UICONTROL Save changes]**&#x200B;をクリックします。
 
@@ -151,9 +151,9 @@ DSP](about.md)で[[!DNL ChatGPT Ads] 会話型広告アカウントを作成お�
 
 **[!UICONTROL Enable Tracking]:**&#x200B;新しいキャンペーンのデフォルトのトラッキング設定を設定します。 ランディングページのサフィックスベースのトラッキングを使用して、トラッキングを有効にして、キャンペーンのパフォーマンスを取得および測定します。 新規アカウントのトラッキングはデフォルトで無効になっています。 Adobe Analytics measurementの場合、まず[広告主の統合を確認します](about.md#analytics-tracking)。次に、アカウントのトラッキングを有効にし、トラッキングとレポートに使用する1つ以上の[!DNL Analytics] レポートスイートを選択します。
 
-アカウントの設定に関係なく、[ キャンペーン設定](campaign-manage.md#campaign-settings)で個々のキャンペーンのトラッキングを有効または無効にできます。
+アカウントの設定に関係なく、[&#x200B; キャンペーン設定](campaign-manage.md#campaign-settings)で個々のキャンペーンのトラッキングを有効または無効にできます。
 
-ピクセルベースのコンバージョン測定には、個別の[ トラッキングピクセル ](conversion-pixel-create.md)と[ コンバージョンイベント ](conversion-event-create.md)が必要です。
+ピクセルベースのコンバージョン測定には、個別の[&#x200B; トラッキングピクセル &#x200B;](conversion-pixel-create.md)と[&#x200B; コンバージョンイベント &#x200B;](conversion-event-create.md)が必要です。
 
 **[!UICONTROL Adobe Analytics Report Suite]:**&#x200B;この[!DNL ChatGPT Ads] アカウントのトラッキングとレポートのデータを受信する広告主の利用可能な[!DNL Analytics] レポートスイートの1つ以上。 このアカウント固有の選択は、広告主の[!DNL Analytics]統合設定とは別です。
 
@@ -161,5 +161,5 @@ DSP](about.md)で[[!DNL ChatGPT Ads] 会話型広告アカウントを作成お�
 
 >[!MORELIKETHIS]
 >
->* DSP](about.md)の[会社概要 [!DNL ChatGPT Ads] 
+>* DSP[&#128279;](about.md)の会社概要 [!DNL ChatGPT Ads] 
 >* [会話型広告キャンペーンの管理](campaign-manage.md)

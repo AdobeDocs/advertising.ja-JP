@@ -19,7 +19,7 @@ ht-degree: 0%
 
 *Beta機能*
 
-[会話型広告アカウント ](account-manage.md)のキャンペーン、広告グループ、広告に対する変更を確認します。 履歴は、変更された属性、古い値と新しい値、変更を加えたユーザー、変更がいつ発生したかを識別します。
+[会話型広告アカウント &#x200B;](account-manage.md)のキャンペーン、広告グループ、広告に対する変更を確認します。 履歴は、変更された属性、古い値と新しい値、変更を加えたユーザー、変更がいつ発生したかを識別します。
 
 >[!NOTE]
 >
@@ -41,6 +41,6 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
->* DSP](about.md)の[会社概要 [!DNL ChatGPT Ads] 
+>* DSP[&#128279;](about.md)の会社概要 [!DNL ChatGPT Ads] 
 >* [会話型広告キャンペーンの管理](campaign-manage.md)
 >* [会話型広告アカウントの管理](account-manage.md)

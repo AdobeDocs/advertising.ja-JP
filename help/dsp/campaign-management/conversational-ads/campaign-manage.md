@@ -19,7 +19,7 @@ ht-degree: 0%
 
 *Beta機能*
 
-[会話型広告アカウント ](account-manage.md)内の[!DNL ChatGPT Ads]件のキャンペーン、広告グループ、チャットカード広告を管理します。
+[会話型広告アカウント &#x200B;](account-manage.md)内の[!DNL ChatGPT Ads]件のキャンペーン、広告グループ、チャットカード広告を管理します。
 
 月末に、他の請求書とともに[!DNL ChatGPT Ads]の使用状況に対する請求が行われます。 お支払いに関するご質問は、Adobeのアカウントチームにお問い合わせください。
 
@@ -53,7 +53,7 @@ ht-degree: 0%
 
 キャンペーンを作成する際は、オプションで最初の広告グループと広告を作成できます。 各ステップでは、**[!UICONTROL Next]**&#x200B;をクリックするとすぐにエンティティが作成されるので、前のステップに戻すことはできません。後で変更する必要がある場合は、ウィザードを閉じたら編集します。
 
-[!UICONTROL Conversions]目標を持つキャンペーンの場合、最初に[ アカウントのコンバージョンイベント ](conversion-event-create.md)を作成します。
+[!UICONTROL Conversions]目標を持つキャンペーンの場合、最初に[&#x200B; アカウントのコンバージョンイベント &#x200B;](conversion-event-create.md)を作成します。
 
 1. メインメニューで、**[!UICONTROL Conversational Ads Beta]**&#x200B;をクリックします。
 
@@ -63,7 +63,7 @@ ht-degree: 0%
 
 1. 右上で、**[!UICONTROL Create]>[!UICONTROL Campaign]**&#x200B;をクリックします。
 
-1. [ キャンペーン設定](#campaign-settings)を指定します。
+1. [&#x200B; キャンペーン設定](#campaign-settings)を指定します。
 
 1. **[!UICONTROL Next]**&#x200B;をクリックして、キャンペーン設定を保存します。
 
@@ -101,7 +101,7 @@ ht-degree: 0%
 
 1. 行の上にカーソルを置き、**[!UICONTROL ...]>[!UICONTROL Edit]**&#x200B;をクリックします。
 
-1. [ キャンペーン設定](#campaign-settings)を編集します。
+1. [&#x200B; キャンペーン設定](#campaign-settings)を編集します。
 
 1. **[!UICONTROL Save]**&#x200B;をクリックします。
 
@@ -115,15 +115,15 @@ ht-degree: 0%
 
 **[!UICONTROL Billing event]:** （目標が[!UICONTROL Conversions]のキャンペーンのみ）請求方法：*クリック （CPC）* （デフォルト）または&#x200B;*インプレッション （CPM）*。 キャンペーンの作成後に請求イベントを変更することはできません。 目標が[!UICONTROL Reach]のキャンペーンはインプレッションに対して課金され、目標が[!UICONTROL Clicks]のキャンペーンはクリックに対して課金されます。
 
-**[!UICONTROL Conversion event]**&#x200B;または&#x200B;**[!UICONTROL Conversion events]:** キャンペーンに使用するアカウントの[ コンバージョンイベント ](conversion-event-create.md):
+**[!UICONTROL Conversion event]**&#x200B;または&#x200B;**[!UICONTROL Conversion events]:** キャンペーンに使用するアカウントの[&#x200B; コンバージョンイベント &#x200B;](conversion-event-create.md):
 
 * [!UICONTROL Conversions]目標を持つキャンペーンでは、1つのイベントで最適化する必要があります。 キャンペーンの作成後にイベントを変更することはできません。
 
 * [!UICONTROL Reach]または[!UICONTROL Clicks]目標を持つキャンペーンは、オプションで複数のイベントを追跡できます。 選択したイベントは後で変更できます。
 
-**[!UICONTROL Enable Tracking]:** キャンペーンのランディングページ サフィックス ベースの追跡を有効にするかどうか。 新しいキャンペーンでは、デフォルトで[ アカウントのトラッキング設定](account-manage.md#account-settings)が使用されます。 個々のキャンペーンのトラッキング設定を変更できます。
+**[!UICONTROL Enable Tracking]:** キャンペーンのランディングページ サフィックス ベースの追跡を有効にするかどうか。 新しいキャンペーンでは、デフォルトで[&#x200B; アカウントのトラッキング設定](account-manage.md#account-settings)が使用されます。 個々のキャンペーンのトラッキング設定を変更できます。
 
-トラッキングを有効にすると、DSPは[!DNL OpenAI]に送信するランディングページサフィックスの`ef_id` トラッキングパラメーターを管理します。 Adobe Analytics統合を持つアカウントの場合、DSPはAMO ID （`s_kwcid`） パラメーターも管理します。 Adobe Analytics measurementの場合、[ アカウント設定](account-manage.md#account-settings)で[!DNL ChatGPT Ads] アカウントデータが送信される[!DNL Analytics] レポートスイートを確認できます。
+トラッキングを有効にすると、DSPは[!DNL OpenAI]に送信するランディングページサフィックスの`ef_id` トラッキングパラメーターを管理します。 Adobe Analytics統合を持つアカウントの場合、DSPはAMO ID （`s_kwcid`） パラメーターも管理します。 Adobe Analytics measurementの場合、[&#x200B; アカウント設定](account-manage.md#account-settings)で[!DNL ChatGPT Ads] アカウントデータが送信される[!DNL Analytics] レポートスイートを確認できます。
 
 [!UICONTROL Enable Tracking]設定は、[!DNL OpenAI] トラッキングピクセルおよびコンバージョンイベントとは別です。
 
@@ -135,9 +135,9 @@ ht-degree: 0%
 
 **[!UICONTROL Platforms]:**&#x200B;広告を実行するプラットフォーム：*Android アプリ*、*Android web*、*デスクトップ web*、*iOS アプリ*、*iOS web*。 デフォルトでは、すべてのプラットフォームが選択されています。 Selectを導入しましょう。
 
-**[!UICONTROL Include audience]:** （オプション）ターゲットにする1つ以上の[ カスタムオーディエンス ](audience-manage.md)。 対応オーディエンスは、少なくとも25,000人のマッチングされたユーザーを含むだけです。
+**[!UICONTROL Include audience]:** （オプション）ターゲットにする1つ以上の[&#x200B; カスタムオーディエンス &#x200B;](audience-manage.md)。 対応オーディエンスは、少なくとも25,000人のマッチングされたユーザーを含むだけです。
 
-**[!UICONTROL Exclude audience]:** （オプション）除外する1つ以上の[ カスタムオーディエンス ](audience-manage.md)。 オーディエンスの準備は必要ですが、除外のために一致するユーザーの最小数はありません。 同じオーディエンスを含めることも除外することもできません。
+**[!UICONTROL Exclude audience]:** （オプション）除外する1つ以上の[&#x200B; カスタムオーディエンス &#x200B;](audience-manage.md)。 オーディエンスの準備は必要ですが、除外のために一致するユーザーの最小数はありません。 同じオーディエンスを含めることも除外することもできません。
 
 **[!UICONTROL Budget type]:** *日別予算*&#x200B;または&#x200B;*生涯予算*。
 
@@ -175,7 +175,7 @@ ht-degree: 0%
 
 1. 行の上にカーソルを置き、**[!UICONTROL ...]>[!UICONTROL Edit]**&#x200B;をクリックします。
 
-1. [広告グループ ](#ad-group-settings)の設定を編集します。
+1. [広告グループ &#x200B;](#ad-group-settings)の設定を編集します。
 
 1. **[!UICONTROL Save]**&#x200B;をクリックします。
 
@@ -293,8 +293,8 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
->* DSP](about.md)の[会社概要 [!DNL ChatGPT Ads] 
+>* DSP[&#128279;](about.md)の会社概要 [!DNL ChatGPT Ads] 
 >* [会話型広告アカウントの管理](account-manage.md)
->* [ コンバージョンイベントの作成](conversion-event-create.md)
->* [ カスタムオーディエンスの管理](audience-manage.md)
+>* [&#x200B; コンバージョンイベントの作成](conversion-event-create.md)
+>* [&#x200B; カスタムオーディエンスの管理](audience-manage.md)
 >* [変更履歴を表示](change-history-view.md)
