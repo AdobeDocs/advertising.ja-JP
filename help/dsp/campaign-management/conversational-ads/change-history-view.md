@@ -10,16 +10,16 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: a1a248de9e2ba8905be701a0387f2bc52e23b38c
+source-git-commit: 5c8abd9803b9b84634160c93c29da110e232b2a0
 workflow-type: tm+mt
-source-wordcount: '145'
+source-wordcount: '147'
 ht-degree: 0%
 ---
 # [!DNL ChatGPT Ads]の変更履歴を表示
 
 *Beta機能*
 
-[会話型広告アカウント &#x200B;](account-manage.md)のキャンペーン、広告グループ、広告に対する変更を確認します。 履歴は、変更された属性、古い値と新しい値、変更を加えたユーザー、変更がいつ発生したかを識別します。
+[会話型広告アカウント ](account-manage.md)のキャンペーン、広告グループ、広告に対する変更を確認します。 履歴は、変更された属性、古い値と新しい値、変更を加えたユーザー、変更がいつ発生したかを識別します。
 
 >[!NOTE]
 >
@@ -41,5 +41,6 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
+>* DSP](about.md)の[会社概要 [!DNL ChatGPT Ads] 
 >* [会話型広告キャンペーンの管理](campaign-manage.md)
 >* [会話型広告アカウントの管理](account-manage.md)
