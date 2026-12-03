@@ -8,9 +8,9 @@ product_v2:
 feature_v2:
   - id: d26a7c77-52b3-5c68-80ee-315aaaaee689
     internal-label: Search Alerts
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 9be24f1fec8843d43a2e55c22d00957fae0c9a3a
 workflow-type: tm+mt
-source-wordcount: '1223'
+source-wordcount: '1285'
 ht-degree: 0%
 ---
 # （新しいUI）カスタムアラートの管理
@@ -77,11 +77,9 @@ ht-degree: 0%
 
    * 任意のページの右上にある「![&#x200B; カスタムアラート &#x200B;](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ") > **[!UICONTROL View Custom Alerts]**」をクリックすると、「[!UICONTROL Alert Templates]」タブが開きます。 **[!UICONTROL Create Alert]**&#x200B;をクリックします。
 
-1. [&#x200B; アラート設定](#alert-template-settings)を&#x200B;**[!UICONTROL Entity]**、**[!UICONTROL Date Range]**、**[!UICONTROL Filters]**&#x200B;および&#x200B;**[!UICONTROL Scheduling and Delivery]** タブで指定します。
+1. [!UICONTROL Create Custom Alert] フォームで、[&#x200B; アラート設定](#alert-template-settings)を指定します：**[!UICONTROL Alert name]**、**[!UICONTROL What entity to monitor?]**、**[!UICONTROL Alert me when]**、**[!UICONTROL Data Window]**、および&#x200B;**[!UICONTROL Notify me]**。
 
-   タブ間を移動するには、タブ名（「フィルター」など）をクリックするか、右下の&#x200B;**[!UICONTROL Next]**&#x200B;をクリックします。
-
-1. 「[!UICONTROL Summary]」タブで、「**[!UICONTROL Create Alert]**」をクリックします。
+1. **[!UICONTROL Create Alert]**&#x200B;をクリックします。
 
 ## カスタムアラートテンプレートの編集 {#alert-template-edit}
 
@@ -91,11 +89,11 @@ ht-degree: 0%
 
 1. テンプレート名の横にある「![編集](/help/search-social-commerce/assets/edit-new.png "編集")」をクリックします。
 
-1. [!UICONTROL Edit Custom Alert] ウィンドウで、**[!UICONTROL Date Range]**、**[!UICONTROL Filters]**、および&#x200B;**[!UICONTROL Scheduling and Delivery]** タブの[&#x200B; アラート設定](#alert-template-settings)を編集します。
+1. [!UICONTROL Edit Custom Alert] フォームで、**[!UICONTROL Alert name]**&#x200B;と&#x200B;**[!UICONTROL Alert me when]**、**[!UICONTROL Data Window]**、**[!UICONTROL Notify me]**&#x200B;の設定を含む[&#x200B; アラート設定](#alert-template-settings)を編集します。
 
-   タブ間を移動するには、タブ名（「フィルター」など）をクリックするか、右下の&#x200B;**[!UICONTROL Next]**&#x200B;をクリックします。
+   アラートテンプレートの編集時に、監視対象エンティティのタイプを変更することはできません。
 
-1. 「[!UICONTROL Summary]」タブで、「**[!UICONTROL Update Alert]**」をクリックします。
+1. **[!UICONTROL Update Alert]**&#x200B;をクリックします。
 
 ## カスタムアラートテンプレートの一時停止 {#alert-template-pause}
 
@@ -127,15 +125,19 @@ ht-degree: 0%
 
 ## カスタムアラートテンプレート設定 {#alert-template-settings}
 
-| Tab | パラメーター | 説明 |
+| セクション | パラメーター | 説明 |
 |--- |--- |--- |
-|  | [!UICONTROL Name] | アラート名。 5文字以上を含める必要があります。 |
-| [!UICONTROL Date Range] | [!UICONTROL Select Entity] | 評価するエンティティの種類：<i>[!UICONTROL Portfolio]</i>、<i>[!UICONTROL Campaign]</i>、または<i>[!UICONTROL Ad Group]</i>。 |
-| [!UICONTROL Date Range] | [!UICONTROL Period] | アラートの条件を評価する日付範囲。 指標は、日付範囲をまたいで集計して評価されます。 オプションの範囲は&#x200B;*[!UICONTROL Yesterday]*&#x200B;から&#x200B;*[!UICONTROL Last 180 Days]*&#x200B;です。<br><br>[!UICONTROL increases by]または[!UICONTROL decreases by]を使用するフィルターの場合、Search, Social, &amp; Commerceは、前の比較期間を自動的に選択します。 例えば、[!UICONTROL Last 7 Days]と[!UICONTROL Previous 7 Days]を比較します。 [!UICONTROL Filters] タブの[!UICONTROL Comparing:] テキストは、両方の期間を識別します。 |
-| [!UICONTROL Filters] | \[定義されたフィルター\] | [!UICONTROL Scheduling and Delivery] タブで指定された時点でアラートをトリガーするための条件。 使用可能な列は、エンティティタイプによって異なります。 すべてのフィルターはブール関数ANDを使用して結合されます。つまり、指定したすべての条件を満たす必要があります。<ul><li><p>フィルターを追加するには、次の操作を行います。<p><ol><li><p>（オプション）列名をテキスト文字列でフィルタリングするには、[!UICONTROL ADD FILTER]入力フィールドに検索文字列を入力します。</p></li><li><p>列リストで、列名を選択します。</p></li><li><p>列にフィルターを定義します。</p></li><ul><li><p>（入力フィールドのないフィルター） 2番目のメニューの横にある![下向き矢印](/help/search-social-commerce/assets/arrow-down-expand.png "下向き矢印")をクリックし、含める各値の横にあるチェックボックスを選択します。</p></li><li><p>（入力フィールドを持つその他のすべてのフィルター） 2番目のメニューから演算子を選択し、該当する値を入力します。</p><p>例えば、「クリック数」列を選択し、100回を超えるクリック数の行のみを返す場合は、「より大きい」を選択し、入力フィールドに100と入力します。</p><p>データ型に応じて、使用可能な演算子には、<i>1&rbrace;より大きい、<i>より小さい</i>、<i>等しい</i>、<i>含む</i>、<i>含まない</i>、<i>から始まる</i>、<i>値なし</i>、<i>値なし</i>、</i>前</i>後<i>または<i>日付3&rbrace;が含まれます。</i><i></i><i></i></p><p>サポートされている数値指標の場合は、[!UICONTROL increases by]または[!UICONTROL decreases by]を選択して、日付範囲をまたいでパフォーマンスを比較することもできます。 これらの演算子は、[!UICONTROL Budget]などのプロパティでは使用できません。 少なくともその金額の増減を識別するには、正の金額を入力し、以下に示す[!UICONTROL Date comparison format]を選択します。</p><p>**注意：** テキスト値では、大文字と小文字は区別されません。 例えば、名前に「ローン」が付いたキャンペーンで絞り込むと、「消費者ローン」や「ローン申し込み」などの結果が得られます。</p></li></ol><li><p>フィルターを削除するには、フィルター定義の横にある![削除](/help/search-social-commerce/assets/delete.png "削除")をクリックします。</p></li></ul> |
-| [!UICONTROL Filters] | [!UICONTROL Date comparison format] | （1つ以上のフィルターで[!UICONTROL increases by]または[!UICONTROL decreases by]が使用されている場合）選択した期間と比較期間の間の変化を表現する方法：<ul><li><i>[!UICONTROL Variance(#)]</i> （既定値）：変更を数値として表現します。 比較フィルターの値には、「#」というサフィックスが表示されます。</li><li><i>[!UICONTROL Percentage(%)]</i>：変更をパーセントで表現します。 比較フィルターの値には、%接尾辞が表示されます。</li></ul>選択した形式は、アラートで日付比較を使用するすべての指標に適用されます。 他のフィルターには影響しません。 形式を変更しても、入力した値は変換されません。必要に応じて比較フィルターの値を確認して調整してください。 |
-| [!UICONTROL Scheduling and Delivery] | [!UICONTROL Trigger this Alert] \[when\] | アラートが指定された条件フィルターをチェックする頻度と、すべての条件が満たされると、メール通知を送信する頻度：<ul><li><p>[!UICONTROL Daily at <*NN*> `[AM\|PM]`]</p></li><li><p>[!UICONTROL Weekly on <*週の日*> （&lt;*NN*> `[AM\|PM]`]）</p></li><li><p>[!UICONTROL Every month on <*日NN*> （&lt;*NN*> `[AM\|PM]`]）</p></li></ul>**注：**&#x200B;この値は、評価期間には影響しません。 |
-|  | [!UICONTROL Email Recipients] | （アラートテンプレートの作成者のみが編集できます。他のユーザーは読み取り専用）登録済み検索、ソーシャル、およびCommerce ユーザーがアラートがトリガーされたときに通知を送信する。 デフォルトでは、ユーザーアカウントの名前が選択されています。 オプションで、広告主のデータへのアクセス権を持つユーザーを追加または削除します。<br><br> アラートに最大1000件のレコードが含まれる場合、アラートのCSV バージョンがメールメッセージに添付されます。 |
+|  | [!UICONTROL Alert name] | アラートの一意の名前。 5文字以上を含める必要があります。 |
+|  | [!UICONTROL What entity to monitor?] | （新しいアラートテンプレートのみ）評価するエンティティタイプ : <i>[!UICONTROL Portfolio]</i>、<i>[!UICONTROL Campaign]</i>、<i>[!UICONTROL Ad Group]</i>、<i>[!UICONTROL Keyword]</i>、<i>[!UICONTROL Ad]</i>、<i>[!UICONTROL Account]</i>、または<i>[!UICONTROL Product Group]</i>。 |
+| [!UICONTROL Alert me when] | \[定義された条件\] | [!UICONTROL Notify me]で指定された時刻にアラートをトリガーするための条件。 使用可能な列は、エンティティタイプによって異なります。 すべての条件はブール関数ANDを使用して結合されます。つまり、指定したすべての条件を満たす必要があります。<ul><li><p>条件を定義するには、次の操作を行います。</p><ol><li><p>[!UICONTROL Select Condition] メニューで、列名を選択します。 オプションで、列名をフィルタリングするテキスト文字列を入力します。</p></li><li><p>列の条件を定義します。</p><ul><li><p>（入力フィールドのない条件） 2番目のメニューの横にある![下向き矢印](/help/search-social-commerce/assets/arrow-down-expand.png "下向き矢印")をクリックし、含める各値の横にあるチェックボックスを選択します。</p></li><li><p>（入力フィールドを持つその他のすべての条件） 2番目のメニューから演算子をSelectしてから、該当する値を入力します。</p><p>例えば、[!UICONTROL Clicks]列を選択し、100 クリックを超える行のみを返す場合は、[!UICONTROL greater than]を選択して、入力フィールドに100と入力します。</p><p>データ型に応じて、使用可能な演算子には<i>[!UICONTROL greater than]</i>、<i>[!UICONTROL less than]</i>、<i>[!UICONTROL equals]</i>、<i>[!UICONTROL contains]</i>、<i>[!UICONTROL doesn't contain]</i>、<i>[!UICONTROL starts with]</i>、<i>[!UICONTROL ends with]</i>、<i>[!UICONTROL no value]</i>、<i>[!UICONTROL has value]</i>、<i>[!UICONTROL before]</i>、<i>[!UICONTROL after]</i>または<i>[!UICONTROL no date]</i>が含まれる場合があります。</p><p>サポートされている数値指標の場合は、[!UICONTROL increases by]または[!UICONTROL decreases by]を選択して、日付範囲をまたいでパフォーマンスを比較することもできます。 これらの演算子は、[!UICONTROL Budget]などのプロパティでは使用できません。 少なくともその金額の増減を識別するには、正の金額を入力し、以下に示す[!UICONTROL Date comparison format]を選択します。</p><p>**注意：** テキスト値では、大文字と小文字は区別されません。 例えば、名前に「ローン」が付いたキャンペーンで絞り込むと、「消費者ローン」や「ローン申し込み」などの結果が得られます。</p></li></ul></li></ol></li><li><p>別の条件を追加するには、[!UICONTROL Add Condition]をクリックし、新しい行で条件を定義します。</p></li><li><p>条件を削除するには、条件の横にある![削除](/help/search-social-commerce/assets/delete.png "削除")をクリックします。</p></li></ul> |
+| [!UICONTROL Alert me when] | [!UICONTROL Date comparison format] | （少なくとも1つの条件で[!UICONTROL increases by]または[!UICONTROL decreases by]が使用されている場合）選択した期間と比較期間の間の変化を表現する方法：<ul><li><i>[!UICONTROL Variance(#)]</i> （既定値）：変更を数値として表現します。 比較条件の値には、#接尾辞が表示されます。</li><li><i>[!UICONTROL Percentage(%)]</i>：変更をパーセントで表現します。 比較条件の値には、%接尾辞が表示されます。</li></ul>選択した形式は、アラートで日付比較を使用するすべての指標に適用されます。 他の条件には影響しません。 形式を変更しても、入力した値は変換されません。必要に応じて比較条件値を確認して調整してください。 |
+| [!UICONTROL Data Window] | [!UICONTROL Select date range] | アラートの条件を評価するローリング日付範囲。 指標は、日付範囲をまたいで集計して評価されます。 *[!UICONTROL Yesterday]*&#x200B;から&#x200B;*[!UICONTROL Last 180 Days]*&#x200B;までのプリセットをSelectするか、*[!UICONTROL Custom]*&#x200B;を選択して[!UICONTROL Window length]と[!UICONTROL Starting from]のオフセットを指定します。 カスタムウィンドウは、固定のカレンダー日付ではなく相対的な間隔で表示され、アラートの実行に合わせて先に進みます。<br><br>[!UICONTROL increases by]または[!UICONTROL decreases by]を使用する条件の場合、Search, Social, &amp; Commerceは、同じ長さの直前の比較期間を自動的に選択します。 例えば、[!UICONTROL Last 7 Days]と[!UICONTROL Previous 7 Days]を比較します。 カスタムウィンドウの7日間は、そのウィンドウの直前の7日間と比較されます。 |
+| [!UICONTROL Data Window] | [!UICONTROL Window length] | （[!UICONTROL Custom]が選択されている場合）移動間隔の日数。 少なくとも1の整数を入力してください。 初期値は7日間です。 |
+| [!UICONTROL Data Window] | [!UICONTROL Starting from] | （[!UICONTROL Custom]が選択されている場合）移動間隔の位置を決めるために使用されるオフセット（日数）。 少なくとも1の整数を入力してください。 初期値は1日です。 カスタムウィンドウのフィールドの下に表示される計算間隔を確認します。 保存した値は、アラートテンプレートの編集時に復元されます。 |
+| [!UICONTROL Notify me] | [!UICONTROL Trigger frequency] | アラートが指定された条件をチェックする頻度と、すべての条件が満たされると、メール通知を送信する頻度。 Select [!UICONTROL Daily]、[!UICONTROL Weekly]または[!UICONTROL Every month]を選択し、該当する日時を選択します。 **注：**&#x200B;この値は、評価期間には影響しません。 |
+| [!UICONTROL Notify me] | [!UICONTROL Email Recipients] | （アラートテンプレートの作成者のみが編集できます。他のユーザーは読み取り専用）登録済み検索、ソーシャル、およびCommerce ユーザーがアラートがトリガーされたときに通知を送信する。 デフォルトでは、ユーザーアカウントの名前が選択されています。 オプションで、広告主のデータへのアクセス権を持つユーザーを追加または削除します。<br><br> アラートに最大1000件のレコードが含まれる場合、アラートのCSV バージョンがメールメッセージに添付されます。 |
+
+<!-- Confirm the intended Starting from offset before adding a dated example. The current UI derives the window start by adding Window length and Starting from, rather than treating Starting from as the window's ending date. -->
 
 <!--
 
