@@ -27,9 +27,9 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->このページの手順は[!DNL ChatGPT Ads]には適用されません。 [!DNL ChatGPT Ads] キャンペーンからカスタムオーディエンスを除外するには、[!UICONTROL Exclusions] ビューではなく、[ キャンペーン設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)の「[!UICONTROL Exclude audience]」設定でカスタムオーディエンスを選択します。
+>このページの手順は[!DNL ChatGPT Ads]には適用されません。 [!DNL ChatGPT Ads] キャンペーンからカスタムオーディエンスを除外するには、[!UICONTROL Exclusions] ビューではなく、[&#x200B; キャンペーン設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)の「[!UICONTROL Exclude audience]」設定でカスタムオーディエンスを選択します。
 
-オーディエンスの除外は、キャンペーンまたは広告グループ内の広告が、特定の[ オーディエンス ](audience-manage.md)のユーザーに表示されるのを防ぎます。
+オーディエンスの除外は、キャンペーンまたは広告グループ内の広告が、特定の[&#x200B; オーディエンス &#x200B;](audience-manage.md)のユーザーに表示されるのを防ぎます。
 
 このビューでは、既存のオーディエンス除外を編集することはできません。
 
@@ -37,7 +37,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->除外は常に[ オーディエンスターゲット ](audience-targets-manage.md)を上書きします。
+>除外は常に[&#x200B; オーディエンスターゲット &#x200B;](audience-targets-manage.md)を上書きします。
 
 ## [!UICONTROL Exclusions] ビューについて {#audience-exclusions-view-about}
 
@@ -111,5 +111,5 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
->* [ オーディエンスの管理](audience-manage.md)
+>* [&#x200B; オーディエンスの管理](audience-manage.md)
 >* [および [!DNL Microsoft Advertising]](audience-targets-manage.md)のオーディエンスターゲットを管理 [!DNL Google Ads] 

@@ -28,9 +28,9 @@ ht-degree: 0%
 
 *[!DNL Google Ads]、[!DNL Microsoft Advertising]、[!DNL ChatGPT Ads] アカウントのみ*
 
-オーディエンスは、[ ターゲット ](audience-targets-manage.md)または[除外](audience-exclusions.md)として、同じ広告ネットワークでサポートされているキャンペーンと広告グループに使用できるユーザーグループです。 広告ネットワークは、ターゲティングできるオーディエンスの規模を決定します。
+オーディエンスは、[&#x200B; ターゲット &#x200B;](audience-targets-manage.md)または[除外](audience-exclusions.md)として、同じ広告ネットワークでサポートされているキャンペーンと広告グループに使用できるユーザーグループです。 広告ネットワークは、ターゲティングできるオーディエンスの規模を決定します。
 
-[!DNL ChatGPT Ads]の場合、[!UICONTROL Targets]と[!UICONTROL Exclusions]のビューではなく、[ キャンペーン設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)に含めるオーディエンスまたは除外するオーディエンスを選択します。
+[!DNL ChatGPT Ads]の場合、[!UICONTROL Targets]と[!UICONTROL Exclusions]のビューではなく、[&#x200B; キャンペーン設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)に含めるオーディエンスまたは除外するオーディエンスを選択します。
 
 ## [!UICONTROL Library] ビューについて {#audience-view-about}
 
@@ -60,7 +60,7 @@ ht-degree: 0%
 
 * [顧客データリストからカスタマーマッチオーディエンスを作成する](#audience-customer-list-create)
 
-* [ [!DNL Adobe] 件のオーディエンスから [!DNL Google Ads] 件のオーディエンスを作成](#audience-adobe-create)
+* [&#x200B; [!DNL Adobe] 件のオーディエンスから [!DNL Google Ads] 件のオーディエンスを作成](#audience-adobe-create)
 
 * [Microsoft Advertising動的リマーケティングオーディエンスの作成](#audience-dynamic-create)
 
@@ -82,13 +82,13 @@ ht-degree: 0%
 
   * Audience Manager アカウントを持つ広告主の場合、オーディエンスは、Search、Social、およびCommerceを宛先とするAudience Manager セグメントのユーザーIDを使用します。 これには、Adobe CX Enterpriseに公開された[!DNL Analytics]個のセグメントと、Adobe CX Enterprise Audience Libraryを使用して作成されたセグメントが含まれます。
 
-  [!DNL Google Ads] アカウントは、[顧客の一致](https://support.google.com/adspolicy/answer/6299717)の対象で、[ ユーザーID セグメント ](https://support.google.com/google-ads/answer/9199250)に対してオプトインしている必要があります。 Search, Social, &amp; Commerceの広告主アカウントも、カスタマーマッチオーディエンスの作成を許可するように設定する必要があります。 この機能を有効にするには、Adobe アカウントチームにお問い合わせください。
+  [!DNL Google Ads] アカウントは、[顧客の一致](https://support.google.com/adspolicy/answer/6299717)の対象で、[&#x200B; ユーザーID セグメント &#x200B;](https://support.google.com/google-ads/answer/9199250)に対してオプトインしている必要があります。 Search, Social, &amp; Commerceの広告主アカウントも、カスタマーマッチオーディエンスの作成を許可するように設定する必要があります。 この機能を有効にするには、Adobe アカウントチームにお問い合わせください。
 
   顧客データベースのオーディエンスの[!DNL Adobe]個のセグメントデータとcookie同期ファイルは、毎日[!DNL Google Ads]個に同期されます。
 
 * **Adobe Campaignのメールリスト：** Adobe アカウントチームは、[!DNL Campaign]のメールリストから[!DNL Google Ads]のカスタマーマッチオーディエンスを作成および更新するワークフローを設定できます。 ワークフローは、オーディエンスライブラリではなく、[!DNL Campaign]で設定されています。 「[Adobe Campaign メールリストからカスタマーマッチオーディエンスを作成](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/google-audience-from-campaign-email-list.md)」を参照してください。
 
-* **顧客データリスト：**&#x200B;対象アカウントが[!DNL Google Ads]または[!DNL Microsoft Advertising]の広告主は、顧客関係管理（CRM）システムのプライマリ IDを含むCSV ファイルに基づいて、顧客照合オーディエンスを使用できます。 [!DNL ChatGPT Ads]個のアカウントでは、CSVまたはTXT カスタマーリスト ](#audience-chatgpt-create)から作成された[ カスタムオーディエンスをサポートしています。
+* **顧客データリスト：**&#x200B;対象アカウントが[!DNL Google Ads]または[!DNL Microsoft Advertising]の広告主は、顧客関係管理（CRM）システムのプライマリ IDを含むCSV ファイルに基づいて、顧客照合オーディエンスを使用できます。 [!DNL ChatGPT Ads]個のアカウントでは、CSVまたはTXT カスタマーリスト [&#128279;](#audience-chatgpt-create)から作成された カスタムオーディエンスをサポートしています。
 
 * **動的リマーケティングリスト：** [!DNL Microsoft Advertising] アカウントを持つ広告主は、製品の閲覧者や過去の購入者など、最近製品を操作したユーザーに基づいてオーディエンスを使用できます。 これらのオーディエンスを活用するには、関連するweb ページに広告ネットワークのJavaScriptコンバージョンタグとオーディエンストラッキングタグが必要です。
 
@@ -108,7 +108,7 @@ ht-degree: 0%
 
 顧客リストからカスタムオーディエンスを作成して、[!DNL ChatGPT Ads] キャンペーンのユーザーをターゲットまたは除外します。 オーディエンスを作成するには、[!UICONTROL Edit Audience Library]権限が必要です。
 
-作成後に[!DNL ChatGPT Ads] オーディエンスを編集することはできません。 別の顧客リストを使用するには、新しいオーディエンスを作成し、[ キャンペーン設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)を更新します。
+作成後に[!DNL ChatGPT Ads] オーディエンスを編集することはできません。 別の顧客リストを使用するには、新しいオーディエンスを作成し、[&#x200B; キャンペーン設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)を更新します。
 
 ### オーディエンスファイルの準備
 
@@ -146,7 +146,7 @@ ht-degree: 0%
 
 処理には時間がかかる場合があります。 [!UICONTROL Library] ビューで、**[!UICONTROL Refresh]**&#x200B;をクリックしてオーディエンスデータを更新します。
 
-処理後、[ キャンペーン設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)で&#x200B;**[!UICONTROL Include audience]**&#x200B;または&#x200B;**[!UICONTROL Exclude audience]**&#x200B;のオーディエンスを選択します。 オーディエンスは、キャンペーンと同じアカウントに属し、含める場合と除外する場合の適格要件を満たす必要があります。
+処理後、[&#x200B; キャンペーン設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)で&#x200B;**[!UICONTROL Include audience]**&#x200B;または&#x200B;**[!UICONTROL Exclude audience]**&#x200B;のオーディエンスを選択します。 オーディエンスは、キャンペーンと同じアカウントに属し、含める場合と除外する場合の適格要件を満たす必要があります。
 
 ## 顧客データリストからカスタマーマッチオーディエンスを作成する {#audience-customer-list-create}
 
@@ -156,7 +156,7 @@ ht-degree: 0%
 
 1. 顧客データを必要な形式で、最大10 MBのCSV ファイルを準備します。
 
-   氏名、メールアドレス、電話番号は、SHA-256を使用してハッシュ化する必要があります。 選択した識別子タイプに対する広告ネットワークの書式設定要件に従います。 カスタマッチリストの準備については、[Google Adsの書式設定ガイドライン ](https://support.google.com/google-ads/answer/7476159)または[Microsoft Advertisingの手順を参照してください](https://help.ads.microsoft.com/#apex/ads/en/56921)。
+   氏名、メールアドレス、電話番号は、SHA-256を使用してハッシュ化する必要があります。 選択した識別子タイプに対する広告ネットワークの書式設定要件に従います。 カスタマッチリストの準備については、[Google Adsの書式設定ガイドライン &#x200B;](https://support.google.com/google-ads/answer/7476159)または[Microsoft Advertisingの手順を参照してください](https://help.ads.microsoft.com/#apex/ads/en/56921)。
 
 1. メインメニューで、**[!UICONTROL Targeting]>[!UICONTROL Audiences]**&#x200B;をクリックし、**[!UICONTROL Library]** タブをクリックします。
 
@@ -200,7 +200,7 @@ ht-degree: 0%
 
 1. **[!UICONTROL Create]**&#x200B;をクリックします。
 
-広告ネットワークがファイルを処理するのに最大24時間かかる場合があります。 カスタマーマッチとその制限](https://support.google.com/displayvideo/answer/9539301)に関する[Google Ads ドキュメントを参照してください。
+広告ネットワークがファイルを処理するのに最大24時間かかる場合があります。 カスタマーマッチとその制限[&#128279;](https://support.google.com/displayvideo/answer/9539301)に関するGoogle Ads ドキュメントを参照してください。
 
 ## [!DNL Adobe]人のオーディエンスから[!DNL Google Ads]人の顧客一致オーディエンスを作成 {#audience-adobe-create}
 
@@ -254,7 +254,7 @@ Search, Social, &amp; Commerceは、[!DNL Google] トラッキング URLを各�
 
 同じトラッキングタグを使用して、複数の動的リマーケティングオーディエンスを作成できます。
 
-1. 必要な製品IDとページタイプのパラメーター](https://help.ads.microsoft.com/#apex/ads/en/56910/1/#exp85)を含む[Microsoft Advertising ユニバーサルイベントトラッキング （UET） タグを、関連するweb ページに実装します。 タグの名前を指定します。
+1. 必要な製品IDとページタイプのパラメーター[&#128279;](https://help.ads.microsoft.com/#apex/ads/en/56910/1/#exp85)を含むMicrosoft Advertising ユニバーサルイベントトラッキング （UET） タグを、関連するweb ページに実装します。 タグの名前を指定します。
 
 1. メインメニューで、**[!UICONTROL Targeting]>[!UICONTROL Audiences]**&#x200B;をクリックし、**[!UICONTROL Library]** タブをクリックします。
 
@@ -284,7 +284,7 @@ Search, Social, &amp; Commerceは、[!DNL Google] トラッキング URLを各�
 
 1. 元のリストと同じデータタイプを使用して、必要な形式で最大10 MBのCSV ファイルを準備します。
 
-   氏名、メールアドレス、電話番号は、SHA-256を使用してハッシュ化する必要があります。 選択した識別子タイプに対する広告ネットワークの書式設定要件に従います。 カスタマッチリストの準備については、[Google Adsの書式設定ガイドライン ](https://support.google.com/google-ads/answer/7476159)または[Microsoft Advertisingの手順を参照してください](https://help.ads.microsoft.com/#apex/ads/en/56921)。
+   氏名、メールアドレス、電話番号は、SHA-256を使用してハッシュ化する必要があります。 選択した識別子タイプに対する広告ネットワークの書式設定要件に従います。 カスタマッチリストの準備については、[Google Adsの書式設定ガイドライン &#x200B;](https://support.google.com/google-ads/answer/7476159)または[Microsoft Advertisingの手順を参照してください](https://help.ads.microsoft.com/#apex/ads/en/56921)。
 
 1. メインメニューで、**[!UICONTROL Targeting]>[!UICONTROL Audiences]**&#x200B;をクリックし、**[!UICONTROL Library]** タブをクリックします。
 

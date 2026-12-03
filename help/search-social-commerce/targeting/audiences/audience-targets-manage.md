@@ -27,15 +27,15 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->このページの手順は[!DNL ChatGPT Ads]には適用されません。 [!DNL ChatGPT Ads] キャンペーンのカスタムオーディエンスをターゲットにするには、[!UICONTROL Targets] ビューではなく、[ キャンペーン設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)の「[!UICONTROL Include audience]」設定で選択します。
+>このページの手順は[!DNL ChatGPT Ads]には適用されません。 [!DNL ChatGPT Ads] キャンペーンのカスタムオーディエンスをターゲットにするには、[!UICONTROL Targets] ビューではなく、[&#x200B; キャンペーン設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)の「[!UICONTROL Include audience]」設定で選択します。
 
-[!DNL Google Ads]件のキャンペーンと広告グループ、および[!DNL Microsoft Advertising]件の広告グループは、同じ広告ネットワークから特定の[ オーディエンス ](audience-manage.md)をターゲットにできます。 広告ネットワークは、ターゲティングできるオーディエンスの規模を決定します。
+[!DNL Google Ads]件のキャンペーンと広告グループ、および[!DNL Microsoft Advertising]件の広告グループは、同じ広告ネットワークから特定の[&#x200B; オーディエンス &#x200B;](audience-manage.md)をターゲットにできます。 広告ネットワークは、ターゲティングできるオーディエンスの規模を決定します。
 
 オーディエンスターゲットは、既存のオーディエンスをキャンペーンまたは広告グループに関連付けます。 既存のターゲットの入札調整とステータスを編集できます。
 
 >[!NOTE]
 >
->[ オーディエンスの除外](audience-exclusions.md)は、常にターゲットを上書きします。
+>[&#x200B; オーディエンスの除外](audience-exclusions.md)は、常にターゲットを上書きします。
 
 ## [!UICONTROL Targets] ビューについて {#audience-targets-view-about}
 
@@ -83,7 +83,7 @@ ht-degree: 0%
 
 1. **[!UICONTROL Create]**&#x200B;をクリックします。
 
-ターゲットの作成後に入札調整をオプションで設定するには、[ ターゲットを編集](#audience-targets-edit)します。
+ターゲットの作成後に入札調整をオプションで設定するには、[&#x200B; ターゲットを編集](#audience-targets-edit)します。
 
 ## オーディエンスターゲットの入札調整とステータスの編集 {#audience-targets-edit}
 
@@ -103,7 +103,7 @@ ht-degree: 0%
 
 1. 一括操作ツールバーで、**[!UICONTROL Edit]**&#x200B;をクリックします。
 
-1. [ オーディエンスターゲット設定](#audience-targets-edit-settings)を編集します。
+1. [&#x200B; オーディエンスターゲット設定](#audience-targets-edit-settings)を編集します。
 
    既存の値を保持するには、フィールドを変更しないでください。
 
@@ -163,5 +163,5 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
->* [ オーディエンスの管理](audience-manage.md)
+>* [&#x200B; オーディエンスの管理](audience-manage.md)
 >* [および [!DNL Microsoft Advertising]](audience-exclusions.md)のオーディエンス除外の管理 [!DNL Google Ads] 
