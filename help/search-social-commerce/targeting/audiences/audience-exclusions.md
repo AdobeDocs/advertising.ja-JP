@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
+source-git-commit: cab5e6126ed2f5a2a5a5e2c67a56f54f98363129
 workflow-type: tm+mt
-source-wordcount: '288'
+source-wordcount: '456'
 ht-degree: 0%
 ---
 # [!DNL Google Ads]と[!DNL Microsoft Advertising]のオーディエンス除外の管理
@@ -31,6 +31,8 @@ ht-degree: 0%
 
 オーディエンスの除外は、キャンペーンまたは広告グループ内の広告が、特定の[&#x200B; オーディエンス &#x200B;](audience-manage.md)のユーザーに表示されるのを防ぎます。
 
+このビューでは、既存のオーディエンス除外を編集することはできません。
+
 [!DNL Google Ads] アカウントの場合、任意のオーディエンスタイプを除外できます。 [!DNL Microsoft Advertising] アカウントの場合、動的リマーケティングオーディエンスのみを除外できます。
 
 >[!NOTE]
@@ -41,51 +43,45 @@ ht-degree: 0%
 
 [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Exclusions] ビューには、選択した広告主のフィルタリングされたビューのオーディエンス除外が一覧表示されます。
 
-データを表示するには、[!UICONTROL View Audiences]権限が必要です。 行を選択し、サポートされている除外を削除するには、[!UICONTROL Edit Audience Exclusions]権限が必要です。
+データを表示するには、[!UICONTROL View Audiences]権限が必要です。 除外の作成、行の選択、サポートされている除外の削除を行うには、[!UICONTROL Edit Audience Exclusions]権限が必要です。
 
 ### 使用可能なアクション
 
-<!--
-Restricted to internal beta users:
-
-* [Configure audience exclusions](#audience-exclusions-create)
--->
+* [オーディエンス除外の設定](#audience-exclusions-create)
 
 * [オーディエンス除外の削除](#audience-exclusions-delete)
 
 * [選択した行のすべてのデータをクリップボードにコピー](#copy-to-clipboard)
 
-<!--
-Restricted to internal beta users: audience exclusion creation.
+## オーディエンス除外の設定 {#audience-exclusions-create}
 
-## Configure audience exclusions {#audience-exclusions-create}
+除外を作成するには、[!UICONTROL Edit Audience Exclusions]権限が必要です。
 
-Creating exclusions requires the [!UICONTROL Edit Audience Exclusions] permission in addition to internal beta access.
+1. メインメニューで、**[!UICONTROL Targeting]>[!UICONTROL Audiences]**&#x200B;をクリックし、**[!UICONTROL Exclusions]** タブをクリックします。
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Exclusions]** tab.
+1. **[!UICONTROL Create Exclusion]**&#x200B;をクリックします。
 
-1. Click **[!UICONTROL Create Exclusion]**.
+1. **[!UICONTROL Basic Settings]**&#x200B;で、広告ネットワークとアカウントを選択します。
 
-1. In **[!UICONTROL Basic Settings]**, select the ad network and account.
+1. アカウントから1人以上のオーディエンスをSelectします。 リストを検索できます。
 
-1. Select one or more audiences from the account. You can search the list.
+   [!DNL Google Ads]人の顧客マッチオーディエンスは、検索およびショッピングキャンペーンでのみ使用できます。
 
-   [!DNL Google Ads] customer match audiences are available only for search and shopping campaigns.
+1. オーディエンスを除外するキャンペーンまたは広告グループを少なくとも1つSelectします。
 
-1. Select the campaigns or ad groups from which to exclude the audiences:
+   * キャンペーンを選択するには、**[!UICONTROL Campaigns]**&#x200B;列の横にある選択円をクリックします。
 
-   * Select each applicable campaign or ad group for exclusion.
+   * 個々の広告グループを選択するには、キャンペーンの横にある矢印をクリックして&#x200B;**[!UICONTROL Adgroups]**&#x200B;列を表示し、該当する各広告グループの横にある選択円をクリックします。
 
-   * To view a campaign's ad groups, expand the campaign.
+   * 特定のキャンペーンまたは広告グループを検索するには、該当する列見出しのフィルターアイコンをクリックし、検索テキストを入力します。
 
-   * Use the list's search controls to find specific campaigns or ad groups.
+   選択内容は、**[!UICONTROL Selection]**&#x200B;領域の&#x200B;**[!UICONTROL Excluded]**&#x200B;の下に表示されます。 キャンペーンとその広告グループを個別に選択できます。
 
-1. Click **[!UICONTROL Review and Save]**.
+1. **[!UICONTROL Review and Save]**&#x200B;をクリックします。
 
-1. Review the selections. To make changes, click **[!UICONTROL Edit]** in the applicable section.
+1. 選択内容を確認します。 変更を加えるには、該当するセクションの&#x200B;**[!UICONTROL Edit]**&#x200B;をクリックします。
 
-1. Click **[!UICONTROL Create]**.
--->
+1. **[!UICONTROL Create]**&#x200B;をクリックします。
 
 ## オーディエンス除外の削除 {#audience-exclusions-delete}
 

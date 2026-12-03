@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
+source-git-commit: cab5e6126ed2f5a2a5a5e2c67a56f54f98363129
 workflow-type: tm+mt
-source-wordcount: '580'
+source-wordcount: '775'
 ht-degree: 0%
 ---
 # [!DNL Google Ads]と[!DNL Microsoft Advertising]のオーディエンス目標を管理
@@ -41,15 +41,11 @@ ht-degree: 0%
 
 [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Targets] ビューには、選択した広告主のフィルター処理されたビュー内のオーディエンスターゲットが一覧表示されます。
 
-データを表示するには、[!UICONTROL View Audiences]権限が必要です。 ターゲットの編集、ステータスの変更、および削除には、[!UICONTROL Edit Audience Targets]権限が必要です。
+データを表示するには、[!UICONTROL View Audiences]権限が必要です。 ターゲットの作成、編集、ステータスの変更および削除には、[!UICONTROL Edit Audience Targets]権限が必要です。
 
 ### 使用可能なアクション
 
-<!--
-Restricted to internal beta users:
-
-* [Configure audience targets](#audience-targets-create)
--->
+* [オーディエンスターゲティングの設定](#audience-targets-create)
 
 * [オーディエンスターゲットの入札調整とステータスの編集](#audience-targets-edit)
 
@@ -57,45 +53,43 @@ Restricted to internal beta users:
 
 * [選択した行のすべてのデータをクリップボードにコピー](#copy-to-clipboard)
 
-<!--
-Restricted to internal beta users: audience target creation.
+## オーディエンスターゲティングの設定 {#audience-targets-create}
 
-## Configure audience targets {#audience-targets-create}
+ターゲットを作成するには、[!UICONTROL Edit Audience Targets]権限が必要です。
 
-Creating targets requires the [!UICONTROL Edit Audience Targets] permission in addition to internal beta access.
+1. メインメニューで、**[!UICONTROL Targeting]>[!UICONTROL Audiences]**&#x200B;をクリックし、**[!UICONTROL Targets]** タブをクリックします。
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Targets]** tab.
+1. **[!UICONTROL Create Target]**&#x200B;をクリックします。
 
-1. Click **[!UICONTROL Create Target]**.
+1. **[!UICONTROL Basic Settings]**&#x200B;で、広告ネットワークとアカウントを選択します。
 
-1. In **[!UICONTROL Basic Settings]**, select the ad network and account.
+1. アカウントから1人以上のオーディエンスをSelectします。 リストを検索できます。
 
-1. Select one or more audiences from the account. You can search the list.
+   [!DNL Google Ads]人の顧客マッチオーディエンスは、検索およびショッピングキャンペーンでのみ使用できます。
 
-   [!DNL Google Ads] customer match audiences are available only for search and shopping campaigns.
+1. ターゲットにする1つ以上のキャンペーンまたは広告グループをSelectします。
 
-1. Select the campaigns or ad groups to target:
+   * キャンペーンを選択するには、**[!UICONTROL Campaigns]**&#x200B;列の横にある選択円をクリックします。
 
-   * Select each applicable campaign or ad group for inclusion.
+   * 個々の広告グループを選択するには、キャンペーンの横にある矢印をクリックして&#x200B;**[!UICONTROL Adgroups]**&#x200B;列を表示し、該当する各広告グループの横にある選択円をクリックします。
 
-   * To view a campaign's ad groups, expand the campaign.
+   * 特定のキャンペーンまたは広告グループを検索するには、該当する列見出しのフィルターアイコンをクリックし、検索テキストを入力します。
 
-   * Use the list's search controls to find specific campaigns or ad groups.
+   選択内容は、**[!UICONTROL Selection]**&#x200B;領域の&#x200B;**[!UICONTROL Included]**&#x200B;の下に表示されます。 キャンペーンとその広告グループを個別に選択できます。
 
-   You can't configure a target for both a parent campaign and a child ad group that automatically uses the target.
+1. **[!UICONTROL Review and Save]**&#x200B;をクリックします。
 
-1. Click **[!UICONTROL Review and Save]**.
+1. 選択内容を確認します。 変更を加えるには、該当するセクションの&#x200B;**[!UICONTROL Edit]**&#x200B;をクリックします。
 
-1. Review the selections. To make changes, click **[!UICONTROL Edit]** in the applicable section.
+1. **[!UICONTROL Create]**&#x200B;をクリックします。
 
-1. Click **[!UICONTROL Create]**.
-
-1. (Optional) [Set a bid adjustment](#audience-targets-edit) for the new targets.
--->
+ターゲットの作成後に入札調整をオプションで設定するには、[&#x200B; ターゲットを編集](#audience-targets-edit)します。
 
 ## オーディエンスターゲットの入札調整とステータスの編集 {#audience-targets-edit}
 
 一度に1つ以上のオーディエンスターゲットを編集できます。 変更は、選択したすべてのターゲットに適用されます。
+
+**[!UICONTROL Bid Adjustment]**&#x200B;列の値をクリックして、単一のターゲットの入札調整をデータテーブルで直接編集することもできます。
 
 >[!NOTE]
 >
@@ -109,15 +103,11 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 
 1. 一括操作ツールバーで、**[!UICONTROL Edit]**&#x200B;をクリックします。
 
-1. **[!UICONTROL Bid Modifier]**&#x200B;または&#x200B;**[!UICONTROL Status]**、またはその両方を編集します。 [設定の編集](#audience-targets-edit-settings)を参照してください。
+1. [&#x200B; オーディエンスターゲット設定](#audience-targets-edit-settings)を編集します。
 
    既存の値を保持するには、フィールドを変更しないでください。
 
-1. （オプション）「**[!UICONTROL ADDITIONAL DETAILS]**」を展開し、**[!UICONTROL Project Name]**&#x200B;と&#x200B;**[!UICONTROL Description]**&#x200B;を入力します。
-
 1. **[!UICONTROL Save]**&#x200B;をクリックします。
-
-**[!UICONTROL Bid Adjustment]**&#x200B;列の値をクリックして、単一のターゲットの入札調整をデータテーブルで直接編集することもできます。
 
 ## オーディエンスターゲットのステータスの変更または削除 {#audience-targets-status}
 
@@ -147,7 +137,9 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 
 1. 一括操作ツールバーで、**[!UICONTROL Copy]**&#x200B;をクリックします。
 
-## オーディエンスターゲットの編集設定 {#audience-targets-edit-settings}
+## オーディエンスターゲット設定 {#audience-targets-edit-settings}
+
+*既存のオーディエンスターゲット*
 
 **[!UICONTROL Bid Modifier]:** オーディエンス入札調整を変更する方法：
 
@@ -162,6 +154,12 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 設定された値の場合、0%は入札を調整しません。 サポートされているその他の値の範囲は–90%から900%です。 例えば、キーワードレベルの入札が1 USDで、オーディエンスの入札調整が50%の場合、そのオーディエンスの入札は1.50 USDに増加します。
 
 **[!UICONTROL Status]:** Select **[!UICONTROL Active]**&#x200B;を使用して入札を有効にするか、**[!UICONTROL Paused]**&#x200B;を使用してターゲットの入札を無効にします。
+
+単一のターゲットを編集すると、現在のステータスが選択されます。 複数のターゲットを編集すると、最初にフィールドに&#x200B;**[!UICONTROL No change]**&#x200B;が表示されます。
+
+**[!UICONTROL Project Name]:**&#x200B;編集ジョブのオプションの名前（**[!UICONTROL ADDITIONAL DETAILS]**&#x200B;で使用可能）。 名前は自動的に生成され、変更できます。
+
+**[!UICONTROL Description]:**&#x200B;編集ジョブのオプションの説明（**[!UICONTROL ADDITIONAL DETAILS]**&#x200B;で使用可能）。
 
 >[!MORELIKETHIS]
 >
