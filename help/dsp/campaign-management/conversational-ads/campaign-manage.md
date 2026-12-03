@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 381a983bb0dd81bdf7eb169c5630cee59a127f42
 workflow-type: tm+mt
-source-wordcount: '1539'
+source-wordcount: '1660'
 ht-degree: 0%
 ---
 # [!DNL ChatGPT Ads]件の会話型広告キャンペーン、広告グループ、広告を管理
@@ -120,6 +120,14 @@ ht-degree: 0%
 * [!UICONTROL Conversions]目標を持つキャンペーンでは、1つのイベントで最適化する必要があります。 キャンペーンの作成後にイベントを変更することはできません。
 
 * [!UICONTROL Reach]または[!UICONTROL Clicks]目標を持つキャンペーンは、オプションで複数のイベントを追跡できます。 選択したイベントは後で変更できます。
+
+**[!UICONTROL Enable Tracking]:** キャンペーンのランディングページ サフィックス ベースの追跡を有効にするかどうか。 新しいキャンペーンでは、デフォルトで[&#x200B; アカウントのトラッキング設定](account-manage.md#account-settings)が使用されます。 個々のキャンペーンのトラッキング設定を変更できます。
+
+トラッキングを有効にすると、DSPは[!DNL OpenAI]に送信するランディングページサフィックスの`ef_id` トラッキングパラメーターを管理します。 Adobe Analytics統合を持つアカウントの場合、DSPはAMO ID （`s_kwcid`） パラメーターも管理します。 Adobe Analytics measurementの場合、[&#x200B; アカウント設定](account-manage.md#account-settings)で[!DNL ChatGPT Ads] アカウントデータが送信される[!DNL Analytics] レポートスイートを確認できます。
+
+[!UICONTROL Enable Tracking]設定は、[!DNL OpenAI] トラッキングピクセルおよびコンバージョンイベントとは別です。
+
+**[!UICONTROL Landing page suffix]:** （オプション）ランディングページ URLに追加する追加パラメーター（`utm_source=chatgpt&utm_medium=cpc`など）。 パラメーターを`key=value` ペアとして入力します。先頭に`?`または`&`を使用せず、スペースを使用せずに`&`で区切ります。
 
 **[!UICONTROL Locations]:** （オプション）対象となる1つ以上の国、州、または都市。 除外を除くすべてのサポートされている場所をターゲットにするには、この設定を空のままにします。 場所を検索するには、名前に少なくとも2文字を入力し、検索結果で場所を選択します。
 
@@ -285,6 +293,7 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
+>* DSP[&#128279;](about.md)の会社概要 [!DNL ChatGPT Ads] 
 >* [会話型広告アカウントの管理](account-manage.md)
 >* [&#x200B; コンバージョンイベントの作成](conversion-event-create.md)
 >* [&#x200B; カスタムオーディエンスの管理](audience-manage.md)

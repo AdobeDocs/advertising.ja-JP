@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 5c8abd9803b9b84634160c93c29da110e232b2a0
 workflow-type: tm+mt
-source-wordcount: '196'
+source-wordcount: '198'
 ht-degree: 0%
 ---
 # [!DNL ChatGPT Ads]のコンバージョンイベントを作成
@@ -47,5 +47,6 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
+>* DSP[&#128279;](about.md)の会社概要 [!DNL ChatGPT Ads] 
 >* [&#x200B; トラッキングピクセルの作成](conversion-pixel-create.md)
 >* [会話型広告キャンペーンの管理](campaign-manage.md)

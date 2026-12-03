@@ -4,9 +4,9 @@ user-guide-title: Advertising DSP ガイド
 user-guide-description: Advertising DSP を使用してディスプレイ広告戦略を管理、最適化およびレポートするために必要となる、主な機能、タスク、設定およびその他のリソースについて学習します。
 breadcrumb-title: DSP ガイド
 index: true
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 5c8abd9803b9b84634160c93c29da110e232b2a0
 workflow-type: tm+mt
-source-wordcount: '1135'
+source-wordcount: '1137'
 ht-degree: 3%
 ---
 
@@ -110,6 +110,7 @@ ht-degree: 3%
   + [キャンペーン管理に関するよくある質問](/help/dsp/campaign-management/faq-campaign-management.md)
   + [ユニバーサルビデオに関するFAQ](/help/dsp/campaign-management/faq-universal-video.md)
 + 会話型広告（Beta） {#conversational-ads}
+  + [DSPの約 [!DNL ChatGPT Ads] &#x200B;](/help/dsp/campaign-management/conversational-ads/about.md)
   + [&#x200B; [!DNL ChatGPT] 会話型広告アカウントの管理](/help/dsp/campaign-management/conversational-ads/account-manage.md)
   + [&#x200B; [!DNL ChatGPT] 会話型広告キャンペーン、広告グループ、広告の管理](/help/dsp/campaign-management/conversational-ads/campaign-manage.md)
   + [&#x200B; [!DNL ChatGPT Ads]のトラッキングピクセルを作成](/help/dsp/campaign-management/conversational-ads/conversion-pixel-create.md)
