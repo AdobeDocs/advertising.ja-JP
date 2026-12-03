@@ -212,7 +212,7 @@ ht-degree: 0%
 
    1. [!DNL Adobe]管理者またはアカウントマネージャーに、広告主の顧客マッチオーディエンスを有効にするように依頼します。
 
-   1. [Adobe Experience Platform Identity Service](https://experienceleague.adobe.com/docs/id-service/using/home.html){target="_blank"} バージョン 2.0以降を実装します。
+   1. [Adobe Experience Platform Identity Service](https://experienceleague.adobe.com/docs/id-service/using/home.html?lang=ja){target="_blank"} バージョン 2.0以降を実装します。
 
    1. オーディエンスを追跡する必要がある広告主のweb ページに、可能な限り高いレベルで次のタグをデプロイします。
 
