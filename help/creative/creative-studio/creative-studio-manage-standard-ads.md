@@ -11,14 +11,16 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '1263'
+source-wordcount: '1297'
 ht-degree: 0%
 ---
 # [!UICONTROL Creative Studio]の標準広告の管理
 
 [!UICONTROL Creative Studio]の「**[!UICONTROL Creatives]**」タブは、テンプレートから生成された標準ディスプレイ広告のライブラリです。 ここから、[!UICONTROL Ad Variations Generator]を使用して広告を作成し、保存された広告を編集し、既存の広告から新しいバリエーションを生成し、変更ログを表示し、複製、ダウンロード、削除することができます。
+
+以下のワークフローでは、チャットリクエストを使用して広告コンテンツを生成します。 代わりに、別のワークフローを使用するパフォーマンスベースの広告要素のレコメンデーションに基づいてバリエーションを生成するには、「[標準広告のパフォーマンスベースのレコメンデーション ](/help/creative/experiences/experience-performance-based-recommendations.md)」を参照してください。
 
 ## 標準的な広告の制作 {#create-standard-ads}
 
@@ -78,7 +80,7 @@ ht-degree: 0%
 
       >[!NOTE]
       >
-      >AI アシスタントは、テキスト（見出し、サブヘッドライン、CTA、ボディコピー）の生成と変更、背景画像の入れ替え、ブランドカラーの適用、ロゴバージョンの切り替え、新しいサイズテンプレートの作成を可能にします。 テンプレートの構造（エレメントの位置、レイアウト、間隔、パディング、フォントファミリー、フォントサイズ、境界線）は変更できません。 セッションを開始する前に、テンプレートエディターで構造的な変更を行います。 [&#x200B; テンプレートの編集](creative-studio-manage-templates.md#edit-template)を参照してください。
+      >AI アシスタントは、テキスト（見出し、サブヘッドライン、CTA、ボディコピー）の生成と変更、背景画像の入れ替え、ブランドカラーの適用、ロゴバージョンの切り替え、新しいサイズテンプレートの作成を可能にします。 テンプレートの構造（エレメントの位置、レイアウト、間隔、パディング、フォントファミリー、フォントサイズ、境界線）は変更できません。 セッションを開始する前に、テンプレートエディターで構造的な変更を行います。 [ テンプレートの編集](creative-studio-manage-templates.md#edit-template)を参照してください。
 
    1. （オプション）リクエストにビジュアル参照を含めるには、チャット入力領域の「**[!UICONTROL +]**」ボタンをクリックします。 **[!UICONTROL Select from Asset Library]** ダイアログで、次の操作を行います。
 
@@ -88,7 +90,7 @@ ht-degree: 0%
 
 1. （オプション）生成された広告を確認するには、キャンバスツールバーを使用します。
 
-   * **[!UICONTROL Brand]:** セッションに適用されたブランド プロファイルを選択または変更します。
+   * **[!UICONTROL Brand]:** Selectを使用するか、セッションに適用されたブランド プロファイルを変更してください。
    * **[!UICONTROL Zoom in]** / **[!UICONTROL Zoom out]:** キャンバスのズームレベルを調整します。
    * **[!UICONTROL Fit to screen]:**&#x200B;すべてのサイズを表示するには、ビューをリセットします。
    * **[!UICONTROL Replay animations]:** テンプレートのアニメーションを再生します。
@@ -138,7 +140,7 @@ ht-degree: 0%
    * **[!UICONTROL Language]:** （必須）広告コンテンツの言語。
    * **[!UICONTROL Creative Size]:** （読み取り専用）広告ディメンション。
    * **クリックタグ：** テンプレートでクリックタグが定義されている場合、各クリックタグは、タグ名でラベル付けされた必須フィールドとして表示されます。 各タグのクリックスルー先URLを入力します。
-   * **[!UICONTROL Label]:** （オプション）クリエイティブを整理するためのラベル。 既存のラベルを選択するか、新しいタグを入力して、**[!UICONTROL Add tag].**&#x200B;をクリックします
+   * **[!UICONTROL Label]:** （オプション）クリエイティブを整理するためのラベル。 既存のラベルをSelectするか、新しいタグを入力して、**[!UICONTROL Add tag].**&#x200B;をクリックします
 
    **[!UICONTROL Attributes]** タブ：
 
@@ -209,4 +211,4 @@ ht-degree: 0%
 >* [Creative Studioで動的なクリエイティブを管理](creative-studio-manage-dynamic-ads.md)
 >* [Creative Studioでテンプレートを管理](creative-studio-manage-templates.md)
 >* [Advertising Creativeでブランドプロファイルを管理](/help/creative/brands/brand-manage.md)
->* [!UICONTROL Creative Studio]&#x200B;[&#128279;](/help/creative/creative-studio/creative-studio-content-credentials.md)のC2PA メタデータ
+>* [!UICONTROL Creative Studio]](/help/creative/creative-studio/creative-studio-content-credentials.md)の[C2PA メタデータ
