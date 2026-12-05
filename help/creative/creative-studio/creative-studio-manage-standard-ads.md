@@ -20,7 +20,7 @@ ht-degree: 0%
 
 [!UICONTROL Creative Studio]の「**[!UICONTROL Creatives]**」タブは、テンプレートから生成された標準ディスプレイ広告のライブラリです。 ここから、[!UICONTROL Ad Variations Generator]を使用して広告を作成し、保存された広告を編集し、既存の広告から新しいバリエーションを生成し、変更ログを表示し、複製、ダウンロード、削除することができます。
 
-以下のワークフローでは、チャットリクエストを使用して広告コンテンツを生成します。 代わりに、別のワークフローを使用するパフォーマンスベースの広告要素のレコメンデーションに基づいてバリエーションを生成するには、「[標準広告のパフォーマンスベースのレコメンデーション ](/help/creative/experiences/experience-performance-based-recommendations.md)」を参照してください。
+以下のワークフローでは、チャットリクエストを使用して広告コンテンツを生成します。 代わりに、別のワークフローを使用するパフォーマンスベースの広告要素のレコメンデーションに基づいてバリエーションを生成するには、「[標準広告のパフォーマンスベースのレコメンデーション &#x200B;](/help/creative/experiences/experience-performance-based-recommendations.md)」を参照してください。
 
 ## 標準的な広告の制作 {#create-standard-ads}
 
@@ -80,7 +80,7 @@ ht-degree: 0%
 
       >[!NOTE]
       >
-      >AI アシスタントは、テキスト（見出し、サブヘッドライン、CTA、ボディコピー）の生成と変更、背景画像の入れ替え、ブランドカラーの適用、ロゴバージョンの切り替え、新しいサイズテンプレートの作成を可能にします。 テンプレートの構造（エレメントの位置、レイアウト、間隔、パディング、フォントファミリー、フォントサイズ、境界線）は変更できません。 セッションを開始する前に、テンプレートエディターで構造的な変更を行います。 [ テンプレートの編集](creative-studio-manage-templates.md#edit-template)を参照してください。
+      >AI アシスタントは、テキスト（見出し、サブヘッドライン、CTA、ボディコピー）の生成と変更、背景画像の入れ替え、ブランドカラーの適用、ロゴバージョンの切り替え、新しいサイズテンプレートの作成を可能にします。 テンプレートの構造（エレメントの位置、レイアウト、間隔、パディング、フォントファミリー、フォントサイズ、境界線）は変更できません。 セッションを開始する前に、テンプレートエディターで構造的な変更を行います。 [&#x200B; テンプレートの編集](creative-studio-manage-templates.md#edit-template)を参照してください。
 
    1. （オプション）リクエストにビジュアル参照を含めるには、チャット入力領域の「**[!UICONTROL +]**」ボタンをクリックします。 **[!UICONTROL Select from Asset Library]** ダイアログで、次の操作を行います。
 
@@ -211,4 +211,4 @@ ht-degree: 0%
 >* [Creative Studioで動的なクリエイティブを管理](creative-studio-manage-dynamic-ads.md)
 >* [Creative Studioでテンプレートを管理](creative-studio-manage-templates.md)
 >* [Advertising Creativeでブランドプロファイルを管理](/help/creative/brands/brand-manage.md)
->* [!UICONTROL Creative Studio]](/help/creative/creative-studio/creative-studio-content-credentials.md)の[C2PA メタデータ
+>* [!UICONTROL Creative Studio]&#x200B;[&#128279;](/help/creative/creative-studio/creative-studio-content-credentials.md)のC2PA メタデータ

@@ -28,7 +28,7 @@ ht-degree: 0%
 
 **[!UICONTROL Recommendations]**&#x200B;機能は、エクスペリエンスで使用される標準広告で、見出し、CTA、背景画像などの個々の広告要素を変更するための推奨事項を提供します。 推奨事項と、そのKPI （重要業績評価指標）に対する影響を確認し、[!UICONTROL Ad Variations Generator]を使用して、対象となる柔軟なHTML5 ディスプレイクリエイティブの新しいバリエーションを作成します。
 
-レコメンデーションは、変更する広告コンテンツを決定するのに役立ちます。 既存の広告を自動的に変更したり、配信する広告を決定する[ クリエイティブのローテーションと最適化の設定](experience-about.md#ad-serving-and-optimization)を置き換えたりすることはありません。
+レコメンデーションは、変更する広告コンテンツを決定するのに役立ちます。 既存の広告を自動的に変更したり、配信する広告を決定する[&#x200B; クリエイティブのローテーションと最適化の設定](experience-about.md#ad-serving-and-optimization)を置き換えたりすることはありません。
 
 >[!NOTE]
 >
@@ -70,7 +70,7 @@ ht-degree: 0%
 
 ## 推奨事項をダウンロード {#download-recommendations}
 
-1. [ レコメンデーションビューを開きます](#view-recommendations)。
+1. [&#x200B; レコメンデーションビューを開きます](#view-recommendations)。
 
 1. 次のいずれかの操作を行います。
 
@@ -84,7 +84,7 @@ ht-degree: 0%
 
 ### ジェネレーターを開く {#open-generator}
 
-1. [ レコメンデーションビューを開きます](#view-recommendations)。
+1. [&#x200B; レコメンデーションビューを開きます](#view-recommendations)。
 
 1. 該当するバンドルまたはクリエイティブの横にある「**[!UICONTROL Apply Recommendations]**」をクリックします。
 
@@ -156,7 +156,7 @@ ht-degree: 0%
 
    1. **[!UICONTROL Save]**&#x200B;をクリックして、ブランチの変更を保存します。
 
-   ダイアログが開かない場合は、[ エクスペリエンスを編集](experience-edit-targeting.md)～[ バンドルを割り当て](experience-assign-creative-bundles.md)および[最適化とスケジュール設定](experience-optimization-scheduling-targeting.md)します。 使用しているエディターに適用される保存と公開の手順に従います。
+   ダイアログが開かない場合は、[&#x200B; エクスペリエンスを編集](experience-edit-targeting.md)～[&#x200B; バンドルを割り当て](experience-assign-creative-bundles.md)および[最適化とスケジュール設定](experience-optimization-scheduling-targeting.md)します。 使用しているエディターに適用される保存と公開の手順に従います。
 
 ### 決定木ターゲティングのないエクスペリエンス {#save-nontargeted}
 
@@ -174,12 +174,12 @@ ht-degree: 0%
 
    新しいクリエイティブは、ソースクリエイティブライブラリへのバンドル添付ファイルなしで保存され、元の広告タグに戻ります。
 
-1. [新しいクリエイターを広告タグ ](experience-tag-assign-creatives.md)に割り当ててから、[ クリエイティブの最適化とスケジュール設定](experience-optimization-scheduling-no-targeting.md)を確認してください。
+1. [新しいクリエイターを広告タグ &#x200B;](experience-tag-assign-creatives.md)に割り当ててから、[&#x200B; クリエイティブの最適化とスケジュール設定](experience-optimization-scheduling-no-targeting.md)を確認してください。
 
 >[!MORELIKETHIS]
 >
 >* [Advertising Creativeでの体験について](experience-about.md)
 >* [Creative Studioで標準広告を管理](/help/creative/creative-studio/creative-studio-manage-standard-ads.md)
 >* [柔軟性に優れたHTML 5 クリエイティブのバリエーションを生成](/help/creative/creative-libraries/creative-generate-variations.md)
->* [ クリエイティブバンドルの最終ノードへの割り当てと割り当て解除](experience-assign-creative-bundles.md)
->* [ ターゲティングせずにエクスペリエンス用の広告タグにクリエイターを割り当てる](experience-tag-assign-creatives.md)
+>* [&#x200B; クリエイティブバンドルの最終ノードへの割り当てと割り当て解除](experience-assign-creative-bundles.md)
+>* [&#x200B; ターゲティングせずにエクスペリエンス用の広告タグにクリエイターを割り当てる](experience-tag-assign-creatives.md)
