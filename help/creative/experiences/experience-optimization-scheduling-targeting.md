@@ -21,9 +21,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '1244'
+source-wordcount: '1251'
 ht-degree: 0%
 ---
 # 決定木ターゲティングにより、エクスペリエンスのクリエイティブの最適化とスケジュールをカスタマイズ
@@ -62,11 +62,11 @@ ht-degree: 0%
 
 1. **[!UICONTROL Schedule]**&#x200B;を無効にします。
 
-1. クリエイティブの回転タイプを選択し、その設定を行います。
+1. Select クリエイティブのローテーションの種類とその設定を設定します。
 
    * **[!UICONTROL Weighted]:**&#x200B;各バンドル行の相対的な重みを入力します。 重みは合計100でなければなりません。 重みを均等に配分するには、**[!UICONTROL Apply equal weight]**&#x200B;をクリックします。
 
-   * **[!UICONTROL Algorithmic]:** **[!UICONTROL Optimization goals]** オプションを選択します。 カスタム目標を選択する場合は、**[!UICONTROL Custom objective]**&#x200B;の既存の[Advertising DSP カスタム目標](/help/dsp/optimization/custom-goal.md)を選択します。
+   * **[!UICONTROL Algorithmic]:** Selectと&#x200B;**[!UICONTROL Optimization goals]** オプション。 カスタム目標を選択する場合は、**[!UICONTROL Custom objective]**&#x200B;の既存の[Advertising DSP カスタム目標](/help/dsp/optimization/custom-goal.md)を選択します。
 
    * **[!UICONTROL Sequence]:** バンドルを目的の順序にドラッグし、各シーケンスのインプレッション数を入力します。 **[!UICONTROL Keep in loop]**&#x200B;を有効にしてシーケンスを繰り返すか、最後のバンドルのインプレッションを&#x200B;**[!UICONTROL Infinite]**&#x200B;に設定することを無効のままにします。
 
@@ -90,7 +90,7 @@ ht-degree: 0%
 
 1. **[!UICONTROL Schedule]**&#x200B;を無効にします。
 
-1. 関連するバンドルの広告バリアントのクリエイティブのローテーションタイプを選択します。
+1. Select関連するバンドルの広告バリエーションのクリエイティブローテーションタイプ：
 
    * *[!UICONTROL Weighted]:*&#x200B;各バンドルの重みをパーセントで入力します。 関連付けられたすべてのバンドルに同じ重みを適用するには、「（![同じ重みを適用](/help/creative/assets/apply-equal-weight.png "同じ重みを適用")）」をクリックします。 選択したすべてのバンドルの重みは、最大100個まで追加する必要があります。
 
@@ -120,19 +120,19 @@ ht-degree: 0%
 
 1. 「**[!UICONTROL Creative optimisation]**」タブを開き、**[!UICONTROL Schedule]**&#x200B;を有効にします。
 
-1. スケジュールの&#x200B;**[!UICONTROL Timezone]**&#x200B;を選択します。
+1. スケジュールの&#x200B;**[!UICONTROL Timezone]**&#x200B;をSelectします。
 
 1. 最初のスケジュール：
 
-   1. 左側の列に含める各バンドルの横にあるチェックボックスをオンにします。
+   1. 左側の列に含める各バンドルの横にあるチェックボックスをSelectします。
 
    1. 開始日と終了日と時刻を指定します。
 
-   1. クリエイティブの回転タイプを選択し、その設定を行います。
+   1. Select クリエイティブのローテーションの種類とその設定を設定します。
 
       * **[!UICONTROL Weighted]:** スケジュールの各バンドル行の相対的な重みを入力します。 重みは合計100でなければなりません。 重みを均等に配分するには、**[!UICONTROL Apply equal weight]**&#x200B;をクリックします。
 
-      * **[!UICONTROL Algorithmic]:** **[!UICONTROL Optimization goals]** オプションを選択します。 カスタム目標を選択する場合は、**[!UICONTROL Custom objective]**&#x200B;の既存の[Advertising DSP カスタム目標](/help/dsp/optimization/custom-goal.md)を選択します。
+      * **[!UICONTROL Algorithmic]:** Selectと&#x200B;**[!UICONTROL Optimization goals]** オプション。 カスタム目標を選択する場合は、**[!UICONTROL Custom objective]**&#x200B;の既存の[Advertising DSP カスタム目標](/help/dsp/optimization/custom-goal.md)を選択します。
 
       * **[!UICONTROL Sequence]:** バンドルを目的の順序にドラッグし、各シーケンスのインプレッション数を入力します。 **[!UICONTROL Keep in loop]**&#x200B;を有効にしてシーケンスを繰り返すか、最後のバンドルのインプレッションを&#x200B;**[!UICONTROL Infinite]**&#x200B;に設定することを無効のままにします。
 
@@ -166,7 +166,7 @@ ht-degree: 0%
 
    1. スケジュールの開始日と開始時間、終了日と終了時間を指定します。
 
-   1. クリエイティブの回転タイプを選択します。
+   1. Select クリエイティブローテーションの種類：
 
       * *[!UICONTROL Weighted]:*&#x200B;各バンドルの重みをパーセントで入力します。 スケジュール内のすべてのバンドルに同じ重みを適用するには、「（![同じ重みを適用](/help/creative/assets/apply-equal-weight.png "同じ重みを適用")）」をクリックします。 選択したすべてのバンドルの重みは、最大100個まで追加する必要があります。
 
@@ -188,7 +188,7 @@ ht-degree: 0%
 
    1. スケジュールの開始日と終了日を指定します。
 
-   1. クリエイティブの回転タイプを選択します。
+   1. Select クリエイティブローテーションの種類：
 
       * *[!UICONTROL Weighted]:*&#x200B;各バンドルの重みをパーセントで入力します。 選択したすべてのバンドルの重みは、最大100個まで追加する必要があります。
 
@@ -212,6 +212,7 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
+>* [&#x200B; レコメンデーションから生成された広告を保存して割り当て](experience-performance-based-recommendations.md#save-targeted)
 >* [&#x200B; エクスペリエンスの最終ノードへのクリエイティブバンドルの割り当てと割り当て解除](/help/creative/experiences/experience-assign-creative-bundles.md)
 >* [&#x200B; クリエイティブのトラッキング URLのカスタマイズ &#x200B;](/help/creative/experiences/experience-tracking-urls-targeting.md)
 >* [&#x200B; エクスペリエンスの変更ログを表示](/help/creative/experiences/experience-view-change-log.md)

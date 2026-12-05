@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '453'
+source-wordcount: '460'
 ht-degree: 0%
 ---
 # エクスペリエンスの最終ノードへのクリエイティブバンドルの割り当てと割り当て解除
@@ -68,7 +68,7 @@ ht-degree: 0%
 
    * （既存のクリエイティブを持つノード）ターゲットノードの下にあるクリエイティブバンドルボックスにカーソルを合わせ、**[!UICONTROL ...]** > **[!UICONTROL Edit Bundles]**&#x200B;をクリックします。
 
-1. ターゲットノードに割り当てる各バンドルの横にあるチェックボックスを選択し、割り当てを解除する各バンドルの横にあるチェックボックスをオフにします。
+1. ターゲットノードに割り当てる各バンドルの横にあるチェックボックスをSelectし、割り当てを解除する各バンドルの横にあるチェックボックスをオフにします。
 
    エクスペリエンス（標準または動的）に関連するバンドルタイプのバンドルのみが一覧表示されます。
 
@@ -86,6 +86,7 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
+>* [&#x200B; レコメンデーションから生成された広告を保存して割り当て](experience-performance-based-recommendations.md#save-targeted)
 >* [最終レベルにターゲットノードを追加](experience-target-node-add-final.md)
 >* [&#x200B; ノード間にターゲットノードを挿入](experience-target-node-add-inner.md)
 >* [&#x200B; ノード間に兄弟ターゲットノードを追加](experience-target-node-add-sibling.md)

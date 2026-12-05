@@ -14,14 +14,16 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '840'
+source-wordcount: '869'
 ht-degree: 0%
 ---
 # 柔軟性の高いHTML5のクリエイティブバリエーションの制作
 
 [!UICONTROL Ad Variations Generator]を使用して、既存の柔軟なHTML 5 クリエイティブの新しいバリエーションを作成します。 AI アシスタントを利用して、見出し、CTA、画像、カラーなどを生成および調整し、単一のセッションで新しいサイズのバリエーションを作成できます。 生成されたバリエーションを新しい標準広告としてクリエイティブライブラリに保存します。
+
+このワークフローでは、チャットリクエストからバリエーションを生成します。 代わりに、別のワークフローを使用するパフォーマンスベースの広告要素レコメンデーションに基づいて行動するには、[標準広告のパフォーマンスベースのレコメンデーション &#x200B;](/help/creative/experiences/experience-performance-based-recommendations.md)*を参照してください。
 
 >[!NOTE]
 >
@@ -82,7 +84,7 @@ ht-degree: 0%
 
 1. （オプション）生成された広告を確認するには、キャンバスツールバーを使用します。
 
-   * **[!UICONTROL Brand]:** セッションに適用されたブランド プロファイルを選択または変更します。
+   * **[!UICONTROL Brand]:** Selectを使用するか、セッションに適用されたブランド プロファイルを変更してください。
    * **[!UICONTROL Zoom in]** / **[!UICONTROL Zoom out]:** キャンバスのズームレベルを調整します。
    * **[!UICONTROL Fit to screen]:**&#x200B;すべてのサイズを表示するには、ビューをリセットします。
    * **[!UICONTROL Replay animations]:** テンプレートのアニメーションを再生します。

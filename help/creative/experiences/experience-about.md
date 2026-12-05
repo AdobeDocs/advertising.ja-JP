@@ -25,9 +25,9 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: b9ba09022f2808d5e88bc5f0c62978866c48b7c0
 workflow-type: tm+mt
-source-wordcount: '1242'
+source-wordcount: '1313'
 ht-degree: 0%
 ---
 # Advertising Creative 2.0のエクスペリエンスについて
@@ -97,9 +97,17 @@ ht-degree: 0%
 
 * エクスペリエンス全体のパフォーマンスを監視するには、[&#x200B; カスタムクリエイティブレポート &#x200B;](/help/creative/reports/report-manage.md)を作成します。
 
+## パフォーマンスベースのレコメンデーション {#recommendations}
+
+<!-- May need to add:  When the feature is enabled for your account, t -->
+
+**[!UICONTROL Experiences]** ビューの&#x200B;**[!UICONTROL Recommendations]**&#x200B;列には、標準広告の個々の要素を変更するための候補が表示されます。 提案された変更とその主要業績評価指標への影響を確認し、推奨事項をダウンロードするか、適格な柔軟性の高いHTML5 ディスプレイクリエイティブのバリエーションを生成します。
+
+レコメンデーションでは、広告やクリエイティブのローテーション設定は自動的に変更されません。 生成された広告を保存したら、新しいクリエイティブまたはバンドルをエクスペリエンスに割り当てます。 標準広告に関する[&#x200B; パフォーマンスベースのレコメンデーション &#x200B;](experience-performance-based-recommendations.md)を参照してください。
+
 ## アラート指標
 
-「[!UICONTROL Alerts]」列は、エクスペリエンスまたはその下にあるすべての子クリエイティブに問題がある場合を示します。 ツールバーの右側にある[!UICONTROL Pulse Panel] アイコンは、子クリエイティブを含め、エクスペリエンスにアラートが使用できるかどうかを示します。 詳しくは、「[&#x200B; アラートを表示](/help/creative/reports/alerts-view.md)」を参照してください。
+[!UICONTROL Alerts]列は、エクスペリエンス、またはその下にあるすべての子クリエイティブに問題がある場合を示します。 ツールバーの右側にある[!UICONTROL Pulse Panel] アイコンは、子クリエイティブを含め、エクスペリエンスにアラートが使用できるかどうかを示します。 詳しくは、「[&#x200B; アラートを表示](/help/creative/reports/alerts-view.md)」を参照してください。
 
 ## 顧客体験のステータス {#experience-statuses}
 

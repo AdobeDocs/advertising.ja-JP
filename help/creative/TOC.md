@@ -3,9 +3,9 @@ role: User
 user-guide-title: Advertising Creative ガイド
 user-guide-description: Advertising Creative を使用するために必要な主な機能、タスク、設定、その他のリソースについて学習します。
 breadcrumb-title: Creative ガイド
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: 90e7dc2014ec938f64e120c31ab8467ce30b3ff7
 workflow-type: tm+mt
-source-wordcount: '440'
+source-wordcount: '446'
 ht-degree: 4%
 ---
 
@@ -51,6 +51,7 @@ ht-degree: 4%
     + [クリエイティブバンドルの管理](/help/creative/creative-libraries/bundle-manage.md)
 + 広告体験 {#creative-experiences}
   + [Advertising Creative体験について](/help/creative/experiences/experience-about.md)
+  + [標準的な広告のパフォーマンスベースのレコメンデーション](/help/creative/experiences/experience-performance-based-recommendations.md)
   + ターゲティングによる顧客体験 {#experience-targeted}
     + [決定木のレイアウト](/help/creative/experiences/experience-decision-tree.md)
     + [ターゲティングによるエクスペリエンスの構築](/help/creative/experiences/experience-create-targeting.md)
