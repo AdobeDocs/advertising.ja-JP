@@ -20,7 +20,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: b0e8b6ae241735d4714ec7fe2eaf8f1898d57c93
 workflow-type: tm+mt
 source-wordcount: '268'
 ht-degree: 0%
@@ -32,16 +32,6 @@ ht-degree: 0%
 >[!NOTE]
 >
 > また、カスタムレポートをメール受信者に配信することもできます。メール受信者は、保存されたレポート宛先を必要としません。 レポート設定内で、保存先の代わりにメール受信者を指定できます。
-
-## [!UICONTROL S3]
-
-**[!UICONTROL Name]:**&#x200B;宛先の特定に役立つ名前。
-
-**[!UICONTROL S3 Bucket URL]:** レポートのアップロード先となる[!DNL Amazon Simple Storage Service] （S3） バケット上のフォルダーへの完全パス。 例：`s3://dsp_account/reports`
-
-**[!UICONTROL Access Key ID]:** （[!DNL Amazon S3]） バケットへのアクセス キーID （[!DNL Amazon]から提供）。
-
-**[!UICONTROL Secret Access Key]:** （[!DNL Amazon S3]） バケットへの秘密アクセス キー（[!DNL Amazon]様から提供）。
 
 ## [!UICONTROL FTP]
 
@@ -57,7 +47,7 @@ ht-degree: 0%
 
 **[!UICONTROL Path (Optional)]:** ファイルのアップロード先のサーバーパス。
 
-## [!UICONTROL SFTP]
+## [!UICONTROL FTP SSL]
 
 **[!UICONTROL Name]:**&#x200B;宛先の特定に役立つ名前。
 
@@ -71,7 +61,17 @@ ht-degree: 0%
 
 **[!UICONTROL Path (Optional)]:** ファイルのアップロード先のサーバーパス。
 
-## [!UICONTROL FTP SSL]
+## [!UICONTROL S3]
+
+**[!UICONTROL Name]:**&#x200B;宛先の特定に役立つ名前。
+
+**[!UICONTROL S3 Bucket URL]:** レポートのアップロード先となる[!DNL Amazon Simple Storage Service] （S3） バケット上のフォルダーへの完全パス。 例：`s3://dsp_account/reports`
+
+**[!UICONTROL Access Key ID]:** （[!DNL Amazon S3]） バケットへのアクセス キーID （[!DNL Amazon]から提供）。
+
+**[!UICONTROL Secret Access Key]:** （[!DNL Amazon S3]） バケットへの秘密アクセス キー（[!DNL Amazon]様から提供）。
+
+## [!UICONTROL SFTP]
 
 **[!UICONTROL Name]:**&#x200B;宛先の特定に役立つ名前。
 
