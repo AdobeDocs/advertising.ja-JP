@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Search optimization
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 3c5c46f9f0255612e6caa6e255c79995ef2597bd
+source-git-commit: aadb992d932eb9229dc4f8bc6974413a4dfa8ff2
 workflow-type: tm+mt
 source-wordcount: '556'
 ht-degree: 0%
@@ -67,7 +67,7 @@ ht-degree: 0%
 
 * [&#x200B; コンバージョンフィード ファイルから広告主が追跡した指標](/help/search-social-commerce/tracking/conversion-tracking-about.md).<!-- Search only, or might DSP-only clients also have these? -->
 
-* （広告主と[!DNL Adobe Analytics for Advertising]） [&#x200B; コンバージョンとサイトエンゲージメントの指標がAdobe Analytics](/help/integrations/analytics/overview.md)から同期されました。
+* （広告主と[!DNL Adobe Analytics for Advertising]） [&#x200B; コンバージョンとサイトエンゲージメントの指標がAdobe Analytics](/help/integrations/analytics/analytics-data-in-advertising.md)から同期されました。
 
   Search, Social, &amp; Commerceでは、次の[&#x200B; サイトエンゲージメント指標](/help/integrations/analytics/analytics-data-in-advertising.md)がポートフォリオ入札アルゴリズムに自動的に組み込まれます：`timespent_secs_1stvisit`、`timespent_secs_total`、`pageviews_1stvisit`、`pageviews_total`、および`bounces`。
 
