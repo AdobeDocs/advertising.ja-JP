@@ -20,9 +20,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b0e8b6ae241735d4714ec7fe2eaf8f1898d57c93
+source-git-commit: d5a6146a6904947286f570f9acf0566b21d5b909
 workflow-type: tm+mt
-source-wordcount: '268'
+source-wordcount: '486'
 ht-degree: 0%
 ---
 # レポート宛先の設定
@@ -61,6 +61,24 @@ ht-degree: 0%
 
 **[!UICONTROL Path (Optional)]:** ファイルのアップロード先のサーバーパス。
 
+## [!UICONTROL Google Sheets] {#google-sheets}
+
+**[!UICONTROL Name]:**&#x200B;宛先の特定に役立つ名前。
+
+**[!UICONTROL GCP Key (JSON content)]:** レポート配信に使用される[!DNL Google Cloud] サービス アカウントの完全なJSON キーのコンテンツです。ファイル名またはパスではありません。 キーは、[!DNL Google]が受け入れる有効なサービス アカウント キーである必要があります。 保存先を保存すると、DSPはキーを[!DNL Google]で検証しますが、レポートの対象スプレッドシートまたはワークシートへのアクセスを確認しません。
+
+**[!UICONTROL How to create a GCP key]**&#x200B;を展開して、[!DNL Google Sheets API]を有効にし、サービスアカウントを作成し、そのJSON キーをダウンロードし、スプレッドシートを&#x200B;*[!UICONTROL Editor]*&#x200B;としてサービスアカウントと共有する手順を確認します。
+
+各ターゲットスプレッドシートを、JSON キーの`client_email`値であるサービスアカウントの電子メールアドレスと共有し、編集権限を付与します。 キーを別のサービスアカウントの資格情報に置き換える場合は、新しいサービスアカウントにリンクされたレポートで使用されるすべてのスプレッドシートへのアクセス権を付与します。
+
+キーが拒否された場合は、JSON コンテンツが完了していることを確認し、キーが無効化、削除、または取り消されたかどうかを[!DNL Google Cloud]管理者に確認します。 [!DNL Google]の確認がタイムアウトするか、利用できない場合は、もう一度保存してください。
+
+>[!IMPORTANT]
+>
+>JSON キーに秘密鍵証明書が含まれています。 レポート、スプレッドシート、スクリーンショットには含めないでください。
+
+宛先には、資格情報のみが保存されます。 [ レポート設定](/help/dsp/reports/report-settings.md#google-sheets-delivery)で、対象となるスプレッドシートとワークシートを指定します。 [!DNL Google Data Studio] ダッシュボードで配信されたデータを使用するための完全なワークフローについては、「[Google Data Studioでカスタムレポートデータを使用](/help/dsp/reports/report-google-data-studio.md)」を参照してください。
+
 ## [!UICONTROL S3]
 
 **[!UICONTROL Name]:**&#x200B;宛先の特定に役立つ名前。
@@ -87,7 +105,7 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
->* [&#x200B; レポートの宛先について](/help/dsp/reports/report-destinations/report-destination-about.md)
->* [&#x200B; レポートの宛先を作成](/help/dsp/reports/report-destinations/report-destination-create.md)
+>* [ レポートの宛先について](/help/dsp/reports/report-destinations/report-destination-about.md)
+>* [ レポートの宛先を作成](/help/dsp/reports/report-destinations/report-destination-create.md)
 >* [[!UICONTROL Report Destination]](/help/dsp/reports/report-destinations/report-destination-edit.md)を編集
->* [&#x200B; レポートの宛先を削除](/help/dsp/reports/report-destinations/report-destination-delete.md)
+>* [ レポートの宛先を削除](/help/dsp/reports/report-destinations/report-destination-delete.md)

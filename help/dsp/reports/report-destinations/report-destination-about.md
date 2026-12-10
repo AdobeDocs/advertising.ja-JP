@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 8731ed75ef127c285618a232d247df931d0b7bcf
 workflow-type: tm+mt
-source-wordcount: '183'
+source-wordcount: '223'
 ht-degree: 3%
 ---
 # レポートの宛先について
@@ -31,8 +31,9 @@ ht-degree: 3%
 
 * [!DNL Amazon Simple Storage Service] ([!DNL S3])
 * FTP
-* SFTP
 * FTP SSL （ベータ版）
+* [!DNL Google Sheets]：保存された宛先には、サービス アカウントの資格情報が含まれています。 各レポートには、ターゲットスプレッドシートとワークシートが個別に指定され、レポートフォームには1つのアクティブなターゲットが含まれます。 [!DNL Google Data Studio] ダッシュボードで配信されたデータを使用するには、「[Google Data Studioでカスタムレポートデータを使用](/help/dsp/reports/report-google-data-studio.md)」を参照してください。
+* SFTP
 
 >[!NOTE]
 >
@@ -48,11 +49,11 @@ ht-degree: 3%
 >
 >既存のレポート宛先の資格情報を更新しても、資格情報が有効である限り、レポート配信が中断されることはありません。
 
-![&#x200B; レポートの宛先](/help/dsp/assets/report-destinations.png)
+![ レポートの宛先](/help/dsp/assets/report-destinations.png)
 
 >[!MORELIKETHIS]
 >
->* [&#x200B; レポートの宛先を作成](/help/dsp/reports/report-destinations/report-destination-create.md)
+>* [ レポートの宛先を作成](/help/dsp/reports/report-destinations/report-destination-create.md)
 >* [宛先の設定を報告](/help/dsp/reports/report-destinations/report-destination-settings.md)
 >* [[!UICONTROL Report Destination]](/help/dsp/reports/report-destinations/report-destination-edit.md)を編集
->* [&#x200B; レポートの宛先を削除](/help/dsp/reports/report-destinations/report-destination-delete.md)
+>* [ レポートの宛先を削除](/help/dsp/reports/report-destinations/report-destination-delete.md)

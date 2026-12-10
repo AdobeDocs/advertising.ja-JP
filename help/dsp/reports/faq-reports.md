@@ -21,14 +21,26 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: a4042ccc2ff85513d35eb56cd514b8bac6ebf65e
+source-git-commit: 1a2f941788dd063406ba3e8d02a995be21b319b4
 workflow-type: tm+mt
-source-wordcount: 1336
+source-wordcount: '1443'
 ht-degree: 0%
-
 ---
-
 # カスタムレポートに関するFAQ
+
+## [!DNL Google Sheets]宛先が[!DNL Google Data Studio]に接続されました
+
+### DSPは[!DNL Google Data Studio]に直接接続しますか？
+
+いいえ。 DSPは、[!DNL Google Sheets]宛先を使用して[!DNL Google Sheets]にカスタムレポートデータを配信します。 ネイティブの[!DNL Google Sheets] コネクタを使用して、スプレッドシートを[!DNL Google Data Studio]に接続できます。 「[Google Data Studioでのカスタムレポートデータの使用](report-google-data-studio.md)」を参照してください。
+
+### 新しいDSP レポートでダッシュボードがすぐに更新されますか？
+
+DSP レポートの配信と[!DNL Google Data Studio]個のデータの鮮度は別々です。 スプレッドシートの最新データと、[!DNL Google Data Studio]のデータソースの鮮度設定を確認してください。
+
+### レポートデータを他のソースのデータでエンリッチメントできますか？
+
+はい。 DSPの配信用に専用のワークシートを使用し、エンリッチメントデータと数式を別々のワークシートに保管します。 同じ配信ワークシートに書き込むように、異なるレポートを設定しないでください。
 
 ## コンバージョンレポート
 
@@ -54,7 +66,7 @@ ht-degree: 0%
 
 ##### サポートされているディメンション
 
-[!UICONTROL Household Reach & Frequency] レポートでは、「[次のディメンション &#x200B;](/help/dsp/reports/report-columns.md): &quot;[!UICONTROL Campaign],&quot; &quot;[!UICONTROL Package],&quot; &quot;[!UICONTROL Placement],&quot; &quot;[!UICONTROL Site/Apps]&quot; （重複する指標へのアクセスを提供しません）、&quot;[!UICONTROL Media Type],&quot; &quot;[!UICONTROL Feed Type],&quot; &quot;[!UICONTROL Device],&quot; &quot;[!UICONTROL Publisher],&quot; &quot;[!UICONTROL Audience],&quot; &quot;[!UICONTROL Creative Length]&quot;、ユーザー作成のプレースメント &quot;[!UICONTROL Tags]&quot;がサポートされています。 |
+[!UICONTROL Household Reach & Frequency] レポートでは、「[次のディメンション ](/help/dsp/reports/report-columns.md): &quot;[!UICONTROL Campaign],&quot; &quot;[!UICONTROL Package],&quot; &quot;[!UICONTROL Placement],&quot; &quot;[!UICONTROL Site/Apps]&quot; （重複する指標へのアクセスを提供しません）、&quot;[!UICONTROL Media Type],&quot; &quot;[!UICONTROL Feed Type],&quot; &quot;[!UICONTROL Device],&quot; &quot;[!UICONTROL Publisher],&quot; &quot;[!UICONTROL Audience],&quot; &quot;[!UICONTROL Creative Length]&quot;、ユーザー作成のプレースメント &quot;[!UICONTROL Tags]&quot;がサポートされています。 |
 
 ##### サポートされる指標
 
@@ -72,7 +84,7 @@ ht-degree: 0%
 
 次の図は、3つのキャンペーン（A、B、C）の3つの指標（ユニーク世帯リーチ、増分世帯リーチ、増分世帯（重複））を示しています。
 
-![世帯の重複指標のイラストレーション &#x200B;](/help/dsp/assets/household-overlap-metrics-illustration.png "世帯の重複指標のイラストレーション ")
+![世帯の重複指標のイラストレーション ](/help/dsp/assets/household-overlap-metrics-illustration.png "世帯の重複指標のイラストレーション ")
 
 * ユニーク世帯到達数（合計）は、各キャンペーンで到達したユニーク世帯または各サークルの合計面積を提供します。 図では、Aがリーチしたユニーク世帯= A + （A+B） + （A+C） + （A+B+C）がリーチした増分世帯
 
@@ -82,7 +94,7 @@ ht-degree: 0%
 
 #### ワークフロー
 
-[&#x200B; カスタムレポートを作成するには、通常の手順に従います](report-create.md)。
+[ カスタムレポートを作成するには、通常の手順に従います](report-create.md)。
 
 [!UICONTROL Household Reach & Frequency] レポートには、1つのディメンションのみを含めることができます。 また、サイト/アプリを除く任意のディメンションによるa）重複指標またはb）重複以外の指標を含めることもできますが、両方を含めることはできません。
 
@@ -98,7 +110,7 @@ ht-degree: 0%
 
 #### [!UICONTROL Placement Tags] ディメンションのレポートを設定するにはどうすればよいですか？
 
-プレースメントのタグを作成するには、[&#x200B; プレースメント設定](/help/dsp/campaign-management/placements/placement-edit.md)を開き、[[!UICONTROL Placement Tags] フィールド &#x200B;](/help/dsp/campaign-management/placements/placement-settings.md)に値を入力します。
+プレースメントのタグを作成するには、[ プレースメント設定](/help/dsp/campaign-management/placements/placement-edit.md)を開き、[[!UICONTROL Placement Tags] フィールド ](/help/dsp/campaign-management/placements/placement-settings.md)に値を入力します。
 
 プレースメントに複数のタグが含まれている場合、レポートでは文字列全体が1つのタグと見なされます。 レポートには、一意の文字列ごとに1行が含まれます。
 
@@ -108,7 +120,7 @@ ht-degree: 0%
 
 次の2種類のアトリビューション方法がサポートされています。
 
-* [!UICONTROL Unique]&#x200B;: ディメンション値（デバイスやプレースメントなど）がコンバージョンに至るまでのパス上にある回数をカウントします。
+* [!UICONTROL Unique]: ディメンション値（デバイスやプレースメントなど）がコンバージョンに至るまでのパス上にある回数をカウントします。
 
 * [!UICONTROL Multi-Touch Attribution (MTA)]: コンバージョンへのパス上のディメンション値（デバイスやプレースメントなど）の発生頻度に基づいて、各コンバージョンのクレジットを分配します。 例えば、コンバージョンまでにCTVで8つ、モバイルで2つの、合計10のインプレッションがあった場合、クレジット（0.8）はCTV スクリーン、0.2はモバイルに割り当てられます。
 
@@ -122,7 +134,7 @@ ht-degree: 0%
 
 ### [!UICONTROL Household Reach & Frequency]および[!UICONTROL Household Conversions]件のレポートと[!DNL Advanced Measurement Services]件のデータの比較
 
-世帯ベースのリーチと頻度またはコンバージョンに関する高度なレポートを作成するために、[[!DNL Strategic Advertising Consulting]  チーム &#x200B;](/help/dsp/introduction/advanced-measurement-services.md)は、高度にカスタマイズ可能なレポートと包括的な戦略的レコメンデーションを提供できます。 [!DNL Advanced Measurement Services]の詳細については、Adobe アカウント チームにお問い合わせください。
+世帯ベースのリーチと頻度またはコンバージョンに関する高度なレポートを作成するために、[[!DNL Strategic Advertising Consulting]  チーム ](/help/dsp/introduction/advanced-measurement-services.md)は、高度にカスタマイズ可能なレポートと包括的な戦略的レコメンデーションを提供できます。 [!DNL Advanced Measurement Services]の詳細については、Adobe アカウント チームにお問い合わせください。
 
 #### 既に[!DNL Advanced Measurement Services]を使用している場合、[!UICONTROL Household Reach & Frequency]と[!UICONTROL Household Conversions]のレポートを使用する必要があるのはなぜですか？
 
@@ -148,12 +160,12 @@ ht-degree: 0%
 | マーケティングチャネル | DSP +検索（検索、ソーシャル、Commerceから） | DSP +検索（検索、ソーシャル、Commerceから） | Adobe AdvertisingのクリックスルーEF IDで追跡されないマーケティングチャネル（オーガニック検索、オーガニックソーシャル、電子メール、アフィリエイトなど） |
 | コンバージョン指標のサポート | Adobe Advertising イベントピクセル（AMO ID）とAdobe Analytics トラッキングを使用してトラッキングされる指標 | クリック数（コンバージョンなし） | Adobe Analytics トラッキングを使用して追跡された指標 |
 
-検索レポートでの高度な測定サービスのハロー効果について詳しくは、「[高度な測定ソリューション &#x200B;](/help/dsp/introduction/advanced-measurement-services.md)」を参照してください。
+検索レポートでの高度な測定サービスのハロー効果について詳しくは、「[高度な測定ソリューション ](/help/dsp/introduction/advanced-measurement-services.md)」を参照してください。
 
 >[!MORELIKETHIS]
 >
->* [&#x200B; カスタムレポートについて](/help/dsp/reports/report-about.md)
->* [&#x200B; カスタムレポートを作成](/help/dsp/reports/report-create.md)
->* [&#x200B; カスタムレポートを編集](/help/dsp/reports/report-edit.md)
->* [&#x200B; カスタムレポート設定](/help/dsp/reports/report-settings.md)
+>* [ カスタムレポートについて](/help/dsp/reports/report-about.md)
+>* [ カスタムレポートを作成](/help/dsp/reports/report-create.md)
+>* [ カスタムレポートを編集](/help/dsp/reports/report-edit.md)
+>* [ カスタムレポート設定](/help/dsp/reports/report-settings.md)
 >* [使用可能なレポート列](/help/dsp/reports/report-columns.md)
