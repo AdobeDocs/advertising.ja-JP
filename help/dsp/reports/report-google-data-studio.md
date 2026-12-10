@@ -25,9 +25,9 @@ DSPの配信には、専用のワークシートを使用します。 エンリ�
 
 ## レポート配信の設定
 
-1. 「[ レポート宛先を作成](/help/dsp/reports/report-destinations/report-destination-create.md)」の手順に従って、サービスアカウントの&#x200B;**[!UICONTROL GCP Key (JSON content)]**&#x200B;を使用して[!DNL Google Sheets]宛先を作成します。 [資格情報の要件](/help/dsp/reports/report-destinations/report-destination-settings.md#google-sheets)を参照してください。
+1. 「[&#x200B; レポート宛先を作成](/help/dsp/reports/report-destinations/report-destination-create.md)」の手順に従って、サービスアカウントの&#x200B;**[!UICONTROL GCP Key (JSON content)]**&#x200B;を使用して[!DNL Google Sheets]宛先を作成します。 [資格情報の要件](/help/dsp/reports/report-destinations/report-destination-settings.md#google-sheets)を参照してください。
 
-1. 「[ カスタムレポートを作成](report-create.md)」の手順に従って、レポートデータを設定し、配信をスケジュールします。 Select **[!UICONTROL Google Sheets]**&#x200B;を&#x200B;**[!UICONTROL Destination Type]**&#x200B;として使用し、**[!UICONTROL GCP Key]**&#x200B;から保存先を選択して、**[!UICONTROL Spreadsheet ID]**&#x200B;と&#x200B;**[!UICONTROL Sheet Name]**&#x200B;を入力します。 フィールドの要件については、[配信設定](report-settings.md)を参照してください。
+1. 「[&#x200B; カスタムレポートを作成](report-create.md)」の手順に従って、レポートデータを設定し、配信をスケジュールします。 Select **[!UICONTROL Google Sheets]**&#x200B;を&#x200B;**[!UICONTROL Destination Type]**&#x200B;として使用し、**[!UICONTROL GCP Key]**&#x200B;から保存先を選択して、**[!UICONTROL Spreadsheet ID]**&#x200B;と&#x200B;**[!UICONTROL Sheet Name]**&#x200B;を入力します。 フィールドの要件については、[配信設定](report-settings.md)を参照してください。
 
 1. レポートの実行後、想定されるデータがスプレッドシートで使用可能であることを確認します。
 
@@ -43,16 +43,16 @@ DSP レポートの生成と[!DNL Google Data Studio]個のデータの鮮度は
 
 ## トラブルシューティング
 
-* **宛先を保存できません：** [ サービスアカウントのキー要件](/help/dsp/reports/report-destinations/report-destination-settings.md#google-sheets)を確認してください。
+* **宛先を保存できません：** [&#x200B; サービスアカウントのキー要件](/help/dsp/reports/report-destinations/report-destination-settings.md#google-sheets)を確認してください。
 * **保存された宛先が一覧表示されていません：** アカウントの要件とリストを更新する手順については、[[!UICONTROL GCP Key]設定](report-settings.md#google-sheets-delivery)を確認してください。
 * **スプレッドシートが更新されていません：** レポートのステータス、スプレッドシート ID、および正確なワークシート名を確認してください。 ワークシートがまだ存在し、サービスアカウントにスプレッドシートを編集する権限が残っていることを確認します。 それでも期待されるデータが届かない場合は、Adobe アカウントチームにお問い合わせください。
 * **ダッシュボードに古いデータが表示されます：** [!DNL Google Data Studio]でデータソースの鮮度設定を調査する前に、スプレッドシートで最新のデータを確認してください。
 * **日付または指標に誤ったフィールドタイプがあります：** [!DNL Google Data Studio]のソース値とフィールドタイプを確認してください。 レポートの列名と順序は、ダッシュボードのデータソースと一致させます。
-* **サービスアカウントキーの変更：** [更新された資格情報](/help/dsp/reports/report-destinations/report-destination-settings.md#google-sheets)を使用して、「[ レポートの宛先を編集](/help/dsp/reports/report-destinations/report-destination-edit.md)」の手順に従います。
+* **サービスアカウントキーの変更：** [更新された資格情報](/help/dsp/reports/report-destinations/report-destination-settings.md#google-sheets)を使用して、「[&#x200B; レポートの宛先を編集](/help/dsp/reports/report-destinations/report-destination-edit.md)」の手順に従います。
 
 >[!MORELIKETHIS]
 >
->* 「[ カスタムレポートについて](report-about.md)」
->* 「[ カスタムレポート設定](report-settings.md)」
->* 「[ レポート宛先について](/help/dsp/reports/report-destinations/report-destination-about.md)」
+>* 「[&#x200B; カスタムレポートについて](report-about.md)」
+>* 「[&#x200B; カスタムレポート設定](report-settings.md)」
+>* 「[&#x200B; レポート宛先について](/help/dsp/reports/report-destinations/report-destination-about.md)」
 >* 「[宛先設定を報告](/help/dsp/reports/report-destinations/report-destination-settings.md)」

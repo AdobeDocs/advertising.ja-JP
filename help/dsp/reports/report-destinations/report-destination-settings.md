@@ -77,7 +77,7 @@ ht-degree: 0%
 >
 >JSON キーに秘密鍵証明書が含まれています。 レポート、スプレッドシート、スクリーンショットには含めないでください。
 
-宛先には、資格情報のみが保存されます。 [ レポート設定](/help/dsp/reports/report-settings.md#google-sheets-delivery)で、対象となるスプレッドシートとワークシートを指定します。 [!DNL Google Data Studio] ダッシュボードで配信されたデータを使用するための完全なワークフローについては、「[Google Data Studioでカスタムレポートデータを使用](/help/dsp/reports/report-google-data-studio.md)」を参照してください。
+宛先には、資格情報のみが保存されます。 [&#x200B; レポート設定](/help/dsp/reports/report-settings.md#google-sheets-delivery)で、対象となるスプレッドシートとワークシートを指定します。 [!DNL Google Data Studio] ダッシュボードで配信されたデータを使用するための完全なワークフローについては、「[Google Data Studioでカスタムレポートデータを使用](/help/dsp/reports/report-google-data-studio.md)」を参照してください。
 
 ## [!UICONTROL S3]
 
@@ -105,7 +105,7 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
->* [ レポートの宛先について](/help/dsp/reports/report-destinations/report-destination-about.md)
->* [ レポートの宛先を作成](/help/dsp/reports/report-destinations/report-destination-create.md)
+>* [&#x200B; レポートの宛先について](/help/dsp/reports/report-destinations/report-destination-about.md)
+>* [&#x200B; レポートの宛先を作成](/help/dsp/reports/report-destinations/report-destination-create.md)
 >* [[!UICONTROL Report Destination]](/help/dsp/reports/report-destinations/report-destination-edit.md)を編集
->* [ レポートの宛先を削除](/help/dsp/reports/report-destinations/report-destination-delete.md)
+>* [&#x200B; レポートの宛先を削除](/help/dsp/reports/report-destinations/report-destination-delete.md)
