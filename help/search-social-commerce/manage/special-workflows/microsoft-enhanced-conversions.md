@@ -21,9 +21,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '277'
+source-wordcount: '281'
 ht-degree: 0%
 ---
 # オフライン コンバージョン用に[!DNL Microsoft Advertising]の拡張コンバージョンを実装します
@@ -34,7 +34,7 @@ ht-degree: 0%
 
 Search, Social, &amp; Commerceでは、次のことができます。
 
-* 既存の拡張コンバージョンを表示して、オフラインコンバージョンを実現。
+* [&#x200B; オフラインコンバージョン用の既存の拡張コンバージョンを](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)で[!UICONTROL Goals] > [!UICONTROL Conversions]に[!UICONTROL Other Networks] タブで表示します。
 
   Search, Social, &amp; Commerceは、広告主のタイムゾーンである05:00に、既存の強化されたコンバージョンを毎日同期します。
 
@@ -48,7 +48,7 @@ Search, Social, &amp; Commerceでは、次のことができます。
 
 1. [&#x200B; [!DNL Microsoft Advertising]](https://help.ads.microsoft.com/#apex/ads/en/60178)内で強化コンバージョン目標を設定します。
 
-1. 必要に応じて、ハッシュ化されたメールアドレスや電話番号などのファーストパーティデータをアップロードし、指定したアカウントのコンバージョンに関連付けます。 この手順は、[検索、ソーシャル、Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)または[!DNL Microsoft Advertising]内から実行できます。
+1. 必要に応じて、ハッシュ化されたメールアドレスや電話番号などのファーストパーティデータをアップロードし、指定したアカウントのコンバージョンに関連付けます。 この手順は、[検索、ソーシャル、Commerce](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)または[!DNL Microsoft Advertising]内から実行できます。
 
    * Search, Social, &amp; Commerce内で、[!DNL Microsoft Excel]形式のテンプレートをダウンロードし、コンバージョンデータを入力してファイルをローカルに保存し、編集したファイルをアップロードできます。
 
@@ -58,4 +58,4 @@ Search, Social, &amp; Commerceでは、次のことができます。
 
 >[!MORELIKETHIS]
 >
->* [&#x200B; オフラインのコンバージョンデータをアップロードしてコンバージョンを強化](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
+>* [&#x200B; オフラインのコンバージョンデータをアップロードしてコンバージョンを強化](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)

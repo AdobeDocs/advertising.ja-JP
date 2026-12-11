@@ -18,9 +18,9 @@ topic_v2:
     internal-label: Optimization
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '8454'
+source-wordcount: '8421'
 ht-degree: 0%
 ---
 # 付録 – [!DNL Google Ads] アカウントに必要なバルクシート データ
@@ -51,7 +51,7 @@ ht-degree: 0%
 | [!UICONTROL Campaign Name] | アカウントのキャンペーンを識別する一意の名前。 |
 | [!UICONTROL Campaign Budget] | 金銭的な記号や句読点の有無にかかわらず、キャンペーンの1日の支出制限。 この値は上書きされますが、アカウントの予算を超えることはできません。 |
 | [!UICONTROL Delivery Method] | <p>キャンペーンの広告を毎日表示する速度：</p><ul><li><p><i>[!UICONTROL Standard (Distributed)]</i> （新しいキャンペーンのデフォルト）：広告インプレッションを一日中広げます。</p></li><li><p><i>[!UICONTROL Accelerated]:</i> （2019年10月に非推奨）予算に達するまで、広告を可能な限り頻繁に表示します。 その結果、広告が後で表示されない場合があります。</p></li></ul> |
-| [!UICONTROL Channel Type] | <p>広告を配置するチャネル。 1つ以上のオプションを指定します。</p><ul><li><p><i>[!UICONTROL Search]</i> （新しいキャンペーンのデフォルト）: [!DNL Google Ads]検索ネットワーク（[!DNL Google Ads]検索および検索パートナーのweb サイトを含む）およびオプションで[!DNL Google Ads]表示ネットワークにも広告を配置します。 <b>注：</b>検索ネットワークと表示ネットワークの両方をターゲットとするキャンペーンは、入札最適化のポートフォリオに追加できません。</p></li><li><p><i>[!UICONTROL Display]</i>: [!DNL Google Ads] ディスプレイ ネットワークにのみ広告を配置するには。</p></li><li><p><i>[!UICONTROL Shopping]</i>: [!DNL Google Ads]個のショッピング ネットワーク （一部の国）と[!DNL Google Ads]個の検索ネットワーク （[!DNL Google Ads]個の検索および検索パートナーのweb サイトを含む）にショッピング広告を配置します。 ショッピング広告を作成するには、[!DNL Google Merchant Center] アカウントに商品があり、[Search, Social, &amp; Commerceがアカウントからデータをダウンロードできるようにする](/help/search-social-commerce/legacy-ui/campaign-management/accounts/merchant-account-manage.md)必要があります。 ショッピング広告の作成プロセスについて詳しくは、「[実装 [!DNL Google Ads]  ショッピングキャンペーン &#x200B;](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)」を参照してください。</p></li></ul> |
+| [!UICONTROL Channel Type] | <p>広告を配置するチャネル。 1つ以上のオプションを指定します。</p><ul><li><p><i>[!UICONTROL Search]</i> （新しいキャンペーンのデフォルト）: [!DNL Google Ads]検索ネットワーク（[!DNL Google Ads]検索および検索パートナーのweb サイトを含む）およびオプションで[!DNL Google Ads]表示ネットワークにも広告を配置します。 <b>注：</b>検索ネットワークと表示ネットワークの両方をターゲットとするキャンペーンは、入札最適化のポートフォリオに追加できません。</p></li><li><p><i>[!UICONTROL Display]</i>: [!DNL Google Ads] ディスプレイ ネットワークにのみ広告を配置するには。</p></li><li><p><i>[!UICONTROL Shopping]</i>: [!DNL Google Ads]個のショッピング ネットワーク （一部の国）と[!DNL Google Ads]個の検索ネットワーク （[!DNL Google Ads]個の検索および検索パートナーのweb サイトを含む）にショッピング広告を配置します。 ショッピング広告を作成するには、[!DNL Google Merchant Center] アカウントに商品があり、[Search, Social, &amp; Commerceがアカウントからデータをダウンロードできるようにする](/help/search-social-commerce/library/merchant-account-manage.md)必要があります。 ショッピング広告の作成プロセスについて詳しくは、「[実装 [!DNL Google Ads]  ショッピングキャンペーン &#x200B;](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)」を参照してください。</p></li></ul> |
 | [!UICONTROL Networks] | <p>広告を配置する場所。 1つ以上のオプションを指定します。</p><ul><li><p><i>[!UICONTROL Google Search]</i>: Google Search Networkでのみスポンサー付き検索リストが表示されます。</p></li><li><p><i>[!UICONTROL Search Partners]</i>: Googleの検索パートナーのスポンサー検索リスト。</p></li><li><p><i>[!UICONTROL Content]</i>：表示ネットワーク リストの入札を配置します。</p></li><li><p><i>[!UICONTROL All]</i> （新しいキャンペーンのデフォルト）: Google Search、Search Partners、Contentをターゲットにします。</p></li></ul> |
 | [!UICONTROL DSA Domain Name] | <p>（検索ネットワークのみ。拡張された動的検索広告にのみ適用されます）広告ネットワークが動的検索広告のターゲットに使用するコンテンツを持つweb サイトのルートドメイン （example.comなど）またはサブドメイン （shoes.example.comなど）です。<br><br><b> メモ：</b></p><ul><li><p>キーワードではなく、web サイトのコンテンツをターゲットとする動的検索広告を拡大。</p></li><li><p>ターゲットにするドメインは、広告ネットワークのオーガニック検索インデックスでインデックス付けする必要があります。</p></li><li><p>ドメインを指定しない場合は、各広告グループに対して、すべてのweb サイトページまたはそのサブセットをターゲットとする動的検索ターゲットを作成する必要があります。</p></li></ul> |
 | [!UICONTROL DSA Domain Language] | （検索ネットワークのみ。拡張された動的検索広告にのみ適用）指定したweb サイトドメインの言語。 <b>注：</b> ドメインに複数の言語のページが含まれており、それらすべてをターゲットにする場合は、各言語に対して個別のキャンペーンを作成します。 |
@@ -290,7 +290,7 @@ ht-degree: 0%
 
 ### dynamic search広告を拡張
 
-この広告タイプは、[!DNL Google Ads]で「動的検索広告」と呼ばれるようになりました。 動的検索広告の作成について詳しくは、「[動的検索広告の実装 [!DNL Google Ads] 2&rbrace;」を参照してください。](https://experienceleague.adobe.com/docs/advertising/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.html)
+この広告タイプは、[!DNL Google Ads]で「動的検索広告」と呼ばれるようになりました。 動的検索広告の作成について詳しくは、「[動的検索広告の実装 [!DNL Google Ads] 2&rbrace;」を参照してください。](/help/search-social-commerce/manage/special-workflows/google-dynamic-search-ads.md)
 
 この広告タイプでは、[!UICONTROL Download Bulksheet] ダイアログの「[!UICONTROL Creative (except RSA)]」行を使用します。
 
@@ -315,7 +315,7 @@ ht-degree: 0%
 
 ### 製品リスト/ショッピング広告フィールド
 
-ショッピング広告の作成について詳しくは、「[実装 [!DNL Google Ads]  ショッピングキャンペーン &#x200B;](https://experienceleague.adobe.com/docs/advertising/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.html)」を参照してください。
+ショッピング広告の作成について詳しくは、「[実装 [!DNL Google Ads]  ショッピングキャンペーン &#x200B;](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)」を参照してください。
 
 この広告タイプでは、[!UICONTROL Download Bulksheet] ダイアログの「[!UICONTROL Creative (except RSA)]」行を使用します。
 

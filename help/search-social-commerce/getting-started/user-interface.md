@@ -18,9 +18,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 45feac9171ac5cffc301e3a24ba487c1d73ed027
+source-git-commit: 5a501efb0e92a35b02b021320588b877f02b5816
 workflow-type: tm+mt
-source-wordcount: '1327'
+source-wordcount: '1307'
 ht-degree: 0%
 ---
 # ユーザーインターフェイスの構成方法
@@ -119,7 +119,7 @@ ht-degree: 0%
 
   * **[!UICONTROL Extensions]** コールアウト拡張機能、サイトリンク拡張機能、および広告拡張機能とアカウントエンティティの関連付けを一覧表示および管理します。
 
-  * **[!UICONTROL Products]**&#x200B;既存のマーチャント センターのアカウントと製品の読み取り専用ビューを開きます。 マーチャント センターのアカウントを追加するには、従来の[!UICONTROL Campaigns] > [!UICONTROL Products] ビューを使用します。 [[!UICONTROL Switch to Old UI] ボタン &#x200B;](/help/search-social-commerce/getting-started/ui-switch.md)をクリックして、従来のユーザーインターフェイスに戻ります。
+  * **[!UICONTROL Products]**&#x200B;製品データを表示します。 「[!UICONTROL Accounts]」タブで、[&#x200B; マーチャント センターのアカウントを作成および管理](/help/search-social-commerce/library/merchant-account-manage.md)します。
 
 <!--
  What's happening to these?

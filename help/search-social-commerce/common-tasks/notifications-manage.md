@@ -8,7 +8,7 @@ product_v2:
 feature_v2:
   - id: 4a019b9f-6dd0-5c07-a60f-b60f67fd80d0
     internal-label: Search Notifications
-source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
+source-git-commit: 7b46bf223330ae551a3e33a643137402a816ccc9
 workflow-type: tm+mt
 source-wordcount: '1760'
 ht-degree: 0%
@@ -53,17 +53,17 @@ ht-degree: 0%
 
 * [!UICONTROL Campaign Management]
 
-  * **[!UICONTROL Bulksheets]**: [&#x200B; バルクシート操作](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)が完了または失敗したことを通知します。<!-- Update link once file for new UI available-->
+  * **[!UICONTROL Bulksheets]**: [&#x200B; バルクシート操作](/help/search-social-commerce/set-up/bulksheets/about.md)が完了または失敗したことを通知します。<!-- Update link once file for new UI available-->
 
   * **[!UICONTROL Manager Account Missing]**:Search、Social、およびCommerceに[ad network manager アカウント &#x200B;](/help/search-social-commerce/set-up/manager-account-manage.md)の資格情報が不足していることを知らせる通知。これは、重要な機能を正しく設定するために必要です。<!-- Moving to Campaign Management > Setup Errors at some point -->
 
-  * **[!UICONTROL UI Actions]**：バックグラウンドで実行されたジョブが完了または失敗したことを通知します。 ジョブタイプには、[&#x200B; バルクシートジョブ &#x200B;](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)<!-- Update link once file for new UI available-->、データテーブル内の一括編集ジョブ、またはツールバー、エンティティ割り当てジョブ、ユーザーインターフェイス内のその他のアクション（広告ネットワークとの同期、行のペースト、エンティティの名前の変更など）が含まれます。 エンティティの割り当ては、任意のエンティティに[&#x200B; ラベル分類値](/help/search-social-commerce/set-up/label-classifications-manage.md)を割り当てたり割り当てを解除したり、キャンペーンをポートフォリオに割り当てたり、[入札制約をエンティティに割り当てたり割り当てを解除したりします](/help/search-social-commerce/goals/constraints-manage.md)。
+  * **[!UICONTROL UI Actions]**：バックグラウンドで実行されたジョブが完了または失敗したことを通知します。 ジョブタイプには、[&#x200B; バルクシートジョブ &#x200B;](/help/search-social-commerce/set-up/bulksheets/about.md)<!-- Update link once file for new UI available-->、データテーブル内の一括編集ジョブ、またはツールバー、エンティティ割り当てジョブ、ユーザーインターフェイス内のその他のアクション（広告ネットワークとの同期、行のペースト、エンティティの名前の変更など）が含まれます。 エンティティの割り当ては、任意のエンティティに[&#x200B; ラベル分類値](/help/search-social-commerce/set-up/label-classifications-manage.md)を割り当てたり割り当てを解除したり、キャンペーンをポートフォリオに割り当てたり、[入札制約をエンティティに割り当てたり割り当てを解除したりします](/help/search-social-commerce/goals/constraints-manage.md)。
 
   * [!UICONTROL Data Upload]
 
     * **[!UICONTROL Direct File Upload]**: アカウント データ ファイルがアップロードされたか、アカウント データのアップロードに失敗したという通知が、[&#x200B; アカウント データの手動アップロード &#x200B;](/help/search-social-commerce/manage/accounts/data-upload-accounts/upload-account-data.md)を介して送信されました。<!-- Verify description-->
 
-    * **[!UICONTROL File Upload to Cloud Storage]**：アカウントデータファイルがアップロードされたか、アカウントデータのアップロードに失敗したという通知（[&#x200B; アカウントデータを [!DNL Amazon] [!DNL S3] バケットにアップロード &#x200B;](/help/search-social-commerce/manage/accounts/data-upload-accounts/upload-account-data.md)経由）。<!-- Verify description-->
+    * **[!UICONTROL File Upload to Cloud Storage]**：アカウントデータファイルがアップロードされたか、アカウントデータのアップロードに失敗したという通知（[&#x200B; アカウントデータを [!DNL Amazon] [!DNL S3] バケットにアップロード &#x200B;](/help/search-social-commerce/manage/accounts/data-upload-accounts/upload-account-data.md#data-upload-s3)経由）。<!-- Verify description-->
 
   * [!UICONTROL Network Errors]
 
@@ -71,11 +71,11 @@ ht-degree: 0%
 
     * **[!UICONTROL Account Missing]**: Search, Social, &amp; Commerceに[広告ネットワークアカウント &#x200B;](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md)の資格情報が欠落していることを知らせる通知。
 
-    * **[!UICONTROL Manager Account Auth Error]**：無効な資格情報または無効または期限切れの認証トークンが原因で、Search, Social, &amp; Commerceが[ad network manager アカウント &#x200B;](/help/search-social-commerce/legacy-ui/admin/manager-accounts.md)と同期できなかったことを知らせる通知。<!-- Update link once file for new UI available-->
+    * **[!UICONTROL Manager Account Auth Error]**：無効な資格情報または無効または期限切れの認証トークンが原因で、Search, Social, &amp; Commerceが[ad network manager アカウント &#x200B;](/help/search-social-commerce/set-up/manager-account-manage.md)と同期できなかったことを知らせる通知。<!-- Update link once file for new UI available-->
 
 * [!UICONTROL Insights & Reports]
 
-  * **[!UICONTROL Advertising Insights]**: [an [!DNL Advertising Insight]](/help/search-social-commerce/legacy-ui/advertising-insights/insight-about.md)が完了または失敗したことを通知します。
+  * **[!UICONTROL Advertising Insights]**: [an [!DNL Advertising Insight]](/help/search-social-commerce/reports/insights.md)が完了または失敗したことを通知します。
 
   * **[!UICONTROL Custom Alerts]**: アラートテンプレートに対して[&#x200B; アラートインスタンス &#x200B;](/help/search-social-commerce/common-tasks/alerts-manage.md)がトリガーされたという通知。
 
@@ -113,7 +113,7 @@ In Campaign Management:
 
     * **[!UICONTROL Adobe Analytics Tracking Setup Error]**: Notifications that an account-level landing page suffix is incorrect due to missing or incorrect [AMO ID (`s_kwcid` parameter)](/help/integrations/analytics/ids.md).
   
-    * **[!UICONTROL Manager Account Missing]**: Notifications that Search, Social, & Commerce is missing the credentials for an [ad network manager account](/help/search-social-commerce/legacy-ui/admin/manager-accounts.md), which are required for the correct setup of critical functions.
+    * **[!UICONTROL Manager Account Missing]**: Notifications that Search, Social, & Commerce is missing the credentials for an [ad network manager account](/help/search-social-commerce/set-up/manager-account-manage.md), which are required for the correct setup of critical functions.
 
 -->
 

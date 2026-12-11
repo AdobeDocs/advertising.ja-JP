@@ -16,7 +16,7 @@ role_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '739'
 ht-degree: 0%
@@ -31,7 +31,7 @@ ht-degree: 0%
 
 同じ製品が複数のキャンペーンに含まれている場合、広告ネットワークはまずキャンペーンの優先順位を使用して、どのキャンペーン（および関連する入札）が広告オークションの対象となるかを決定します。 すべてのキャンペーンの優先順位が同じ場合、入札額が最も高いキャンペーンが実施要件を満たします。
 
-[!DNL Google]個のショッピング キャンペーンと広告について詳しくは、「[実装 [!DNL Google Ads]  ショッピング キャンペーン &#x200B;](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)」および[Google広告のドキュメント &#x200B;](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1)を参照してください。 [!DNL Microsoft]個のショッピング キャンペーンについて詳しくは、「[実装 [!DNL Microsoft Advertising]  ショッピング キャンペーン &#x200B;](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)」および[[!DNL Microsoft Advertising]  ドキュメント &#x200B;](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500)を参照してください。
+[!DNL Google]個のショッピング キャンペーンと広告について詳しくは、「[実装 [!DNL Google Ads]  ショッピング キャンペーン &#x200B;](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)」および[Google広告のドキュメント &#x200B;](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1)を参照してください。 [!DNL Microsoft]個のショッピング キャンペーンについて詳しくは、「[実装 [!DNL Microsoft Advertising]  ショッピング キャンペーン &#x200B;](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)」および[[!DNL Microsoft Advertising]  ドキュメント &#x200B;](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500)を参照してください。
 
 >[!NOTE]
 >
@@ -69,6 +69,6 @@ ht-degree: 0%
 >
 >* [&#x200B; ショッピング商品グループの管理](product-group-manage.md)
 >* [[!DNL Google Ads] 製品グループ設定](product-group-settings-google.md)
->* [&#x200B; ショッピング キャンペーン  [!DNL Google Ads] を実装](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
+>* [&#x200B; ショッピング キャンペーン  [!DNL Google Ads] を実装](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
 >* [[!DNL Microsoft Advertising] 製品グループ設定](product-group-settings-microsoft.md)
->* [&#x200B; ショッピング キャンペーン  [!DNL Microsoft Advertising] を実装](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
+>* [&#x200B; ショッピング キャンペーン  [!DNL Microsoft Advertising] を実装](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)

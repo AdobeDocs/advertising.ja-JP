@@ -16,7 +16,7 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '918'
 ht-degree: 0%
@@ -55,7 +55,7 @@ ht-degree: 0%
 
   広告グループに個別の製品グループを設定して、[!UICONTROL Campaigns] > [!UICONTROL Campaigns] > [!UICONTROL Product Groups] ビューから、[!DNL Microsoft Advertising] ショッピング広告に表示される製品を制御できます。
 
-  商品/ショッピング広告のワークフローについて詳しくは、「[実装 [!DNL Microsoft Advertising]  ショッピングキャンペーン &#x200B;](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)」を参照してください。  商品の広告について詳しくは、[Microsoft Advertising ドキュメント &#x200B;](https://help.ads.microsoft.com/#apex/3/en/51082)を参照してください。
+  商品/ショッピング広告のワークフローについて詳しくは、「[実装 [!DNL Microsoft Advertising]  ショッピングキャンペーン &#x200B;](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)」を参照してください。  商品の広告について詳しくは、[Microsoft Advertising ドキュメント &#x200B;](https://help.ads.microsoft.com/#apex/3/en/51082)を参照してください。
 
 * 検索ネットワーク上の[!DNL Google Ads]および[!DNL Microsoft Advertising]件のキャンペーンのレスポンシブ検索広告。 広告ネットワークは、一連の広告タイトルと説明からテキストベースのレスポンシブ検索広告を動的に組み合わせ、パフォーマンスが高い組み合わせを好みます。 この広告には、最大3つの見出し、2つの説明、およびベース URLとオプションのpath1およびpath2 フィールドからのカスタマイズ可能なURLが含まれます。 オプションで、特定の位置に広告タイトルと説明をピン留めすることができます。
 

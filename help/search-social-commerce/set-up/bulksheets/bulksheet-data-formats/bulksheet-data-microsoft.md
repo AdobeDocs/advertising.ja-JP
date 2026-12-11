@@ -16,9 +16,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '7151'
+source-wordcount: '7135'
 ht-degree: 1%
 ---
 # 付録 – [!DNL Microsoft Advertising] アカウントに必要なバルクシート データ
@@ -243,7 +243,7 @@ ht-degree: 1%
 
 ### 商品（ショッピング）広告フィールド
 
-ショッピング広告の作成について詳しくは、「[実装 [!DNL Microsoft Advertising]  ショッピングキャンペーン &#x200B;](https://experienceleague.adobe.com/docs/advertising/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.html)」を参照してください。
+ショッピング広告の作成について詳しくは、「[実装 [!DNL Microsoft Advertising]  ショッピングキャンペーン &#x200B;](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)」を参照してください。
 
 この広告タイプでは、[!UICONTROL Download Bulksheet] ダイアログの「[!UICONTROL Creative (except RSA)]」行を使用します。
 

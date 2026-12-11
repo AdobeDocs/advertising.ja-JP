@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 3c5c46f9f0255612e6caa6e255c79995ef2597bd
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '992'
 ht-degree: 0%
@@ -61,7 +61,7 @@ Adobeは、各広告主と連携して、広告ネットワークアカウント
 
       * （Baidu、Google Ads、[!DNL LY Ads]、Microsoft Advertising、およびYandex アカウントのみ）個々のコンポーネントのデータをインターフェイスに直接入力します。 ほとんどのキャンペーンと広告タイプでは、キャンペーンレベル、広告グループレベル、個々のキーワード、プレースメント、広告レベルでデータを作成できます。
 
-      ただし、一部のキャンペーンや広告タイプでは、独自のワークフローが必要です。 [[!DNL Microsoft Advertising]  ショッピングキャンペーン &#x200B;](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)、[[!DNL Google Ads] 動的検索広告](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.md)、[[!DNL Google Ads]  パフォーマンスの最大キャンペーン &#x200B;](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-performance-max-campaigns.md)および[[!DNL Google Ads]  ショッピングキャンペーン &#x200B;](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)の設定に関する手順を参照してください。
+      ただし、一部のキャンペーンや広告タイプでは、独自のワークフローが必要です。 [[!DNL Microsoft Advertising]  ショッピングキャンペーン &#x200B;](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)、[[!DNL Google Ads] 動的検索広告](/help/search-social-commerce/manage/special-workflows/google-dynamic-search-ads.md)、[[!DNL Google Ads]  パフォーマンスの最大キャンペーン &#x200B;](/help/search-social-commerce/manage/special-workflows/google-performance-max-campaigns.md)および[[!DNL Google Ads]  ショッピングキャンペーン &#x200B;](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)の設定に関する手順を参照してください。
 
    1. （[!DNL Naver]件のトラッキング専用アカウントのみ）データを含む[&#x200B; バルクシートファイル &#x200B;](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)をアップロードして、Search, Social, &amp; Commerceの既存のキャンペーン、広告グループ、キーワードを[!DNL Naver]に投稿せずに複製します。
 

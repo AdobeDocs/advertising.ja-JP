@@ -19,7 +19,7 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '794'
 ht-degree: 0%
@@ -34,7 +34,7 @@ ht-degree: 0%
 
 1. メインメニューで、**[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Admin] >[!UICONTROL Conversions]**&#x200B;をクリックし、**[!UICONTROL Upload]** タブをクリックします。
 
-1. 広告ネットワークを選択し、アカウントを選択します。
+1. Selectを設定し、次にアカウントを設定します。
 
 1. （オプション）すべての[必須データフィールド &#x200B;](#enhanced-conversions-leads-data)を[!DNL Microsoft Excel]形式で含むテンプレートをダウンロードするには、**[!UICONTROL View Template]**&#x200B;をクリックし、ブラウザーの通常の手順に従ってファイルをダウンロードします。
 
@@ -78,7 +78,7 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
->* [実装 [!DNL Google Ads]  リードの拡張コンバージョン &#x200B;](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
->* [実装 [!DNL Microsoft Advertising]  オフライン コンバージョンの強化](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
+>* [実装 [!DNL Google Ads]  リードの拡張コンバージョン &#x200B;](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
+>* [実装 [!DNL Microsoft Advertising]  オフライン コンバージョンの強化](/help/search-social-commerce/manage/special-workflows/microsoft-enhanced-conversions.md)
 >* [&#x200B; リードの強化されたコンバージョン  [!DNL Google Ads] のコンバージョンアクションを作成](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)
 >* [検索、ソーシャル、Commerceで追跡したコンバージョン指標を [!DNL Google Ads]](/help/search-social-commerce/legacy-ui/tools/conversion-metrics-upload-to-google.md)にアップロード

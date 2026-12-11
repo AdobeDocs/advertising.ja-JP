@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '416'
+source-wordcount: '430'
 ht-degree: 0%
 ---
 # リードの[!DNL Google Ads]強化コンバージョンを実装します
@@ -36,7 +36,7 @@ ht-degree: 0%
 
 Search, Social, &amp; Commerceでは、次のことができます。
 
-* リードの既存の拡張コンバージョンを表示します。<!-- Where is this? -->
+* [&#x200B; 「[!UICONTROL Other Networks]」タブの[!UICONTROL Goals] > [!UICONTROL Conversions]で、リードの既存の拡張コンバージョン &#x200B;](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)を表示します。
 
   Search, Social, &amp; Commerceは、広告主のタイムゾーンである毎日05:00に、既存の強化されたコンバージョンをリードに同期します。
 
@@ -52,19 +52,19 @@ Search, Social, &amp; Commerceでは、次のことができます。
 
    1. アカウントのコンバージョン設定を開きます。
 
-   1. リードの拡張コンバージョンのオプションを選択し、利用規約に同意します。
+   1. Selectは、リードのコンバージョンを向上させ、サービス利用規約に同意するためのオプションを提供します。
 
-   1. コンバージョンタグの作成に[!DNL Google] タグを使用するか、[!DNL Google Tag Manager]を使用するかを選択します。
+   1. コンバージョンタグの作成に[!DNL Google] タグを使用するか、[!DNL Google Tag Manager]を使用するかをSelectで指定します。
 
 1. コンバージョンアクションを追跡するためのタグを設定して実装します。
 
    手順については、[!DNL Google Ads] ヘルプを参照して、a [!DNL Google]  タグ [&#128279;](https://support.google.com/google-ads/answer/11021502)を使用するリード または[を使用するリード  [!DNL Google Tag Manager]](https://support.google.com/google-ads/answer/11347292)の強化コンバージョン用のタグを作成します。
 
-1. [Search, Social, &amp; Google](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)または[Commerce Ads](https://support.google.com/google-ads/answer/12216226)内のリードに対して、強化されたコンバージョンのコンバージョンアクションを作成します。
+1. [Search, Social, &amp; Google](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)または[Commerce Ads](https://support.google.com/google-ads/answer/12216226)内のリードに対して、強化されたコンバージョンのコンバージョンアクションを作成します。
 
-   Search, Social, &amp; Commerce内でコンバージョンアクションを作成する場合は、**コンバージョンの種類**&#x200B;を&#x200B;*コンバージョンのインポート*&#x200B;または&#x200B;*インポート*&#x200B;として指定します。
+   Search, Social, &amp; Commerce内でコンバージョンアクションを作成する場合は、**[!UICONTROL Create Conversion]**&#x200B;を&#x200B;**[!UICONTROL Setup Method]**&#x200B;として、**[!UICONTROL Import conversion]**&#x200B;を&#x200B;**[!UICONTROL Type of conversions]**&#x200B;として選択します。 マネージャーのアカウントレベルではなく、個々の[!DNL Google Ads] アカウントに対してコンバージョンアクションを作成できます。
 
-1. 必要に応じて、ハッシュ化されたメールアドレスや電話番号などのファーストパーティデータをアップロードし、指定したアカウントのコンバージョンに関連付けます。 この手順は、[検索、ソーシャル、Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)内または[!DNL Google Data Manager]を使用して実行できます。
+1. 必要に応じて、ハッシュ化されたメールアドレスや電話番号などのファーストパーティデータをアップロードし、指定したアカウントのコンバージョンに関連付けます。 この手順は、[検索、ソーシャル、Commerce](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)内または[!DNL Google Data Manager]を使用して実行できます。
 
    * Search, Social, &amp; Commerce内で、[!DNL Microsoft Excel]形式のテンプレートをダウンロードし、コンバージョンデータを入力してファイルをローカルに保存し、編集したファイルをアップロードできます。 このテンプレートには、広告目的および広告パーソナライゼーション目的で[!DNL Google]にデータをアップロードするためにユーザーの同意が与えられたかどうかを示す列が含まれています。
 
@@ -74,5 +74,5 @@ Search, Social, &amp; Commerceでは、次のことができます。
 
 >[!MORELIKETHIS]
 >
->* [&#x200B; リードの強化されたコンバージョン  [!DNL Google Ads] のコンバージョンアクションを作成](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)
->* [&#x200B; オフラインのコンバージョンデータをアップロードしてコンバージョンを強化](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
+>* [&#x200B; リードの強化されたコンバージョン  [!DNL Google Ads] のコンバージョンアクションを作成](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)
+>* [&#x200B; オフラインのコンバージョンデータをアップロードしてコンバージョンを強化](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)

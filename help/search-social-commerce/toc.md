@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '2449'
+source-wordcount: '2398'
 ht-degree: 2%
 ---
 # Adobe Advertising Search, Social &amp; Commerce ガイド {#search-social-commerce}
@@ -147,6 +147,13 @@ ht-degree: 2%
       + [[!DNL Microsoft Advertising] キーワード設定](/help/search-social-commerce/manage/keywords/keyword-settings-microsoft.md)
       + [[!DNL Yandex] キーワード設定](/help/search-social-commerce/manage/keywords/keyword-settings-yandex.md)
   + [ショッピング商品グループの管理](/help/search-social-commerce/manage/product-groups-manage.md)
+  + 独自のワークフローによるキャンペーン、広告、コンバージョンの導入 {#special-workflows}
+    + [リードの強化されたコンバージョンを [!DNL Google Ads] 実装する](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
+    + [&#x200B; [!DNL Google Ads] 動的検索広告を実装](/help/search-social-commerce/manage/special-workflows/google-dynamic-search-ads.md)
+    + [パフォーマンスの最大キャンペーンを [!DNL Google Ads] 実装する](/help/search-social-commerce/manage/special-workflows/google-performance-max-campaigns.md)
+    + [&#x200B; [!DNL Google Ads] 個のショッピング キャンペーンを実装](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+    + [オフライン コンバージョン用に [!DNL Microsoft Advertising] 拡張コンバージョンを実装します](/help/search-social-commerce/manage/special-workflows/microsoft-enhanced-conversions.md)
+    + [&#x200B; [!DNL Microsoft Advertising] 個のショッピング キャンペーンを実装](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 + レポート {#reports}
   + [Advertisingのインサイト](/help/search-social-commerce/reports/insights.md)
   + スケジュールレポート {#scheduled}
@@ -216,8 +223,8 @@ ht-degree: 2%
         + [モデル精度レポート設定](/help/search-social-commerce/reports/management/model-accuracy/model-accuracy-report-settings.md)
     + [レポートテンプレートの管理](/help/search-social-commerce/reports/report-templates-manage.md)
     + [レポートへのFTP アクセス](/help/search-social-commerce/reports/ftp-reports.md)
-    + [アトリビューションルールの計算方法](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/reports/attribution-rules){target="_blank"}
-    + [カスタムレポートに関するFAQ](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/legacy-ui/reports/faqs-report){target="_blank"}
+    + [アトリビューションルールの計算方法](/help/search-social-commerce/reports/attribution-rules.md)
+    + [カスタムレポートに関するFAQ](/help/search-social-commerce/reports/faqs-report.md)
   + [スプレッドシート レポート フィードの管理](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)
   + [変更履歴ログを表示](/help/search-social-commerce/reports/history-logs.md)
 + プラン {#plan}
@@ -276,6 +283,7 @@ ht-degree: 2%
     + [共有サイトリンク拡張機能を管理](/help/search-social-commerce/library/extensions/sitelink-extension-manage.md)
     + [&#x200B; [!DNL Google Ads] 共有コールアウト拡張機能の管理](/help/search-social-commerce/library/extensions/callout-extension-manage.md)
     + [広告の拡張機能の関連付けを管理](/help/search-social-commerce/library/extensions/ad-extension-association-manage.md)
+  + [Merchant Center アカウントの管理](/help/search-social-commerce/library/merchant-account-manage.md)
 + トラッキング {#tracking}
   + [トラッキングについて](/help/search-social-commerce/tracking/tracking-about.md)
   + クリックの追跡 {#click-tracking}
@@ -300,7 +308,6 @@ ht-degree: 2%
     + [Search, Social, &amp; Commerceの[!DNL Microsoft Advertising] コンバージョンデータ](/help/search-social-commerce/tracking/microsoft-conversion-data.md)
     + Adobe Advertisingのコンバージョン追跡 {#advertising-conversion-tracking}
       + [Adobe Advertisingのコンバージョントラッキングタグについて](/help/search-social-commerce/tracking/conversion-tracking-advertising.md)
-      + [Adobe Advertising コンバージョンタグの生成と実装](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/legacy-ui/tools/conversion-tag-generate){target="_blank"}
       + [JavaScript コンバージョントラッキングタグバージョン 3のフォーマット](/help/search-social-commerce/tracking/format-conversion-tag-jsv3.md)
       + [JavaScript コンバージョントラッキングタグバージョン 2のフォーマット](/help/search-social-commerce/tracking/format-conversion-tag-jsv2.md)
       + [画像変換トラッキングタグの形式](/help/search-social-commerce/tracking/format-conversion-tag-image.md)
@@ -448,13 +455,6 @@ ht-degree: 2%
           + [フィードから広告ネットワークに生成されたキャンペーンデータの投稿](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/propagated-data-post.md)
           + [在庫フィード データの転記ジョブを停止します](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/stop-job.md)
           + [フィードから生成されたデータのステータス](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/propagated-data-status.md)
-      + 独自のワークフローによるキャンペーン、広告、コンバージョンの導入{#special-workflows}
-        + [リードの強化されたコンバージョンを [!DNL Google Ads] 実装する](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
-        + [&#x200B; [!DNL Google Ads] 動的検索広告を実装](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.md)
-        + [パフォーマンスの最大キャンペーンを [!DNL Google Ads] 実装する](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-performance-max-campaigns.md)
-        + [&#x200B; [!DNL Google Ads] 個のショッピング キャンペーンを実装](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
-        + [オフライン コンバージョン用に [!DNL Microsoft Advertising] 拡張コンバージョンを実装します](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
-        + [&#x200B; [!DNL Microsoft Advertising] 個のショッピング キャンペーンを実装](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
       + [広告ネットワークデータの手動同期](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/sync-network.md)
     + [キャンペーンのポートフォリオへの割り当て](/help/search-social-commerce/legacy-ui/campaign-management/campaign-assign-to-portfolio.md)
     + [ポートフォリオからのキャンペーンの削除](/help/search-social-commerce/legacy-ui/campaign-management/campaign-remove-from-portfolio.md)
@@ -563,8 +563,6 @@ ht-degree: 2%
           + [スプレッドシート レポート フィードの削除](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-delete.md)
           + [スプレッドシートレポートフィード設定](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-settings.md)
         + [レポートへのFTP アクセス](/help/search-social-commerce/legacy-ui/reports/automation/ftp-reports.md)
-      + [アトリビューションルールの計算方法](/help/search-social-commerce/reports/attribution-rules.md)
-      + [カスタムレポートに関するFAQ](/help/search-social-commerce/reports/faqs-report.md)
     + 通知 {#notifications}
       + [通知について](/help/search-social-commerce/legacy-ui/notifications/notification-about.md)
       + [通知を表示](/help/search-social-commerce/legacy-ui/notifications/notification-view.md)
