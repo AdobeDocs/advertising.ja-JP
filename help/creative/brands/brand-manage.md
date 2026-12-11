@@ -12,11 +12,9 @@ role_v2:
     internal-label: User
 source-git-commit: a6ab21a588f5b069ea0783dee711f52d906a46f9
 workflow-type: tm+mt
-source-wordcount: 1085
+source-wordcount: '1085'
 ht-degree: 0%
-
 ---
-
 # [!DNL Advertising Creative]でのブランドプロファイルの管理
 
 *Beta機能*
@@ -37,13 +35,13 @@ ht-degree: 0%
 
 * 各ブランドプロファイルについて：
 
-   * [ブランドプロファイルの編集](#edit-a-brand-profile)
+  * [ブランドプロファイルの編集](#edit-a-brand-profile)
 
-   * [ブランドプロファイルの複製](#duplicate-a-brand-profile)
+  * [ブランドプロファイルの複製](#duplicate-a-brand-profile)
 
-   * [ブランドプロファイルのサムネール画像の変更](#change-thumbnail-brand-profile)
+  * [ブランドプロファイルのサムネール画像の変更](#change-thumbnail-brand-profile)
 
-   * [ブランドプロファイルの削除](#delete-a-brand-profile)
+  * [ブランドプロファイルの削除](#delete-a-brand-profile)
 
 ## ブランドプロファイルの作成 {#create-a-brand-profile}
 
@@ -53,11 +51,11 @@ ht-degree: 0%
 
 1. **[!UICONTROL + Add brand]**&#x200B;をクリックします。
 
-1. 該当する広告主を選択し、一意の&#x200B;**[!UICONTROL Brand name]**&#x200B;を入力して、**[!UICONTROL Add brand]**&#x200B;をクリックします。
+1. 該当する広告主をSelectして、一意の&#x200B;**[!UICONTROL Brand name]**&#x200B;を入力し、**[!UICONTROL Add brand]**&#x200B;をクリックします。
 
    ブランドの詳細ページが開き、「**[!UICONTROL Overview]**」タブがアクティブになります。
 
-1. （オプション）各タブに[&#x200B; ブランドプロファイル設定](#brand-profile-settings)を入力します。
+1. （オプション）各タブに[ ブランドプロファイル設定](#brand-profile-settings)を入力します。
 
 1. **[!UICONTROL Save]**&#x200B;をクリックします。
 
@@ -69,7 +67,7 @@ ht-degree: 0%
 
 1. 編集するブランドプロファイルをクリックします。
 
-1. 任意のタブの[&#x200B; ブランドプロファイル設定](#brand-profile-settings)を更新します。
+1. 任意のタブの[ ブランドプロファイル設定](#brand-profile-settings)を更新します。
 
 1. **[!UICONTROL Save]**&#x200B;をクリックします。
 
