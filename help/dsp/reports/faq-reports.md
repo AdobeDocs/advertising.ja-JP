@@ -21,14 +21,26 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: a4042ccc2ff85513d35eb56cd514b8bac6ebf65e
+source-git-commit: 1a2f941788dd063406ba3e8d02a995be21b319b4
 workflow-type: tm+mt
-source-wordcount: 1336
+source-wordcount: '1443'
 ht-degree: 0%
-
 ---
-
 # カスタムレポートに関するFAQ
+
+## [!DNL Google Sheets]宛先が[!DNL Google Data Studio]に接続されました
+
+### DSPは[!DNL Google Data Studio]に直接接続しますか？
+
+いいえ。 DSPは、[!DNL Google Sheets]宛先を使用して[!DNL Google Sheets]にカスタムレポートデータを配信します。 ネイティブの[!DNL Google Sheets] コネクタを使用して、スプレッドシートを[!DNL Google Data Studio]に接続できます。 「[Google Data Studioでのカスタムレポートデータの使用](report-google-data-studio.md)」を参照してください。
+
+### 新しいDSP レポートでダッシュボードがすぐに更新されますか？
+
+DSP レポートの配信と[!DNL Google Data Studio]個のデータの鮮度は別々です。 スプレッドシートの最新データと、[!DNL Google Data Studio]のデータソースの鮮度設定を確認してください。
+
+### レポートデータを他のソースのデータでエンリッチメントできますか？
+
+はい。 DSPの配信用に専用のワークシートを使用し、エンリッチメントデータと数式を別々のワークシートに保管します。 同じ配信ワークシートに書き込むように、異なるレポートを設定しないでください。
 
 ## コンバージョンレポート
 

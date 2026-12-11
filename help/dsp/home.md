@@ -39,9 +39,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 471cf4e87f800c0fbaf5cc9c3ad1d25560b42f9b
+source-git-commit: 01833c3eb7dca74e88a721356bf9653630280087
 workflow-type: tm+mt
-source-wordcount: '8639'
+source-wordcount: '8685'
 ht-degree: 0%
 ---
 # DSPの新機能
@@ -50,6 +50,7 @@ ht-degree: 0%
 
 | 日付 | 機能 | 説明 | 詳細 |
 | ---- | ------- | ----------- | -------------------- |
+| 2026年12月10日（PT） | [!UICONTROL Custom Reports], [!UICONTROL Reports Destinations] | [!DNL Google Sheets]で指定したスプレッドシートとワークシートにカスタムレポートデータを配信できるようになりました。 配信されたデータを使用して、ネイティブの[!DNL Google Sheets] コネクタを介して[!DNL Google Data Studio]にダッシュボードを構築します。 [!DNL Google Sheets]宛先は、[!UICONTROL Household Conversions]件のレポートではサポートされていません。 | 「[&#x200B; カスタムレポートデータを [!DNL Google Data Studio]](/help/dsp/reports/report-google-data-studio.md)で使用する」を参照してください。 |
 | 2026年12月2日（PT） | [!DNL ChatGPT Ads]と[!DNL Adobe Analytics]の統合 | [!DNL Adobe Analytics for Advertising]統合を持つ広告主は、Adobe Analyticsで[!DNL ChatGPT Ads]件のキャンペーンに関連するweb サイトのアクティビティを測定できます。 [!DNL ChatGPT Ads] アカウントとキャンペーンの設定でトラッキングを設定します。 | 「 [!DNL ChatGPT Ads]&#x200B;[&#128279;](/help/dsp/campaign-management/conversational-ads/about.md#analytics-tracking)のトラッキング」および[!DNL ChatGPT Ads] [&#x200B; アカウント &#x200B;](/help/dsp/campaign-management/conversational-ads/account-manage.md#account-settings)と[&#x200B; キャンペーン &#x200B;](/help/dsp/campaign-management/conversational-ads/campaign-manage.md#campaign-settings)の設定を参照してください。[!DNL Adobe Analytics]  |
 | 2026年11月18日（PT） | [!DNL ChatGPT Ads] | 会話型広告には、次の更新が含まれます。<ul><li>**コンバージョン測定：** トラッキングピクセルとコンバージョンイベントを作成します。</li><li>**カスタムオーディエンス：** オーディエンスを作成し、キャンペーンレベルで含めるか除外します。</li><li>**変更履歴：** キャンペーン、広告グループ、広告に対する変更を記録したページを表示します。</li><li>**キャンペーン設定：**&#x200B;新しいオプションには、[!UICONTROL Conversions]目標、コンバージョンキャンペーンのクリックまたはインプレッションの請求、場所の除外、プラットフォームのターゲティングが含まれます。</li><li>**広告グループ入札：** クリックおよびコンバージョンキャンペーンの広告グループは、[!UICONTROL Autobid]および[!UICONTROL Target CPC]または[!UICONTROL Target CPA]入札をサポートしています。</li><li>**アカウント設定：** アカウント、法人、ブランド名を個別に指定し、ファビコンを置き換えます。</li><li>**実施要件：**&#x200B;制限されたカテゴリの広告主は、追加の[!DNL OpenAI]件のレビューを受けて、アカウントを作成できます。アカウント作成で広告配信が保証されるわけではありません。</li></ul> | [&#x200B; アカウント &#x200B;](/help/dsp/campaign-management/conversational-ads/account-manage.md)および[&#x200B; キャンペーン &#x200B;](/help/dsp/campaign-management/conversational-ads/campaign-manage.md)の管理方法、[&#x200B; トラッキングピクセル &#x200B;](/help/dsp/campaign-management/conversational-ads/conversion-pixel-create.md)および[&#x200B; コンバージョンイベント &#x200B;](/help/dsp/campaign-management/conversational-ads/conversion-event-create.md)の作成方法、[&#x200B; カスタムオーディエンス &#x200B;](/help/dsp/campaign-management/conversational-ads/audience-manage.md)の管理方法、[変更履歴](/help/dsp/campaign-management/conversational-ads/change-history-view.md)の表示方法を参照してください。 |
 | 2026年11月11日（PT） | [!UICONTROL Reports] | （10月にリリース）セグメント データを含む次のレポートで変更点を確認できます。<ul><li>**[!UICONTROL Segment]レポート：**&#x200B;既存のレポートの「[!UICONTROL Segment Membership] *」列は「[!UICONTROL Segment] *」と呼ばれるようになりました。<br><br>このレポートを使用して、オーディエンスセグメント別のパフォーマンスを評価します。 インプレッションが複数のセグメントに一致する場合、インプレッションとそのすべての標準、支出、およびパフォーマンス指標は、一致する各セグメントに関連付けられます。 セグメントを組み合わせた行の指標は、キャンペーンの合計よりも高くなる可能性があります。</li><li>**[!UICONTROL Billing]レポート：**&#x200B;属性セグメントデータを含めて、オーディエンスセグメント全体の支出を評価します。 それぞれのインプレッションは、単一のセグメントに起因しているため、支出は実際の合計になります。 使用可能なレポート列には、[!UICONTROL Attributed Segment Name]、[!UICONTROL Attributed Segment Key]、[!UICONTROL Attributed Segment Description]、および[!UICONTROL Attributed Segment Provider Name]が含まれます。 これらの列は、以前は「[!UICONTROL Billable Segment] *」という名前でした。</li></ul> | 「[&#x200B; カスタムレポートについて](/help/dsp/reports/report-about.md)」および「[使用可能なレポート列](/help/dsp/reports/report-columns.md)」を参照してください。 |

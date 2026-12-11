@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
 workflow-type: tm+mt
-source-wordcount: '3975'
+source-wordcount: '3961'
 ht-degree: 0%
 ---
 # カスタムレポートに関するFAQ
@@ -73,7 +73,7 @@ ht-degree: 0%
 +++
 
 +++季節や市場の変化のために、私のレポートには非定型データが表示されます。 条件が変わったら、これは入札に影響しますか？
-最適化機能では、各入札単位で日々の収益モデルを構築し、トレンドを特定して即座に対応できるようにしています。モデルには、長期的な過去のデータが組み込まれており、季節のパフォーマンスを予測するのに役立っています。 ポートフォリオの収益モデルの半減期の設定<!-- add link to glossary? -->も、最近使用した収益データの重み付け量を決定します。 ベストプラクティスは、非定型パフォーマンスの期間の半減期を短縮し、収益モデルを調整した後に半減期を増やすことです。 半減期を調整する必要があるかどうかについて質問がある場合は、Adobeのアカウントチームにお問い合わせください。
+最適化機能では、各入札単位で日々の収益モデルを構築し、トレンドを特定して即座に対応できるようにしています。モデルには、長期的な過去のデータが組み込まれており、季節のパフォーマンスを予測するのに役立っています。 ポートフォリオの[収益モデルの半減期](/help/search-social-commerce/glossary.md#q-r)設定では、最近使用した収益データの重み付けも決定されます。 ベストプラクティスは、非定型パフォーマンスの期間の半減期を短縮し、収益モデルを調整した後に半減期を増やすことです。 半減期を調整する必要があるかどうかについて質問がある場合は、Adobeのアカウントチームにお問い合わせください。
 
 期間のデータが将来の入札にまったく影響しないようにする場合は、モデルからこれらの日付を除外するように選択できます。 日付を除外するには、Adobe アカウントチームにお問い合わせください。
 +++
@@ -140,7 +140,7 @@ Search, Social, &amp; Commerceが広告ネットワークと同期していな�
 クリックデータが不足している一般的な理由は、次のとおりです。
 
 | 原因 | 検出/分析 | 解決策 |
-|---|---|---|
+| --- | --- | --- |
 | 広告アカウントからクリックデータを取得するプロセスに失敗しました。 | この問題を検出する体系的な方法はありませんが、広告アカウントが費用を費やしたにもかかわらず、キャンペーンにコストやクリック情報が表示されないことがわかるかもしれません。 | Adobe アカウント チームにお問い合わせください。<br><br> データが24時間以上見つからない場合は、データが取得されるまで、これらの日付をコスト予測から除外します。 Adobe アカウントチームは、日付を除外できます。 |
 | 広告主と広告ネットワーク間の請求の問題により、広告アカウントが支出するのを防ぐことができます。 | この問題を検出する体系的な方法はありませんが、キャンペーンにコストやクリック情報が表示されないことがあります。 | 請求の問題が原因で広告アカウントが支出できなかったことがわかっている場合は、その日付をコスト予測から除外します。 Adobe アカウントチームは、日付を除外できます。 |
 
@@ -188,7 +188,7 @@ Search, Social, &amp; Commerceが広告ネットワークと同期していな�
 
 *可能な解決策または回避策：*
 
-1. レポートまたはデータビューに正しい列が含まれていることを確認します。 適切な列を追加できない場合は、レポートでコンバージョン指標を使用できるように[設定する必要があります](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-edit-available.md)。
+1. レポートまたはデータビューに正しい列が含まれていることを確認します。 適切な列を追加できない場合は、レポートでコンバージョン指標を使用できるように[設定する必要があります](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)。
 
 1. 該当するすべてのweb ページに正しいコンバージョントラッキングタグが実装されていることを確認します。 必要に応じて、Adobe アカウントチームに対して、該当するコンバージョントラッキングタグごとにテストトランザクションを作成し、トランザクションの詳細（`transactionid`やCookieの詳細（`trackingid`、`clickid`など）を取得するように依頼します。
 
@@ -216,7 +216,7 @@ Search, Social, &amp; Commerceが広告ネットワークと同期していな�
 
 *可能な解決策または回避策：*
 
-1. レポートまたはデータビューに正しい列が含まれていることを確認します。 適切な列を追加できない場合は、レポートでコンバージョン指標を使用できるように[設定する必要があります](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-edit-available.md)。
+1. レポートまたはデータビューに正しい列が含まれていることを確認します。 適切な列を追加できない場合は、レポートでコンバージョン指標を使用できるように[設定する必要があります](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)。
 
 1. [!UICONTROL Portfolio Report]を実行します。 空の場合は、[!UICONTROL Campaign Report]と[!UICONTROL Search Engine Report]を実行して、収益がレポートに表示されるかどうかを確認します。 存在する場合、キャンペーンは適切なポートフォリオに割り当てられない可能性があります。
 
@@ -313,7 +313,7 @@ Search, Social, &amp; Commerceが広告ネットワークと同期していな�
 +++
 
 +++Adobe Analyticsのレベニューデータは
-[https://experienceleague.adobe.com/docs/advertising/integrations/analytics/data/data-variances.html?lang=ja](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/data/data-variances.html?lang=ja)を参照してください。<!-- change link URL to relative link -->
+「[&#x200B; [!DNL Analytics] とAdobe Advertising](/help/integrations/analytics/data-variances.md)の間の予想されるデータの差異」を参照してください。
 +++
 
 ## 特定のレポート
@@ -347,17 +347,17 @@ Search, Social, &amp; Commerceが広告ネットワークと同期していな�
 +++レポート出力には、日付の範囲が混在しています。
 フィードが「[!UICONTROL Daily]」以外のデータ集計レベルを使用してデータを集計する場合、異なる日付範囲が表示される場合があります。
 
-この問題を解決するには、スプレッドシート フィードを更新して、毎日の集計データを含めてください。 このタスクには、レポートテンプレートの更新、テンプレートを使用したレポートの生成、レポートを使用したカスタム [!DNL Microsoft Excel] テンプレートの作成、新しいExcel テンプレートを含めるようにフィード設定の更新が含まれます。 詳しくは、「[&#x200B; スプレッドシート レポート フィード設定の編集](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)」を参照してください。
+この問題を解決するには、スプレッドシート フィードを更新して、毎日の集計データを含めてください。 このタスクには、レポートテンプレートの更新、テンプレートを使用したレポートの生成、レポートを使用したカスタム [!DNL Microsoft Excel] テンプレートの作成、新しいExcel テンプレートを含めるようにフィード設定の更新が含まれます。 詳しくは、「[&#x200B; スプレッドシート レポート フィードの管理](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)」を参照してください。
 +++
 
 +++スプレッドシートのフィードで内部エラーが発生する。
 このエラーは、レポートテンプレートの列を変更しても、それに応じて[!DNL Microsoft Excel] テンプレートを更新しない場合に発生する可能性があります。
 
-この問題を解決するには、スプレッドシート フィードを更新して、新しい列を含めます。 このタスクには、レポートテンプレートの更新、テンプレートを使用したレポートの生成、レポートを使用したカスタム [!DNL Excel] テンプレートの作成、新しいExcel テンプレートを含めるようにフィード設定の更新が含まれます。 詳しくは、「[&#x200B; スプレッドシート レポート フィード設定の編集](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)」を参照してください。
+この問題を解決するには、スプレッドシート フィードを更新して、新しい列を含めます。 このタスクには、レポートテンプレートの更新、テンプレートを使用したレポートの生成、レポートを使用したカスタム [!DNL Excel] テンプレートの作成、新しいExcel テンプレートを含めるようにフィード設定の更新が含まれます。 詳しくは、「[&#x200B; スプレッドシート レポート フィードの管理](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)」を参照してください。
 +++
 
 +++[!DNL Excel]でスプレッドシート フィードを開こうとすると、[!DNL Excel]から「読み取り不可能なコンテンツ」エラーが報告され、復元されたコンテンツからデータが削除されます。
 [!DNL Microsoft Excel] テンプレートで、開始日でデータが昇順に並べ替えられない場合、スプレッドシート フィードに空白の行が含まれる場合があります。 特に、[!DNL Excel]は「&#39;&lt;*レポート名*>.xlsxに読み取り不可能なコンテンツがExcelで見つかりました」というエラーを報告します。 ブックの内容を復元しますか？ このブックのソースを信頼する場合は、「はい」をクリックします。」 「はい」をクリックすると、「レコードの削除：/xl/worksheets/sheet1.xml パーツからのセル情報」というメッセージが表示され、スプレッドシート フィードには空白の行が含まれます。
 
-この問題を解決するには、フィードに関連付けられている[!DNL Excel] テンプレートを編集して[!DNL Start date in Ascending (Oldest to Newest) order]でデータを並べ替え、スプレッドシート フィード設定を使用して更新されたテンプレートをアップロードします。 詳しくは、「[&#x200B; スプレッドシート レポート フィードの編集](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)」を参照してください。
+この問題を解決するには、フィードに関連付けられている[!DNL Excel] テンプレートを編集して[!DNL Start date in Ascending (Oldest to Newest) order]でデータを並べ替え、スプレッドシート フィード設定を使用して更新されたテンプレートをアップロードします。 詳しくは、「[&#x200B; スプレッドシート レポート フィードの管理](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)」を参照してください。
 +++

@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: b792aa75283898f7cc82d69d43559af628b99883
 workflow-type: tm+mt
-source-wordcount: '1536'
+source-wordcount: '1709'
 ht-degree: 0%
 ---
 # カスタムレポート設定
@@ -89,7 +89,7 @@ ht-degree: 0%
 
 1つ以上のフィルターを適用するには、次の操作を行います。
 
-* ディメンションを選択し、演算子（*次と等しい*&#x200B;または&#x200B;*次と等しくない*）を選択してから、該当する値を選択します。 例えば、プリロール広告のみのデータを返すには、「[!UICONTROL Ad Type equals Preroll]」を指定します。
+* ディメンションをSelectし、演算子（*次と等しい*&#x200B;または&#x200B;*次と等しくない*）を選択してから、該当する値を選択します。 例えば、プリロール広告のみのデータを返すには、「[!UICONTROL Ad Type equals Preroll]」を指定します。
 * （オプション）フィルターに条件を追加します。
 * （オプション）フィルターを追加し、各フィルターに1つ以上の条件を追加します。
 
@@ -97,9 +97,9 @@ ht-degree: 0%
 
 **[!UICONTROL Include data from Adobe Advertising SSC]:** （[!UICONTROL Path to Conversion]、[!UICONTROL Path Length]、および[!UICONTROL Time to Conversion]件のレポートのみ）指定したAdvertising Search、Social、およびCommerce キャンペーンの検索広告のクリックに関するデータが含まれます。 このオプションを選択すると、次のようになります。
 
-1. 「**フィルターで[!UICONTROL SSC Account]**」フィルターを使用して、検索、ソーシャル、Commerce アカウントを選択します。
+1. **Filter by[!UICONTROL SSC Account]** フィルターを使用して、Search, Social, &amp; Commerce アカウントをSelectします。
 
-1. **フィルター[!UICONTROL SSC Campaign]** フィルターを使用してキャンペーンを選択します。
+1. **フィルター[!UICONTROL SSC Campaign]**&#x200B;を使用してキャンペーンをSelectします。
 
    複数のキャンペーンを選択するには、2回目以降のキャンペーンの&#x200B;**[!UICONTROL Add Criteria]**&#x200B;をクリックします。
 
@@ -188,7 +188,7 @@ ht-degree: 0%
 
 ## [!UICONTROL Add Report Destinations] セクション
 
-**[!UICONTROL Destination Type]:**&#x200B;完了したレポートとエラー通知の配信先。 レポートを保存すると、宛先タイプを変更することはできません。
+**[!UICONTROL Destination Type]:**&#x200B;完了したレポートデータを配信する場所。 メールの宛先には、エラー通知を送信することもできます。 レポートを保存すると、宛先タイプを変更することはできません。
 
 >[!NOTE]
 >
@@ -196,15 +196,17 @@ ht-degree: 0%
 
 * *[!UICONTROL None]:* レポートまたは通知を配信しない
 
-* *[!UICONTROL S3]:*&#x200B;完成したレポートを1つ以上の[!DNL Amazon Simple Storage Service] （[!DNL Amazon S3]）の場所に送信するには、**[!UICONTROL Destination Name]** フィールドで選択する必要があります。
-
-* *[!UICONTROL sFTP]:*&#x200B;完了したレポートを1つ以上のSFTPの場所に送信するには、**[!UICONTROL Destination Name]** フィールドで選択する必要があります。
+* *[!UICONTROL Email]:* エラーが原因でレポートがキャンセルされた場合に、完了したレポートまたは通知を送信する電子メールアドレスを指定します。
 
 * *[!UICONTROL FTP]:*&#x200B;完了したレポートを1つ以上のFTP場所に送信するには、**[!UICONTROL Destination Name]** フィールドで選択する必要があります。
 
 * *[!UICONTROL FTP SSL]（現在Beta内）:*&#x200B;完了したレポートを1つ以上のFTP SSL ロケーションに送信するには、**[!UICONTROL Destination Name]** フィールドで選択する必要があります。
 
-* *[!UICONTROL Email]:* エラーが原因でレポートがキャンセルされた場合に、完了したレポートまたは通知を送信する電子メールアドレスを指定します。
+* *[!UICONTROL Google Sheets]:* [!DNL Google Sheets]の指定されたスプレッドシートとワークシートにレポートデータを配信するには。 このオプションは、[!UICONTROL Household Conversions]件のレポートではサポートされていません。 以下の[[!UICONTROL Google Sheets]配信設定](#google-sheets-delivery)を参照してください。
+
+* *[!UICONTROL S3]:*&#x200B;完成したレポートを1つ以上の[!DNL Amazon Simple Storage Service] （[!DNL Amazon S3]）の場所に送信するには、**[!UICONTROL Destination Name]** フィールドで選択する必要があります。
+
+* *[!UICONTROL sFTP]:*&#x200B;完了したレポートを1つ以上のSFTPの場所に送信するには、**[!UICONTROL Destination Name]** フィールドで選択する必要があります。
 
 **[!UICONTROL Email]:** （電子メールの宛先タイプのみ）各アドレスについて、アドレスを入力し、**+**&#x200B;をクリックします。
 
@@ -221,6 +223,16 @@ ht-degree: 0%
   1. レポート設定に戻り、**宛先名を更新をクリックします。**
 
      新しい宛先が既存の宛先のリストから使用可能になり、オプションでレポートに追加できます。
+
+**[!UICONTROL GCP Key]:** （[!UICONTROL Google Sheets]宛先タイプのみ）サービスアカウント JSON資格情報を含む保存済み[!DNL Google Sheets] レポート宛先の名前。 宛先は、レポートと同じDSP アカウントに属している必要があります。
+
+* 既存の宛先を使用するには、その名前を&#x200B;**[!UICONTROL GCP Key]**&#x200B;から選択します。
+* 保存先がリストにない場合は、**[!UICONTROL Refresh GCP Keys]**&#x200B;をクリックします。
+* 宛先を作成するには、**[!UICONTROL Add New GCP Key]**&#x200B;をクリックして、新しいブラウザータブで宛先フォームを開きます。 「[&#x200B; レポートの宛先を作成](/help/dsp/reports/report-destinations/report-destination-create.md)」の手順に従います。 完了したら、レポートに戻り、**[!UICONTROL Refresh GCP Keys]**&#x200B;をクリックして宛先を利用できるようにします。
+
+**[!UICONTROL Spreadsheet ID]:** （[!UICONTROL Google Sheets]宛先タイプのみ）ターゲットスプレッドシートのID。このIDは、[!DNL Google Sheets] URLの`/d/`から`/edit`までの値です。 完全なURLまたはワークシートの`gid`値ではなく、IDのみを入力してください。 IDには、1 ～ 128文字の文字、数字、ハイフン、またはアンダースコアを含めることができます。
+
+**[!UICONTROL Sheet Name]:** （[!UICONTROL Google Sheets]宛先タイプのみ）更新する既存のワークシートタブの正確な名前。 名前は必須で、100文字まで使用できます。
 
 >[!MORELIKETHIS]
 >
