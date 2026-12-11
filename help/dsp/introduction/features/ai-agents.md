@@ -17,7 +17,7 @@ subfeature_v2:
     internal-label: AI features
   - id: fef5c122-6482-4d17-a8ce-4e70b906f1f4
     internal-label: Audiences
-source-git-commit: 0f6d32b5409cc95f09d0b0f28cdeee72a7861892
+source-git-commit: ff82c17f10cd75720473c9c48bf500e28d6ea9ae
 workflow-type: tm+mt
 source-wordcount: '120'
 ht-degree: 0%
@@ -26,16 +26,16 @@ ht-degree: 0%
 
 DSPは、自然言語プロンプトを使用して複数のタスクを支援する、AIを活用したエージェントを提供します。
 
-* [概念コンテンツやハウツーコンテンツの検索](/help/dsp/agent-chat.md)
+* [概念コンテンツやハウツーコンテンツの検索](/help/dsp/ai-assistant/documentation-search.md)
 
 * 統合AI アシスタント：
 
   * [再利用可能なオーディエンスを生成](/help/dsp/ai-assistant/audience-builder-agent.md)。
 
-  * [&#x200B; キャンペーン、キャンペーンコンポーネント、Advertising Creative エクスペリエンス、広告主、および広告ターゲットのレポートを作成します](/help/dsp/ai-assistant/insights-agent.md)。
+  * [ キャンペーン、キャンペーンコンポーネント、Advertising Creative エクスペリエンス、広告主、および広告ターゲットのレポートを作成します](/help/dsp/ai-assistant/insights-agent.md)。
 
-  * [&#x200B; パッケージとプレースメントのパフォーマンスと配信に関する問題のトラブルシューティング &#x200B;](/help/dsp/ai-assistant/troubleshooting-agent.md)。
+  * [ パッケージとプレースメントのパフォーマンスと配信に関する問題のトラブルシューティング ](/help/dsp/ai-assistant/troubleshooting-agent.md)。
 
-  * [&#128279;](/help/dsp/home.md)Advertising Creative ガイド [&#128279;](/help/dsp/ai-assistant/documentation-search.md)と[Advertising DSP ガイド &#x200B;](/help/creative/home.md)の広告主の両方で、商品ドキュメント &#x200B;を検索します。Advertising Creative ガイド &#x200B;および（広告主との両方）。
+  * [Advertising Creative ガイド [と[Advertising DSP ガイド ](/help/creative/home.md)の広告主の両方で、商品ドキュメント ](/help/dsp/ai-assistant/documentation-search.md)を検索します。Advertising Creative ガイド ](/help/dsp/home.md)および（広告主との両方）。
 
-* [生成AIが支援するオーディエンスエージェント（[!UICONTROL Audiences] > [!UICONTROL All Audiences]）を使用して、新しい再利用可能なオーディエンス &#x200B;](/help/dsp/audiences/reusable-audience-create.md)を生成します。このオーディエンスは、プレースメントのターゲットまたは除外として使用できます。
+* [生成AIが支援するオーディエンスエージェント（[!UICONTROL Audiences] > [!UICONTROL All Audiences]）を使用して、新しい再利用可能なオーディエンス ](/help/dsp/audiences/reusable-audience-create.md)を生成します。このオーディエンスは、プレースメントのターゲットまたは除外として使用できます。
