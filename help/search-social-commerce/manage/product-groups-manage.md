@@ -16,7 +16,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '2386'
 ht-degree: 2%
@@ -38,7 +38,7 @@ ht-degree: 2%
 
 同じ製品が複数のキャンペーンに含まれている場合、広告ネットワークはまずキャンペーンの優先順位を使用して、どのキャンペーン（および関連する入札）が広告オークションの対象となるかを決定します。 すべてのキャンペーンの優先順位が同じ場合、入札額が最も高いキャンペーンが実施要件を満たします。
 
-[!DNL Google]個のショッピング キャンペーンと広告について詳しくは、「[実装 [!DNL Google Ads]  ショッピング キャンペーン &#x200B;](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)」および[Google広告のドキュメント &#x200B;](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1)を参照してください。 [!DNL Microsoft]個のショッピング キャンペーンについて詳しくは、「[実装 [!DNL Microsoft Advertising]  ショッピング キャンペーン &#x200B;](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)」および[[!DNL Microsoft Advertising]  ドキュメント &#x200B;](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500)を参照してください。
+[!DNL Google]個のショッピング キャンペーンと広告について詳しくは、「[実装 [!DNL Google Ads]  ショッピング キャンペーン ](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)」および[Google広告のドキュメント ](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1)を参照してください。 [!DNL Microsoft]個のショッピング キャンペーンについて詳しくは、「[実装 [!DNL Microsoft Advertising]  ショッピング キャンペーン ](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)」および[[!DNL Microsoft Advertising]  ドキュメント ](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500)を参照してください。
 
 >[!NOTE]
 >
@@ -93,11 +93,11 @@ ht-degree: 2%
 
 * [製品グループに制約](#constraint-assign)を割り当て、[製品グループから制約](#constraint-unassign)を削除
 
-* [&#x200B; ラベル分類](#classification-values-assign)を製品グループに割り当て、[&#x200B; ラベル分類](#classification-values-remove)を製品グループから削除
+* [ ラベル分類](#classification-values-assign)を製品グループに割り当て、[ ラベル分類](#classification-values-remove)を製品グループから削除
 
 >[!NOTE]
 >
->[&#x200B; バルクシート ファイル &#x200B;](/help/search-social-commerce/set-up/bulksheets/about.md)をアップロードして広告ネットワークに投稿すると、大量の製品グループデータ（ラベルや制約の割り当てを含む）を一度に作成および編集できます。
+>[ バルクシート ファイル ](/help/search-social-commerce/set-up/bulksheets/about.md)をアップロードして広告ネットワークに投稿すると、大量の製品グループデータ（ラベルや制約の割り当てを含む）を一度に作成および編集できます。
 
 ## 「[!UICONTROL All Products]」製品グループの作成 {#product-group-create-all-products}
 
@@ -105,13 +105,13 @@ ht-degree: 2%
 
 >[!TIP]
 >
->多くのアカウントコンポーネントを一度に作成するには、[&#x200B; キャンペーンのバルクシート &#x200B;](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)を使用します。
+>多くのアカウントコンポーネントを一度に作成するには、[ キャンペーンのバルクシート ](/help/search-social-commerce/set-up/bulksheets/about.md)を使用します。
 
 1. メインメニューで、**[!UICONTROL Manage]>[!UICONTROL Product Groups]**&#x200B;をクリックします。
 
 1. データテーブルの上のツールバーで、**[!UICONTROL Create Product Group]**&#x200B;をクリックします。
 
-1. 広告ネットワーク、アカウント、キャンペーン、広告グループを選択し、**[!UICONTROL Continue]**&#x200B;をクリックします。
+1. 広告ネットワーク、アカウント、キャンペーン、広告グループをSelectし、**[!UICONTROL Continue]**&#x200B;をクリックします。
 
 1. [Google Ads製品グループ設定](#google-ads-product-group-settings)または[Microsoft Advertising製品グループ設定](#microsoft-advertising-product-group-settings)を指定します。
 
@@ -189,11 +189,11 @@ ht-degree: 2%
 
 1. メインメニューで、**[!UICONTROL Manage]>[!UICONTROL Product Groups]**&#x200B;をクリックします。
 
-1. 1つの制約を割り当てる各製品グループの横にあるチェックボックスをオンにします。
+1. 1つの制約を割り当てる各商品グループの横にあるチェックボックスをSelectします。
 
 1. 一括操作ツールバーで、**+[!UICONTROL Assign]** > **[!UICONTROL Constraint]**&#x200B;をクリックします。
 
-1. 制約を選択します。
+1. 制約をSelectします。
 
 1. **[!UICONTROL Assign Now]**&#x200B;をクリックします。
 
@@ -201,7 +201,7 @@ ht-degree: 2%
 
 1. メインメニューで、**[!UICONTROL Manage]>[!UICONTROL Product Groups]**&#x200B;をクリックします。
 
-1. 制約の割り当てを解除する各製品グループの横にあるチェックボックスをオンにします。
+1. 制約の割り当てを解除する各製品グループの横にあるチェックボックスをSelectします。
 
 1. 一括操作ツールバーで、**-[!UICONTROL Unassign]** > **[!UICONTROL Constraint]**&#x200B;をクリックします。
 
@@ -215,9 +215,9 @@ ht-degree: 2%
 
 1. メインメニューで、**[!UICONTROL Manage]>[!UICONTROL Product Groups]**&#x200B;をクリックします。
 
-1. ラベル値を割り当てる各製品グループの横にあるチェックボックスをオンにします。
+1. ラベル値を割り当てる各商品グループの横にあるチェックボックスをSelectします。
 
-   複数の行を選択する際のヒントについては、「[複数の行を選択](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)」を参照してください。
+   複数行を選択する際のヒントについては、「[Select複数行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)」を参照してください。
 
 1. 一括操作ツールバーで、**+[!UICONTROL Assign]** > **[!UICONTROL Label Classification]**&#x200B;をクリックします。
 
@@ -247,13 +247,13 @@ ht-degree: 2%
 
 1. メインメニューで、**[!UICONTROL Manage]>[!UICONTROL Product Groups]**&#x200B;をクリックします。
 
-1. ラベル値を削除する各製品グループの横にあるチェックボックスをオンにします。
+1. ラベル値を削除する各商品グループの横にあるチェックボックスをSelectします。
 
-   複数の行を選択する際のヒントについては、「[複数の行を選択](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)」を参照してください。
+   複数行を選択する際のヒントについては、「[Select複数行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)」を参照してください。
 
 1. 一括操作ツールバーで、**[!UICONTROL Unassign]** > **[!UICONTROL Label Classification]**&#x200B;をクリックします。
 
-1. 選択したエンティティから削除する各分類値の横にあるチェックボックスをオンにします。
+1. 選択したエンティティから削除するには、各分類値の横にあるチェックボックスをSelectします。
 
    割り当てられたすべての値を選択するには、**[!UICONTROL Select All]**&#x200B;をクリックします。 割り当てられた値をすべて選択解除するには、**[!UICONTROL Deselect All]**&#x200B;をクリックします。
 
@@ -351,6 +351,6 @@ ht-degree: 2%
 
 >[!MORELIKETHIS]
 >
->* [&#x200B; ショッピング キャンペーン  [!DNL Google Ads] を実装](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
->* [&#x200B; ショッピング キャンペーン  [!DNL Microsoft Advertising] を実装](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
+>* [ ショッピング キャンペーン  [!DNL Google Ads] を実装](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+>* [ ショッピング キャンペーン  [!DNL Microsoft Advertising] を実装](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 >* [The [!UICONTROL Product Group Report]](/help/search-social-commerce/reports/management/basic-advanced/product-group-report.md)
