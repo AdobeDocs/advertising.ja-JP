@@ -28,7 +28,7 @@ ht-degree: 0%
 
 ## [!DNL Google Ads]件の動的検索広告を設定する手順
 
-1. [動的検索広告用のキャンペーン ](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-create)を作成します：
+1. [動的検索広告用のキャンペーン &#x200B;](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-create)を作成します：
 
    1. 「[!UICONTROL Budget Options]」タブで、最初にキャンペーン予算を1日の検索キャンペーン費用の10%に設定します。
 
@@ -40,7 +40,7 @@ ht-degree: 0%
       >
       >ターゲットにするドメインは、[!DNL Google Ads] オーガニック検索インデックスでインデックス付けする必要があります。 また、ドメインに複数の言語のページが含まれており、そのすべてをターゲットにする場合は、言語別にキャンペーンを作成します。
 
-      web サイトドメインを使用して広告をターゲティングしない場合は、広告グループごとに動的検索ターゲットを作成します（ステップ 4を参照）。 ターゲット [個別](/help/search-social-commerce/targeting/dynamic-search-target-manage.md#auto-target-create)を作成するか、[ バルクシート ](/help/search-social-commerce/set-up/bulksheets/about.md)を使用できます。
+      web サイトドメインを使用して広告をターゲティングしない場合は、広告グループごとに動的検索ターゲットを作成します（ステップ 4を参照）。 ターゲット [個別](/help/search-social-commerce/targeting/dynamic-search-target-manage.md#auto-target-create)を作成するか、[&#x200B; バルクシート &#x200B;](/help/search-social-commerce/set-up/bulksheets/about.md)を使用できます。
 
    1. [!UICONTROL Basic Settings] タブで、**[!UICONTROL Campaign Type]**&#x200B;を&#x200B;**[!UICONTROL Search Network Only]**&#x200B;に設定します（表示ネットワークではありません）。
 
@@ -48,9 +48,9 @@ ht-degree: 0%
 
    1. （オプション）アカウントレベルのトラッキングテンプレートを上書きしますが、下位レベルで上書きできる「[!UICONTROL URL Options]」タブにキャンペーンレベル **[!UICONTROL Tracking Template]**&#x200B;を設定します。
 
-      （サーバーサイドのトラッキングを行わないAdobe Analyticsを使用している広告主）検索、ソーシャル、およびCommerceから[!DNL Analytics]へのデータフィードのトラッキングを含めるには、アカウントレベル [!UICONTROL Landing Page Suffix]にAMO ID トラッキングコードを追加し、最終URLにコードを追加します。 下位レベルのサフィックスはアカウントレベルのサフィックスを上書きするので、そのサフィックスの上書きにAMO IDを含めます。 「 [!DNL Analytics]](/help/integrations/analytics/ids.md)様が使用するAdobe Advertising ID [を参照してください。」
+      （サーバーサイドのトラッキングを行わないAdobe Analyticsを使用している広告主）検索、ソーシャル、およびCommerceから[!DNL Analytics]へのデータフィードのトラッキングを含めるには、アカウントレベル [!UICONTROL Landing Page Suffix]にAMO ID トラッキングコードを追加し、最終URLにコードを追加します。 下位レベルのサフィックスはアカウントレベルのサフィックスを上書きするので、そのサフィックスの上書きにAMO IDを含めます。 「 [!DNL Analytics]&#x200B;[&#128279;](/help/integrations/analytics/ids.md)様が使用するAdobe Advertising ID を参照してください。」
 
-1. 次の手順を含め、キャンペーン内で[広告グループ ](/help/search-social-commerce/manage/ad-groups/ad-group-manage.md#ad-group-create)を作成します。
+1. 次の手順を含め、キャンペーン内で[広告グループ &#x200B;](/help/search-social-commerce/manage/ad-groups/ad-group-manage.md#ad-group-create)を作成します。
 
    1. 「[!UICONTROL Ad Group Details]」タブで、**[!UICONTROL Ad Group Type]**&#x200B;を&#x200B;**[!UICONTROL Search Dynamic]**&#x200B;に設定します。
 
@@ -66,8 +66,8 @@ ht-degree: 0%
 
    [!DNL Google Ads]は、各広告の見出し、表示URL、およびランディングページ URLを動的に生成します。 オプションで、[!UICONTROL Tracking URL]の広告レベル **[!UICONTROL Tracking Template]**&#x200B;にリダイレクトとトラッキングを追加できます。これにより、より高いレベルのトラッキングテンプレートが上書きされます。
 
-1. （キャンペーン設定の「[!UICONTROL DSA Options]」タブにドメインのルートドメインと言語を含めない場合は必須です。それ以外の場合はオプション） [広告グループの動的検索ターゲット ](/help/search-social-commerce/targeting/dynamic-search-target-manage.md#auto-target-create)を作成します。 オプションで、広告グループレベルの入札をターゲットレベルの入札で上書きできます。
+1. （キャンペーン設定の「[!UICONTROL DSA Options]」タブにドメインのルートドメインと言語を含めない場合は必須です。それ以外の場合はオプション） [広告グループの動的検索ターゲット &#x200B;](/help/search-social-commerce/targeting/dynamic-search-target-manage.md#auto-target-create)を作成します。 オプションで、広告グループレベルの入札をターゲットレベルの入札で上書きできます。
 
    ターゲットは、広告ネットワークが動的検索広告のターゲットとしてweb サイト内のページのすべてまたはサブセットを使用するかどうかを定義します。 パフォーマンスを最適に追跡するには、動的検索ターゲットごとに1つの広告グループでキャンペーンを設定し、すべての条件をターゲットとする広告グループを含めます。
 
-1. 必要に応じて、[ キャンペーン設定を編集](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-edit)して、キャンペーンの予算を調整し、キャンペーンから追加のキーワードを除外してトラフィックを絞り込みます。
+1. 必要に応じて、[&#x200B; キャンペーン設定を編集](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-edit)して、キャンペーンの予算を調整し、キャンペーンから追加のキーワードを除外してトラフィックを絞り込みます。

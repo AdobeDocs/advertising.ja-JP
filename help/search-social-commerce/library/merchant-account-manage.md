@@ -145,5 +145,5 @@ Search, Social, &amp; Commerceは、広告主の[!DNL Google Merchant Center]お
 >[!MORELIKETHIS]
 >
 >* [広告ネットワークアカウントについて](/help/search-social-commerce/manage/accounts/ad-network-account-about.md)
->* [ ショッピング キャンペーン  [!DNL Google Ads] を実装](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
->* [ ショッピング キャンペーン  [!DNL Microsoft Advertising] を実装](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
+>* [&#x200B; ショッピング キャンペーン  [!DNL Google Ads] を実装](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+>* [&#x200B; ショッピング キャンペーン  [!DNL Microsoft Advertising] を実装](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
