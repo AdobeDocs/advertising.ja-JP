@@ -8,7 +8,7 @@ product_v2:
 feature_v2:
   - id: d26a7c77-52b3-5c68-80ee-315aaaaee689
     internal-label: Search Alerts
-source-git-commit: 9be24f1fec8843d43a2e55c22d00957fae0c9a3a
+source-git-commit: 6477ff929fe6892d7d0610ca384392873499938f
 workflow-type: tm+mt
 source-wordcount: '1285'
 ht-degree: 0%
@@ -127,8 +127,8 @@ ht-degree: 0%
 
 | セクション | パラメーター | 説明 |
 |--- |--- |--- |
-|  | [!UICONTROL Alert name] | アラートの一意の名前。 5文字以上を含める必要があります。 |
-|  | [!UICONTROL What entity to monitor?] | （新しいアラートテンプレートのみ）評価するエンティティタイプ : <i>[!UICONTROL Portfolio]</i>、<i>[!UICONTROL Campaign]</i>、<i>[!UICONTROL Ad Group]</i>、<i>[!UICONTROL Keyword]</i>、<i>[!UICONTROL Ad]</i>、<i>[!UICONTROL Account]</i>、または<i>[!UICONTROL Product Group]</i>。 |
+| | [!UICONTROL Alert name] | アラートの一意の名前。 5文字以上を含める必要があります。 |
+| | [!UICONTROL What entity to monitor?] | （新しいアラートテンプレートのみ）評価するエンティティタイプ : <i>[!UICONTROL Portfolio]</i>、<i>[!UICONTROL Campaign]</i>、<i>[!UICONTROL Ad Group]</i>、<i>[!UICONTROL Keyword]</i>、<i>[!UICONTROL Ad]</i>、<i>[!UICONTROL Account]</i>、または<i>[!UICONTROL Product Group]</i>。 |
 | [!UICONTROL Alert me when] | \[定義された条件\] | [!UICONTROL Notify me]で指定された時刻にアラートをトリガーするための条件。 使用可能な列は、エンティティタイプによって異なります。 すべての条件はブール関数ANDを使用して結合されます。つまり、指定したすべての条件を満たす必要があります。<ul><li><p>条件を定義するには、次の操作を行います。</p><ol><li><p>[!UICONTROL Select Condition] メニューで、列名を選択します。 オプションで、列名をフィルタリングするテキスト文字列を入力します。</p></li><li><p>列の条件を定義します。</p><ul><li><p>（入力フィールドのない条件） 2番目のメニューの横にある![下向き矢印](/help/search-social-commerce/assets/arrow-down-expand.png "下向き矢印")をクリックし、含める各値の横にあるチェックボックスを選択します。</p></li><li><p>（入力フィールドを持つその他のすべての条件） 2番目のメニューから演算子をSelectしてから、該当する値を入力します。</p><p>例えば、[!UICONTROL Clicks]列を選択し、100 クリックを超える行のみを返す場合は、[!UICONTROL greater than]を選択して、入力フィールドに100と入力します。</p><p>データ型に応じて、使用可能な演算子には<i>[!UICONTROL greater than]</i>、<i>[!UICONTROL less than]</i>、<i>[!UICONTROL equals]</i>、<i>[!UICONTROL contains]</i>、<i>[!UICONTROL doesn't contain]</i>、<i>[!UICONTROL starts with]</i>、<i>[!UICONTROL ends with]</i>、<i>[!UICONTROL no value]</i>、<i>[!UICONTROL has value]</i>、<i>[!UICONTROL before]</i>、<i>[!UICONTROL after]</i>または<i>[!UICONTROL no date]</i>が含まれる場合があります。</p><p>サポートされている数値指標の場合は、[!UICONTROL increases by]または[!UICONTROL decreases by]を選択して、日付範囲をまたいでパフォーマンスを比較することもできます。 これらの演算子は、[!UICONTROL Budget]などのプロパティでは使用できません。 少なくともその金額の増減を識別するには、正の金額を入力し、以下に示す[!UICONTROL Date comparison format]を選択します。</p><p>**注意：** テキスト値では、大文字と小文字は区別されません。 例えば、名前に「ローン」が付いたキャンペーンで絞り込むと、「消費者ローン」や「ローン申し込み」などの結果が得られます。</p></li></ul></li></ol></li><li><p>別の条件を追加するには、[!UICONTROL Add Condition]をクリックし、新しい行で条件を定義します。</p></li><li><p>条件を削除するには、条件の横にある![削除](/help/search-social-commerce/assets/delete.png "削除")をクリックします。</p></li></ul> |
 | [!UICONTROL Alert me when] | [!UICONTROL Date comparison format] | （少なくとも1つの条件で[!UICONTROL increases by]または[!UICONTROL decreases by]が使用されている場合）選択した期間と比較期間の間の変化を表現する方法：<ul><li><i>[!UICONTROL Variance(#)]</i> （既定値）：変更を数値として表現します。 比較条件の値には、#接尾辞が表示されます。</li><li><i>[!UICONTROL Percentage(%)]</i>：変更をパーセントで表現します。 比較条件の値には、%接尾辞が表示されます。</li></ul>選択した形式は、アラートで日付比較を使用するすべての指標に適用されます。 他の条件には影響しません。 形式を変更しても、入力した値は変換されません。必要に応じて比較条件値を確認して調整してください。 |
 | [!UICONTROL Data Window] | [!UICONTROL Select date range] | アラートの条件を評価するローリング日付範囲。 指標は、日付範囲をまたいで集計して評価されます。 *[!UICONTROL Yesterday]*&#x200B;から&#x200B;*[!UICONTROL Last 180 Days]*&#x200B;までのプリセットをSelectするか、*[!UICONTROL Custom]*&#x200B;を選択して[!UICONTROL Window length]と[!UICONTROL Starting from]のオフセットを指定します。 カスタムウィンドウは、固定のカレンダー日付ではなく相対的な間隔で表示され、アラートの実行に合わせて先に進みます。<br><br>[!UICONTROL increases by]または[!UICONTROL decreases by]を使用する条件の場合、Search, Social, &amp; Commerceは、同じ長さの直前の比較期間を自動的に選択します。 例えば、[!UICONTROL Last 7 Days]と[!UICONTROL Previous 7 Days]を比較します。 カスタムウィンドウの7日間は、そのウィンドウの直前の7日間と比較されます。 |

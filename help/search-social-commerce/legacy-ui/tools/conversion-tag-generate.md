@@ -11,7 +11,7 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
 source-wordcount: '1628'
 ht-degree: 0%
@@ -40,7 +40,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->新しいコンバージョンタグの各指標は、実装されていない場合やweb ページでクリックが行われていない場合でも、[!UICONTROL Admin] > [!UICONTROL Conversions]に自動的に一覧表示されます。 この動作は、手動または他の場所で作成されたタグ内の指標の動作とは異なり、そのタグのweb ページの1つがクリックされるまで[!UICONTROL Admin] > [!UICONTROL Conversions]にリストされません。 ただし、いずれの場合も、明示的に使用可能になるまで、各指標は最初にポートフォリオ目標、レポート、ビューから除外されます。 指標をポートフォリオ目標に追加する前に、まず指標を使用可能にし、クリックを受け取ったタイミングを検証するためにレポートに追加することを検討してください。
+>新しいコンバージョンタグの各指標は、実装されていない場合やweb ページでクリックが行われていない場合でも、[!UICONTROL Goals] > [!UICONTROL Conversions]に自動的に一覧表示されます。 この動作は、手動または他の場所で作成されたタグ内の指標の動作とは異なり、そのタグのweb ページの1つがクリックされるまで[!UICONTROL Admin] > [!UICONTROL Conversions]にリストされません。 ただし、いずれの場合も、明示的に使用可能になるまで、各指標は最初にポートフォリオ目標、レポート、ビューから除外されます。 指標をポートフォリオ目標に追加する前に、まず指標を使用可能にし、クリックを受け取ったタイミングを検証するためにレポートに追加することを検討してください。
 
 ### Adobe Advertising変換タグ設定 {#conversion-tag-settings}
 
@@ -158,7 +158,7 @@ Experience Platform ユーザーインターフェイスまたはExperience Plat
 
    1. 「イベント設定」セクションで、次の操作を行います。
 
-      1. 次の値を選択します。
+      1. 次の値をSelectします。
 
          **拡張機能：** `Core`
 

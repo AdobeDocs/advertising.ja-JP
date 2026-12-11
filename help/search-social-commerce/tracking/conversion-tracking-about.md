@@ -20,16 +20,16 @@ topic_v2:
     internal-label: Optimization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
-source-wordcount: '894'
+source-wordcount: '904'
 ht-degree: 0%
 ---
 # Search、Social、Commerceのコンバージョントラッキングオプション
 
 Search, Social, &amp; Commerceでは、次の方法で追跡されたコンバージョンデータを使用できます。
 
-* **Adobe Advertisingで追跡されたコンバージョン：**&#x200B;広告主は、各コンバージョンページにAdobe Advertising コンバージョントラッキングタグを挿入します。 タグは、変換データをトラッキングサーバーに送信します。 従来のサードパーティピクセルまたは新しい1st パーティピクセルのいずれかを使用できます。 「[各コンバージョン トラッキング メソッドの比較](#conversion-tracking-comparison)」を参照してください。
+* **Adobe Advertisingで追跡されたコンバージョン：**&#x200B;広告主は、各コンバージョンページにAdobe Advertising コンバージョントラッキングタグを挿入します。 タグは、変換データをトラッキングサーバーに送信します。 従来のサードパーティピクセルまたは新しい1st パーティピクセルのいずれかを使用できます。 「[各コンバージョントラッキングメソッドの比較](#conversion-tracking-comparison)」と「[Adobe Advertising コンバージョントラッキングタグを生成して実装する](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)」を参照してください。
 
 * **Adobe Analytics コンバージョン：**&#x200B;広告主は、すべてのコンバージョンにAdobe Analytics トラッキングを使用します。 このオプションを使用するには、Adobe AdvertisingとAdobe Analyticsの統合が必要です。 詳しくは、「[Adobe Analytics コンバージョントラッキング &#x200B;](conversion-tracking-analytics.md)」を参照してください。
 

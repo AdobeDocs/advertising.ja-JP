@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: fc59d590863f0014c5d0466019f1d7f787b23744
+source-git-commit: ff82c17f10cd75720473c9c48bf500e28d6ea9ae
 workflow-type: tm+mt
 source-wordcount: '381'
 ht-degree: 0%
@@ -43,7 +43,7 @@ Adobe Advertising DSP（DSP）は、高度なファーストパーティデー�
 
 * [**Premiere コネクテッド TV体験[!DNL Roku]**](/help/dsp/inventory/roku-inventory.md): [!DNL Roku]とDSPには、独自のパートナーシップがあり、[!DNL Roku] インベントリ全体でファーストパーティデータとサードパーティデータを活用して、大画面でオーディエンスに効率的に大規模にリーチできます。 [!DNL Roku]個のIDと同期できる機能を備えた唯一のプラットフォームを活用することで、マーケターは、正確かつ正確な決定論的1:1 ターゲティングを活用できるだけでなく、[!DNL Roku]個のインベントリと独自の測定インサイトにもアクセスできます。
 
-* [**AIを活用した機能**](/help/dsp/introduction/features/ai-agents.md): DSPは、再利用可能なオーディエンスの作成、レポートの生成、パフォーマンスのトラブルシューティング、製品の使用手順やベストプラクティスの検索を支援する、統合AI アシスタントを含むAIを活用したエージェントを提供します。
+* [**AIを活用した機能**](/help/dsp/ai-assistant/ai-assistant-about.md): DSPは、再利用可能なオーディエンスの作成、レポートの生成、パフォーマンスのトラブルシューティング、製品の使用手順やベストプラクティスの検索を支援する、統合AI アシスタントを含むAIを活用したエージェントを提供します。
 
 >[!MORELIKETHIS]
 >

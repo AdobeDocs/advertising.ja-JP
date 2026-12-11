@@ -17,7 +17,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: faa6de4fca9b018a704740bbdc3aa5369ee11721
+source-git-commit: ff82c17f10cd75720473c9c48bf500e28d6ea9ae
 workflow-type: tm+mt
 source-wordcount: '183'
 ht-degree: 0%
@@ -30,7 +30,7 @@ AI支援のクエリをすべての[!DNL Creative]および（Advertising DSPを
 
 ## AIを活用したチャットインターフェイスで情報を検索
 
-「[AI支援チャットインターフェイスを使用して製品ドキュメントを検索する](/help/dsp/agent-chat.md)」を参照してください。
+「[AI支援チャットインターフェイスを使用して製品ドキュメントを検索する](/help/dsp/ai-assistant/documentation-search.md)」を参照してください。
 
 ## ユーザーガイドを読む
 
