@@ -55,7 +55,7 @@ ht-degree: 0%
 
    ブランドの詳細ページが開き、「**[!UICONTROL Overview]**」タブがアクティブになります。
 
-1. （オプション）各タブに[ ブランドプロファイル設定](#brand-profile-settings)を入力します。
+1. （オプション）各タブに[&#x200B; ブランドプロファイル設定](#brand-profile-settings)を入力します。
 
 1. **[!UICONTROL Save]**&#x200B;をクリックします。
 
@@ -67,7 +67,7 @@ ht-degree: 0%
 
 1. 編集するブランドプロファイルをクリックします。
 
-1. 任意のタブの[ ブランドプロファイル設定](#brand-profile-settings)を更新します。
+1. 任意のタブの[&#x200B; ブランドプロファイル設定](#brand-profile-settings)を更新します。
 
 1. **[!UICONTROL Save]**&#x200B;をクリックします。
 
