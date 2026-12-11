@@ -25,7 +25,7 @@ ht-degree: 0%
 
 [!DNL Google Ads] パフォーマンスの最大キャンペーンでは、広告グループ、広告、キーワードを設定していません。 代わりに、キャンペーン設定内で、見出し、説明、アップロードされた画像、ロゴ、および[!DNL YouTube videos]を含む1つ以上のアセットグループを指定します。 [!DNL Google Ads]は、チャネル （[!DNL YouTube]、[!DNL Gmail]、または[!DNL Search]など）に基づいて、アセットを自動的に組み合わせて広告を配信します。
 
-パフォーマンス データを表およびトレンドチャート形式で表示する既存のパフォーマンスの最大キャンペーンは、[!UICONTROL Manage] > [!UICONTROL Campaigns] ビューで表示できます。 キャンペーンレベルのパフォーマンスデータは、レポートおよびAdobe Analyticsでも利用できます（[Analyticsとの統合](/help/integrations/analytics/overview.md)を持つ広告主向け）。 アセットグループのパフォーマンスデータは、「[[!UICONTROL Google Asset Group Performance Report]](/help/search-social-commerce/reports/management/specialty/google-asset-group-performance-report.md)」で利用できます。 パフォーマンスの最大キャンペーンのパフォーマンスデータを[!DNL Analytics]で表示するには、キャンペーンで[&#x200B; アップグレードされたAMO ID トラッキングコード &#x200B;](https://experienceleague.adobe.com/en/docs/analytics/components/dimensions/amo-id#dimension-items) （キャンペーン IDと広告グループ IDをトラッキング）を使用する必要があります。
+パフォーマンス データを表およびトレンドチャート形式で表示する既存のパフォーマンスの最大キャンペーンは、[!UICONTROL Manage] > [!UICONTROL Campaigns] ビューで表示できます。 キャンペーンレベルのパフォーマンスデータは、レポートおよびAdobe Analyticsでも利用できます（[Analyticsとの統合](/help/integrations/analytics/overview.md)を持つ広告主向け）。 アセットグループのパフォーマンスデータは、「[[!UICONTROL Google Asset Group Performance Report]](/help/search-social-commerce/reports/management/specialty/google-asset-group-performance-report.md)」で利用できます。 パフォーマンスの最大キャンペーンのパフォーマンスデータを[!DNL Analytics]で表示するには、キャンペーンで[&#x200B; アップグレードされたAMO ID トラッキングコード &#x200B;](https://experienceleague.adobe.com/ja/docs/analytics/components/dimensions/amo-id#dimension-items) （キャンペーン IDと広告グループ IDをトラッキング）を使用する必要があります。
 
 >[!NOTE]
 >
