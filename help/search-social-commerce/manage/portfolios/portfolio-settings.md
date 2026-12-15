@@ -20,19 +20,21 @@ topic_v2:
     internal-label: Search optimization
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 18a22fe3c29c3c318a18956dab68dd26514cf0e8
 workflow-type: tm+mt
-source-wordcount: '48'
+source-wordcount: '61'
 ht-degree: 0%
 ---
 # （新しいUI）Portfolioの設定
 
 *Beta機能*
 
+ポートフォリオタイプの説明と入札戦略による最適化のサポートについては、「[ ポートフォリオについて](portfolio-about.md#optimization-by-bid-strategy)」を参照してください。
+
 ポートフォリオ設定について詳しくは、Search, Social, &amp; Commerce内から入手できる最適化ガイドを参照してください。
 
 >[!MORELIKETHIS]
 >
->* [&#x200B; ポートフォリオを作成](portfolio-create.md)
->* [&#x200B; （新しいUI） ポートフォリオの編集](portfolio-edit.md)
->* [&#x200B; ポートフォリオについて](portfolio-about.md)
+>* [ ポートフォリオを作成](portfolio-create.md)
+>* [ （新しいUI） ポートフォリオの編集](portfolio-edit.md)
+>* [ ポートフォリオについて](portfolio-about.md)
