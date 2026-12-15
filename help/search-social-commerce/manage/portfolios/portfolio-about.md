@@ -37,9 +37,9 @@ ht-degree: 0%
 
 一部のユーザーの役割では、ポートフォリオを作成および設定できます。 ポートフォリオのタイプに応じて、ポートフォリオ設定には、ポートフォリオ目標、割り当てられたキャンペーン、支出戦略、ポートフォリオレベルの入札制約、モデリングおよび最適化パラメーターが含まれます。 Search, Social, &amp; Commerceでポートフォリオの最適化を開始する準備ができたら、ステータスを「最適化」に変更します。
 
-オプションでポートフォリオを[ ポートフォリオグループ ](portfolio-group-manage.md)にグループ化して、グループ全体の複合データを表示できます。
+オプションでポートフォリオを[&#x200B; ポートフォリオグループ &#x200B;](portfolio-group-manage.md)にグループ化して、グループ全体の複合データを表示できます。
 
-セットアップと継続的な管理の概要については、「[ ポートフォリオの起動と管理の概要](portfolio-launch-manage.md)」を参照してください。 結果の評価と戦略の調整に関するガイダンスについては、「[ ポートフォリオパフォーマンスの監視と管理](portfolio-monitor-manage-performance.md)」を参照してください。
+セットアップと継続的な管理の概要については、「[&#x200B; ポートフォリオの起動と管理の概要](portfolio-launch-manage.md)」を参照してください。 結果の評価と戦略の調整に関するガイダンスについては、「[&#x200B; ポートフォリオパフォーマンスの監視と管理](portfolio-monitor-manage-performance.md)」を参照してください。
 
 ## ポートフォリオ機能 {#how-portfolios-work}
 
@@ -126,13 +126,13 @@ Search, Social, &amp; Commerceは、クリックとコンバージョンのデ�
 
 キャンペーンのみを含むキャンペーンおよび広告グループレベルの最適化を備えたポートフォリオの場合、[!DNL Google Ads]追跡されたコンバージョンのみを含む目標を使用できます。各コンバージョンの重みは1です。 [!DNL Google Ads]選択したコンバージョンは、[!DNL Google Ads]がポートフォリオ内のキャンペーンを最適化するコンバージョンと一致する必要があります。
 
-使用可能な指標とデータの同期については、「[[!DNL Google Ads]  コンバージョンデータ ](/help/search-social-commerce/tracking/google-conversion-data.md)」を参照してください。
+使用可能な指標とデータの同期については、「[[!DNL Google Ads]  コンバージョンデータ &#x200B;](/help/search-social-commerce/tracking/google-conversion-data.md)」を参照してください。
 
 #### [!DNL Microsoft Advertising]回追跡されたコンバージョン {#microsoft-conversions}
 
 キャンペーンのみを含むキャンペーンおよび広告グループレベルの最適化を備えたポートフォリオの場合、[!DNL Microsoft Advertising]追跡されたコンバージョンのみを含む目標を使用できます。各コンバージョンの重みは1です。 [!DNL Microsoft Advertising]選択したコンバージョンは、[!DNL Microsoft Advertising]がポートフォリオ内のキャンペーンを最適化するコンバージョンと一致する必要があります。
 
-使用可能な指標とデータの同期については、「[[!DNL Microsoft Advertising]  コンバージョンデータ ](/help/search-social-commerce/tracking/microsoft-conversion-data.md)」を参照してください。
+使用可能な指標とデータの同期については、「[[!DNL Microsoft Advertising]  コンバージョンデータ &#x200B;](/help/search-social-commerce/tracking/microsoft-conversion-data.md)」を参照してください。
 
 #### [!DNL Adobe]およびその他の1st パーティのコンバージョンデータ {#first-party-conversions}
 
@@ -160,7 +160,7 @@ Search, Social, &amp; Commerceでは、予測モデルを利用して、さま�
 
 競争、季節性、ユーザー行動、広告ネットワークアルゴリズムの変化に対応するために、モデルを日々再構築しています。 キャンペーンのターゲティング、一致タイプ、ランディングページの変更もパフォーマンスに影響を与える可能性があります。 半減期モデルでは、最近のデータに対する重み付けの強さを制御し、日付の除外によって非定型データが予測に影響を与えるのを防ぎます。
 
-「[ ポートフォリオパフォーマンスの詳細を表示](portfolio-details.md)」から、個々のキーワード予測を確認できます。
+「[&#x200B; ポートフォリオパフォーマンスの詳細を表示](portfolio-details.md)」から、個々のキーワード予測を確認できます。
 
 ### Portfolioシミュレーション {#portfolio-simulations}
 
@@ -168,7 +168,7 @@ Portfolioレベルの予測は、*シミュレーション*&#x200B;と呼ばれ�
 
 毎週のシミュレーションでは、ポートフォリオの現在の設定を使用します。 カスタムシミュレーションを利用すれば、ポートフォリオ自体を変更することなく、さまざまな支出戦略やその他の設定を評価できます。 シミュレーションの結果は予測であり、保証ではありません。
 
-詳細と手順については、「[ シミュレーションについて](/help/search-social-commerce/plan/simulations/simulation-about.md)」および「[ シミュレーションを[!UICONTROL Portfolios] ビュー](portfolio-create-simulation.md)から実行してダウンロードする」を参照してください。
+詳細と手順については、「[&#x200B; シミュレーションについて](/help/search-social-commerce/plan/simulations/simulation-about.md)」および「[&#x200B; シミュレーションを[!UICONTROL Portfolios] ビュー](portfolio-create-simulation.md)から実行してダウンロードする」を参照してください。
 
 目的と通貨が同じ最適化されたアクティブなポートフォリオの場合、[!UICONTROL Spend Planner]は週次シミュレーション データを使用して、最適な予算配分を推奨します。 「[[!UICONTROL Spend Planner]](/help/search-social-commerce/plan/spend-planner.md)の使用」を参照してください。
 
@@ -188,7 +188,7 @@ Portfolioレベルの予測は、*シミュレーション*&#x200B;と呼ばれ�
 
 * [!UICONTROL Enable Intraday Model And Optimize]は、追加のクリックとコストのデータを取得し、モデルを更新し、日中に必要に応じて入札を調整します。 これは、従来のキーワードレベルのポートフォリオの[!DNL Google Ads]および[!DNL Microsoft Advertising]件のキャンペーンに適用されます。
 
-実行時間については、「[ ポートフォリオの自動入札サイクル ](portfolio-automated-bid-cycles.md)」を参照してください。
+実行時間については、「[&#x200B; ポートフォリオの自動入札サイクル &#x200B;](portfolio-automated-bid-cycles.md)」を参照してください。
 
 ### コストと収益モデルの半減期 {#model-half-lives}
 
@@ -200,7 +200,7 @@ Portfolioレベルの予測は、*シミュレーション*&#x200B;と呼ばれ�
 
 [!UICONTROL Date Exclusions]を使用して、現在のポートフォリオまたはアカウント内のすべてのポートフォリオのコスト モデルまたは収益モデルから非定型データまたは欠落データを除外します。 除外の削除は、モデル内のそのデータを使用して再開されます。
 
-学習、半減期、除外条件の調整に関するガイダンスについては、「[ ポートフォリオパフォーマンスの監視と管理](portfolio-monitor-manage-performance.md#adjust-modeling)」を参照してください。
+学習、半減期、除外条件の調整に関するガイダンスについては、「[&#x200B; ポートフォリオパフォーマンスの監視と管理](portfolio-monitor-manage-performance.md#adjust-modeling)」を参照してください。
 
 ## 支出管理 {#spend-management}
 
@@ -230,11 +230,11 @@ Search, Social, &amp; Commerceでキャンペーン予算を自動的に調整�
 
 最適化されたポートフォリオで対象となるCPC キャンペーンの場合、Search, Social, &amp; Commerceは、デバイス別の入札額、キャンペーンまたは広告グループ レベルでサポートされているオーディエンスのターゲット、およびキャンペーンレベルで[!DNL Google Ads]のロケーションのターゲットを自動的に調整できます。
 
-オーディエンスと場所の除外は最適化されていない。 各調整タイプは、該当する広告ネットワークのパフォーマンスデータを用いて個別に計算される。 調整は通常、[日次の入札サイクル ](portfolio-automated-bid-cycles.md)中に更新されます。または、日中の最適化が適用される場合は、より頻繁に更新されます。
+オーディエンスと場所の除外は最適化されていない。 各調整タイプは、該当する広告ネットワークのパフォーマンスデータを用いて個別に計算される。 調整は通常、[日次の入札サイクル &#x200B;](portfolio-automated-bid-cycles.md)中に更新されます。または、日中の最適化が適用される場合は、より頻繁に更新されます。
 
 ### ブランド露出 {#brand-awareness}
 
-ブランドキーワードは、直接コンバージョンのクレジットを受け取らなくても、後でブランド以外のキーワードをクリックした後でコンバージョンを支援する場合があります。 コンバージョンパスを評価し、より多くの露出が必要な用語を特定します。 最適化された従来のキーワードレベルのポートフォリオで対象となる入札単位の場合、制約はブランドの露出をサポートできますが、オプティマイザーの入札決定を上書きします。 評価ガイダンスについては、「[ ポートフォリオパフォーマンスの監視と管理](portfolio-monitor-manage-performance.md#brand-strategy)」を参照してください。
+ブランドキーワードは、直接コンバージョンのクレジットを受け取らなくても、後でブランド以外のキーワードをクリックした後でコンバージョンを支援する場合があります。 コンバージョンパスを評価し、より多くの露出が必要な用語を特定します。 最適化された従来のキーワードレベルのポートフォリオで対象となる入札単位の場合、制約はブランドの露出をサポートできますが、オプティマイザーの入札決定を上書きします。 評価ガイダンスについては、「[&#x200B; ポートフォリオパフォーマンスの監視と管理](portfolio-monitor-manage-performance.md#brand-strategy)」を参照してください。
 
 ## Portfolio ステータス {#portfolio-status}
 
@@ -246,7 +246,7 @@ Search, Social, &amp; Commerceでキャンペーン予算を自動的に調整�
 
 ## [!UICONTROL Portfolios] ビュー
 
-[!UICONTROL Portfolios] ビューには、フィルターされたビュー内の既存のポートフォリオがすべて一覧表示され、カスタマイズ可能なパフォーマンスデータが表示されます。 [ ビュー](/help/search-social-commerce/common-tasks/data-views/custom-default-views-manage.md)内の列をカスタマイズし、データをフィルタリングして、ツールバー](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md)または[列見出し](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md)から特定のポートフォリオ [を含めることができます。
+[!UICONTROL Portfolios] ビューには、フィルターされたビュー内の既存のポートフォリオがすべて一覧表示され、カスタマイズ可能なパフォーマンスデータが表示されます。 [&#x200B; ビュー](/help/search-social-commerce/common-tasks/data-views/custom-default-views-manage.md)内の列をカスタマイズし、データをフィルタリングして、ツールバー[&#128279;](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md)または[列見出し](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md)から特定のポートフォリオ を含めることができます。
 
 ### 使用可能なアクション {#available-actions}
 
@@ -284,9 +284,9 @@ Search, Social, &amp; Commerceでキャンペーン予算を自動的に調整�
 
 >[!MORELIKETHIS]
 >
->* [ ポートフォリオの起動と管理の概要](portfolio-launch-manage.md)
->* [ ポートフォリオパフォーマンスの監視と管理](portfolio-monitor-manage-performance.md)
->* [ ポートフォリオを作成](portfolio-create.md)
->* [ ポートフォリオを複製](portfolio-duplicate.md)
->* [ ポートフォリオの編集](portfolio-edit.md)
+>* [&#x200B; ポートフォリオの起動と管理の概要](portfolio-launch-manage.md)
+>* [&#x200B; ポートフォリオパフォーマンスの監視と管理](portfolio-monitor-manage-performance.md)
+>* [&#x200B; ポートフォリオを作成](portfolio-create.md)
+>* [&#x200B; ポートフォリオを複製](portfolio-duplicate.md)
+>* [&#x200B; ポートフォリオの編集](portfolio-edit.md)
 >* [[!UICONTROL Portfolios] ビュー](portfolio-view-report.md)からデータビューレポートを管理

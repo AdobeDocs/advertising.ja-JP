@@ -27,9 +27,9 @@ ht-degree: 0%
 
 Adobe Advertisingは、それぞれの広告主と協力して、新しいポートフォリオを立ち上げるために必要なデータを設定します。 ローンチ後、Adobeアカウントチーム、エージェンシーチーム、または広告主は、ポートフォリオをモニタリングし、広告主の目標を達成するために必要に応じてそのコンポーネントと設定を調整します。 これらの作業に対する責任は、service level agreementによって異なります。
 
-ポートフォリオを立ち上げることは、Search, Social, &amp; Commerceが最適化を開始するように、ステータスを最適化に変えることを意味します。 実行されるアクションは、ポートフォリオの種類とキャンペーン入札戦略によって異なります。「[ ポートフォリオについて](portfolio-about.md#optimization-by-bid-strategy)」を参照してください。
+ポートフォリオを立ち上げることは、Search, Social, &amp; Commerceが最適化を開始するように、ステータスを最適化に変えることを意味します。 実行されるアクションは、ポートフォリオの種類とキャンペーン入札戦略によって異なります。「[&#x200B; ポートフォリオについて](portfolio-about.md#optimization-by-bid-strategy)」を参照してください。
 
-初期セットアップと継続的な管理には、[ ポートフォリオライフサイクルワークフロー](#portfolio-workflow)を使用します。 キャンペーンレベルおよび広告グループレベルの最適化を伴うポートフォリオに固有のガイダンスについては、[最適化に関する考慮事項](#campaign-ad-group-optimization)を参照してください。
+初期セットアップと継続的な管理には、[&#x200B; ポートフォリオライフサイクルワークフロー](#portfolio-workflow)を使用します。 キャンペーンレベルおよび広告グループレベルの最適化を伴うポートフォリオに固有のガイダンスについては、[最適化に関する考慮事項](#campaign-ad-group-optimization)を参照してください。
 
 ## Portfolioのライフサイクルワークフロー {#portfolio-workflow}
 
@@ -41,15 +41,15 @@ Adobe Advertisingでキャンペーンデータを使用できるようになっ
 
 1. ポートフォリオを作成し、目的とキャンペーンを割り当て、設定を構成します。 「[Create a portfolio](portfolio-create.md)」および「[Portfolio settings](portfolio-settings.md)」を参照してください。
 
-   キャンペーンレベルおよび広告グループレベルの最適化を伴うポートフォリオについては、コンバージョンデータ要件に関する「[ ポートフォリオについて](portfolio-about.md#conversion-data)」と、以下の[起動に関する考慮事項](#launch-considerations)」も確認してください。
+   キャンペーンレベルおよび広告グループレベルの最適化を伴うポートフォリオについては、コンバージョンデータ要件に関する「[&#x200B; ポートフォリオについて](portfolio-about.md#conversion-data)」と、以下の[起動に関する考慮事項](#launch-considerations)」も確認してください。
 
 1. （オプション、従来のキーワードレベルのポートフォリオで実施可能な入札単位）入札制約を設定します。 「[制約の管理](/help/search-social-commerce/goals/constraints-manage.md)」を参照してください。
 
-1. 最適化を実施する前に、クリック数と売上に関するデータを収集し、パフォーマンスのベースラインを確立しましょう。 「[ ポートフォリオパフォーマンスのベースラインの設定](portfolio-establish-baseline.md)」を参照してください。
+1. 最適化を実施する前に、クリック数と売上に関するデータを収集し、パフォーマンスのベースラインを確立しましょう。 「[&#x200B; ポートフォリオパフォーマンスのベースラインの設定](portfolio-establish-baseline.md)」を参照してください。
 
-1. ベースライン分析で変更が必要であることが示された場合は、ポートフォリオ設定を調整します。 「[ ポートフォリオの編集](portfolio-edit.md)」を参照してください。
+1. ベースライン分析で変更が必要であることが示された場合は、ポートフォリオ設定を調整します。 「[&#x200B; ポートフォリオの編集](portfolio-edit.md)」を参照してください。
 
-1. ローンチ要件を確認し、アクティブなポートフォリオのステータスを&#x200B;**[!UICONTROL Optimized]**&#x200B;に変更します。 「[ ポートフォリオのステータスの変更](portfolio-change-status.md)」を参照してください。
+1. ローンチ要件を確認し、アクティブなポートフォリオのステータスを&#x200B;**[!UICONTROL Optimized]**&#x200B;に変更します。 「[&#x200B; ポートフォリオのステータスの変更](portfolio-change-status.md)」を参照してください。
 
 ### 継続的な管理 {#ongoing-management}
 
@@ -63,31 +63,31 @@ Adobe Advertisingでキャンペーンデータを使用できるようになっ
 
 * 適格な従来のキーワードレベルのポートフォリオの場合は、必要に応じて入札制限を確認し、調整します。
 
-* （オプション）ポートフォリオグループを使用して、結合されたパフォーマンスデータを表示します。 グループはレポートにのみ影響し、最適化には影響しません。 「[ ポートフォリオグループの管理](portfolio-group-manage.md)」を参照してください。
+* （オプション）ポートフォリオグループを使用して、結合されたパフォーマンスデータを表示します。 グループはレポートにのみ影響し、最適化には影響しません。 「[&#x200B; ポートフォリオグループの管理](portfolio-group-manage.md)」を参照してください。
 
-これらの変更の頻度、レポート、ガイダンスについては、「[ ポートフォリオパフォーマンスの監視と管理](portfolio-monitor-manage-performance.md)」を参照してください。
+これらの変更の頻度、レポート、ガイダンスについては、「[&#x200B; ポートフォリオパフォーマンスの監視と管理](portfolio-monitor-manage-performance.md)」を参照してください。
 
 #### 必要に応じてポートフォリオステータスを変更します {#manage-status}
 
 ポートフォリオステータスを変更して、モデリングと最適化を一時停止または再開するか、非アクティブなポートフォリオが不要になった場合に削除します。
 
-手順については、「[ ポートフォリオのステータスを変更](portfolio-change-status.md)」を参照してください。 完全なステータス定義については、「[ ポートフォリオについて](portfolio-about.md#portfolio-status)」を参照してください。
+手順については、「[&#x200B; ポートフォリオのステータスを変更](portfolio-change-status.md)」を参照してください。 完全なステータス定義については、「[&#x200B; ポートフォリオについて](portfolio-about.md#portfolio-status)」を参照してください。
 
 #### 変更がいつ有効になるかを理解する {#execution-timing}
 
-入札、入札調整、およびキャンペーン予算の実行時間については、「[ ポートフォリオの入札サイクルの自動化](portfolio-automated-bid-cycles.md)」を参照してください。
+入札、入札調整、およびキャンペーン予算の実行時間については、「[&#x200B; ポートフォリオの入札サイクルの自動化](portfolio-automated-bid-cycles.md)」を参照してください。
 
 ## キャンペーンレベルおよび広告グループレベルの最適化におけるポートフォリオに関する考慮事項 {#campaign-ad-group-optimization}
 
-次のローンチとテストに関する考慮事項は、キャンペーンレベルおよび広告グループレベルの最適化を伴うポートフォリオの[初期設定とローンチ ](#initial-setup)および[継続的な管理](#ongoing-management) ワークフローを補完します。 これらの最適化レベルを使用するタイミングに関するガイダンスについては、「[ ポートフォリオについて](portfolio-about.md#when-to-use)」を参照してください。
+次のローンチとテストに関する考慮事項は、キャンペーンレベルおよび広告グループレベルの最適化を伴うポートフォリオの[初期設定とローンチ &#x200B;](#initial-setup)および[継続的な管理](#ongoing-management) ワークフローを補完します。 これらの最適化レベルを使用するタイミングに関するガイダンスについては、「[&#x200B; ポートフォリオについて](portfolio-about.md#when-to-use)」を参照してください。
 
 ### ローンチの考慮事項 {#launch-considerations}
 
-当初は、最近の実際の費用に基づく支出目標と1.5～2.0のキャンペーン予算乗数を設定し、日々の支出戦略を策定します。 乗数は厳しい支出制限ではありません。市場が不安定な場合や予算が柔軟でない場合は、低い値を使用してください。 キャンペーンの予算制限の計算方法については、「[ ポートフォリオについて](portfolio-about.md#campaign-budgets)」を参照してください。
+当初は、最近の実際の費用に基づく支出目標と1.5～2.0のキャンペーン予算乗数を設定し、日々の支出戦略を策定します。 乗数は厳しい支出制限ではありません。市場が不安定な場合や予算が柔軟でない場合は、低い値を使用してください。 キャンペーンの予算制限の計算方法については、「[&#x200B; ポートフォリオについて](portfolio-about.md#campaign-budgets)」を参照してください。
 
 広告ネットワーク内で、ポートフォリオに割り当てられたキャンペーンの共有予算と共有入札戦略を無効にします。
 
-最適化を有効にする前に、「[ ポートフォリオパフォーマンスのベースラインを確立](portfolio-establish-baseline.md)」に従ってください。
+最適化を有効にする前に、「[&#x200B; ポートフォリオパフォーマンスのベースラインを確立](portfolio-establish-baseline.md)」に従ってください。
 
 ### テストの最適化 {#testing}
 
@@ -113,10 +113,10 @@ Adobe Advertisingでキャンペーンデータを使用できるようになっ
 
 >[!MORELIKETHIS]
 >
->* [ ポートフォリオについて](portfolio-about.md)
->* [ ポートフォリオを作成](portfolio-create.md)
->* [ ポートフォリオパフォーマンスのベースラインを設定](portfolio-establish-baseline.md)
->* [ ポートフォリオの編集](portfolio-edit.md)
->* [ ポートフォリオのステータスを変更](portfolio-change-status.md)
->* [ ポートフォリオパフォーマンスの監視と管理](portfolio-monitor-manage-performance.md)
->* [ ポートフォリオの自動入札サイクル ](portfolio-automated-bid-cycles.md)
+>* [&#x200B; ポートフォリオについて](portfolio-about.md)
+>* [&#x200B; ポートフォリオを作成](portfolio-create.md)
+>* [&#x200B; ポートフォリオパフォーマンスのベースラインを設定](portfolio-establish-baseline.md)
+>* [&#x200B; ポートフォリオの編集](portfolio-edit.md)
+>* [&#x200B; ポートフォリオのステータスを変更](portfolio-change-status.md)
+>* [&#x200B; ポートフォリオパフォーマンスの監視と管理](portfolio-monitor-manage-performance.md)
+>* [&#x200B; ポートフォリオの自動入札サイクル &#x200B;](portfolio-automated-bid-cycles.md)
