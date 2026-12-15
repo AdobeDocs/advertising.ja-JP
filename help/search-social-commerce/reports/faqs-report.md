@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '3961'
+source-wordcount: '3948'
 ht-degree: 0%
 ---
 # カスタムレポートに関するFAQ
@@ -75,7 +75,7 @@ ht-degree: 0%
 +++季節や市場の変化のために、私のレポートには非定型データが表示されます。 条件が変わったら、これは入札に影響しますか？
 最適化機能では、各入札単位で日々の収益モデルを構築し、トレンドを特定して即座に対応できるようにしています。モデルには、長期的な過去のデータが組み込まれており、季節のパフォーマンスを予測するのに役立っています。 ポートフォリオの[収益モデルの半減期](/help/search-social-commerce/glossary.md#q-r)設定では、最近使用した収益データの重み付けも決定されます。 ベストプラクティスは、非定型パフォーマンスの期間の半減期を短縮し、収益モデルを調整した後に半減期を増やすことです。 半減期を調整する必要があるかどうかについて質問がある場合は、Adobeのアカウントチームにお問い合わせください。
 
-期間のデータが将来の入札にまったく影響しないようにする場合は、モデルからこれらの日付を除外するように選択できます。 日付を除外するには、Adobe アカウントチームにお問い合わせください。
+期間のデータが将来の入札に影響を与えたくない場合は、[&#x200B; モデルからこれらの日付を除外できます](/help/search-social-commerce/manage/portfolios/portfolio-about.md#exclude-model-dates)。
 +++
 
 +++[!UICONTROL Device]や[!UICONTROL Objective Name]など、特定のアカウントプロパティ指標に関するレポートを作成できますか？

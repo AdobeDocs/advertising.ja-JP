@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '764'
+source-wordcount: '789'
 ht-degree: 0%
 ---
 # キャンペーンとポートフォリオの管理について
@@ -61,6 +61,8 @@ APIを介して接続されたアカウントの場合、Search, Social, &amp; C
 
 設定シーケンスの詳細については、「[広告ネットワークアカウントとキャンペーンの設定](/help/search-social-commerce/getting-started/campaign-implementation-overview.md)」を参照してください。
 
+ポートフォリオの設定と起動については、「[&#x200B; ポートフォリオの起動と管理の概要](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md)」を参照してください。
+
 ## キャンペーンとポートフォリオのパフォーマンスを監視 {#monitor-performance}
 
 アカウントチーム、代理店、広告主は、SLAの条件に従って、パフォーマンスを監視し、調整を行う責任があります。 ルーティンワーク：
@@ -76,6 +78,8 @@ APIを介して接続されたアカウントの場合、Search, Social, &amp; C
 * [&#x200B; シミュレーション &#x200B;](/help/search-social-commerce/plan/simulations/simulation-about.md)を使用して、様々な支出レベルの予測効果を評価します。
 
 * 報告されたコンバージョンとソースデータの違いを調査します。 関連リンクの[!DNL Google Ads]および[!DNL Microsoft Advertising]のコンバージョンデータに関するガイダンスを参照してください。
+
+ポートフォリオ固有の監視と調整ガイダンスについては、「[&#x200B; ポートフォリオパフォーマンスの監視と管理](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md)」を参照してください。
 
 ## キャンペーンとポートフォリオを調整する
 

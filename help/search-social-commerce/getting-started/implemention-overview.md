@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '886'
 ht-degree: 0%
@@ -95,7 +95,7 @@ Search, Social, &amp; Commerceを実装および使用するための一般的�
       >
       >Search, Social, &amp; Commerceでは、ポートフォリオに割り当てられていないキャンペーンのデータを追跡、報告しますが、最適化は行われません。
 
-   1. ベースラインを作成するのに十分なデータが利用可能になると、チームは[&#x200B; ポートフォリオステータスを最適化された](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)に変更できます。これにより、Search, Social, &amp; Commerceは、ポートフォリオのタイプとキャンペーン入札戦略に基づいて、ポートフォリオの入札、予算、入札戦略目標を最適化できます。
+   1. [&#x200B; ベースライン &#x200B;](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md)を確立するのに十分なデータが利用可能になると、チームは[&#x200B; ポートフォリオステータスを最適化](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)に変更できます。これにより、Search, Social, &amp; Commerceは、ポートフォリオの種類とキャンペーン入札戦略に基づいて、ポートフォリオの入札、予算、入札戦略目標を最適化できます。
 
    最適化のサポートとポートフォリオのステータスについては、「[&#x200B; ポートフォリオについて](/help/search-social-commerce/manage/portfolios/portfolio-about.md)」を参照してください。
 

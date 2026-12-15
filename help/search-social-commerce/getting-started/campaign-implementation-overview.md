@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '650'
+source-wordcount: '657'
 ht-degree: 0%
 ---
 # 広告ネットワークアカウントとキャンペーンの設定
@@ -61,7 +61,7 @@ ht-degree: 0%
 
 1. **起動前にトラッキングを設定および検証します。**
 
-   実装に一致する[&#x200B; コンバージョン トラッキング メソッド &#x200B;](/help/search-social-commerce/tracking/conversion-tracking-about.md)を選択します。 必要に応じて、[&#x200B; クリックトラッキング URLを生成して適用](/help/search-social-commerce/tracking/click-tracking-ways-to-generate.md)および[&#x200B; コンバージョントラッキングタグを生成](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)します。
+   実装に一致する[&#x200B; コンバージョン トラッキング メソッド &#x200B;](/help/search-social-commerce/tracking/conversion-tracking-about.md)をSelectします。 必要に応じて、[&#x200B; クリックトラッキング URLを生成して適用](/help/search-social-commerce/tracking/click-tracking-ways-to-generate.md)および[&#x200B; コンバージョントラッキングタグを生成](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)します。
 
    必要な[統合](/help/integrations/home.md)または[&#x200B; コンバージョンフィード &#x200B;](/help/search-social-commerce/tracking/tracking-about.md)を設定し、コンバージョンが期待どおりに帰属することを検証します。 トラッキングのみのキャンペーンの場合は、生成されたトラッキング URLを広告ネットワークのエディターに適用します。
 
@@ -81,7 +81,7 @@ ht-degree: 0%
 
    各キャンペーンにコスト、クリック、コンバージョンのデータが利用可能であることを確認します。 コンバージョンデータを、適切なソース（該当する場合は[!DNL Google Ads]および[!DNL Microsoft Advertising]を含む）と比較します。 レポートを比較する際には、一貫した日付範囲とアトリビューション設定を使用します。
 
-   新しいポートフォリオの場合は、[それをアクティブ化](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)してデータを収集し、モデル化します。 最適化を有効にする前に、データとポートフォリオの設定を検証します。
+   新しいポートフォリオの場合は、[それをアクティブ化](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)してデータを収集し、モデル化します。 最適化を有効にする前に、データとポートフォリオの設定を検証します。 「[&#x200B; ポートフォリオパフォーマンスのベースラインの設定](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md)」を参照してください。
 
 1. **（オプション）ポートフォリオ最適化を開始します。**
 

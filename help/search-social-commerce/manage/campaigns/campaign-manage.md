@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '2401'
+source-wordcount: '2392'
 ht-degree: 0%
 ---
 # キャンペーンの管理
@@ -110,7 +110,7 @@ Search, Social, &amp; Commerceは、同期された[!DNL Google Ads]および[!D
 
    * エンティティ名の上にカーソルを置き、**[!UICONTROL ...]>[!UICONTROL Edit]**&#x200B;をクリックします。
 
-   * キャンペーンの横にあるチェックボックスをオンにします。 一括操作ツールバーで、**[!UICONTROL Edit]**&#x200B;をクリックします。
+   * Selectは、キャンペーンの横にあるチェックボックスをオンにします。 一括操作ツールバーで、**[!UICONTROL Edit]**&#x200B;をクリックします。
 
 1. [Baidu](/help/search-social-commerce/manage/campaigns/campaign-settings-baidu.md)、[ChatGPT Ads](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)、[Google Ads](/help/search-social-commerce/manage/campaigns/campaign-settings-google.md)、[LY Ads](/help/search-social-commerce/manage/campaigns/campaign-settings-ly.md)、<!-- [Meta Ads](/help/search-social-commerce/manage/campaigns/campaign-settings-meta.md), -->を編集します [Microsoft Advertising](/help/search-social-commerce/manage/campaigns/campaign-settings-microsoft.md)または[Yandex](/help/search-social-commerce/manage/campaigns/campaign-settings-yandex.md)のキャンペーン設定。
 
@@ -150,7 +150,7 @@ Search, Social, &amp; Commerceは、同期された[!DNL Google Ads]および[!D
 
    * キャンペーン行の上にカーソルを置き、**[!UICONTROL ...]>[!UICONTROL Delete]**&#x200B;をクリックします。
 
-   * キャンペーン行の上にカーソルを置き、[!UICONTROL Status]列の横にある![編集](/help/search-social-commerce/assets/edit.png "編集")をクリックします。 **[!UICONTROL Deleted]**&#x200B;を選択します。
+   * キャンペーン行の上にカーソルを置き、[!UICONTROL Status]列の横にある![編集](/help/search-social-commerce/assets/edit.png "編集")をクリックします。 Select **[!UICONTROL Deleted]**。
 
 ## キャンペーンのポートフォリオへの割り当て {#campaign-portfolio}
 
@@ -166,11 +166,11 @@ Search, Social, &amp; Commerceは、同期された[!DNL Google Ads]および[!D
 
 1. メインメニューで、**[!UICONTROL Manage]>[!UICONTROL Campaigns]**&#x200B;をクリックします。
 
-1. 各キャンペーンの横にあるチェックボックスを選択して、1つのポートフォリオに割り当てます。
+1. Select各キャンペーンの横にあるチェックボックスをオンにして、1つのポートフォリオに割り当てます。
 
 1. 一括操作ツールバーで、「**+[!UICONTROL Assign]** > **[!UICONTROL Existing Portfolio]**」をクリックします。
 
-1. ポートフォリオを選択します。
+1. ポートフォリオをSelectします。
 
 1. **[!UICONTROL Assign Now]**&#x200B;をクリックします。
 
@@ -178,7 +178,7 @@ Search, Social, &amp; Commerceは、同期された[!DNL Google Ads]および[!D
 
 1. メインメニューで、**[!UICONTROL Manage]>[!UICONTROL Campaigns]**&#x200B;をクリックします。
 
-1. 新しいポートフォリオを作成する各キャンペーンの横にあるチェックボックスをオンにします。
+1. 新しいポートフォリオを作成する各キャンペーンの横にあるチェックボックスをSelectします。
 
 1. 一括操作ツールバーで、**+[!UICONTROL Assign]** > **[!UICONTROL New Portfolio]**&#x200B;をクリックします。
 
@@ -196,11 +196,11 @@ Search, Social, &amp; Commerceは、同期された[!DNL Google Ads]および[!D
 
 アクションは、ポートフォリオの変更履歴に記録されます。
 
-最適化について詳しくは、Search, Social, &amp; Commerce内から入手できる最適化ガイドを参照してください。
+最適化について詳しくは、「[&#x200B; ポートフォリオについて](/help/search-social-commerce/manage/portfolios/portfolio-about.md)」を参照してください。
 
 1. メインメニューで、**[!UICONTROL Manage]>[!UICONTROL Portfolios]**&#x200B;をクリックします。
 
-1. ポートフォリオの横にあるチェックボックスをオンにします。
+1. ポートフォリオの横にあるチェックボックスをSelectします。
 
 1. 一括操作ツールバーで、**[!UICONTROL Edit]**&#x200B;をクリックします。
 
@@ -230,11 +230,11 @@ Search, Social, &amp; Commerceは、同期された[!DNL Google Ads]および[!D
 
 1. メインメニューで、**[!UICONTROL Manage]>[!UICONTROL Campaigns]**&#x200B;をクリックします。
 
-1. 1つの制約を割り当てる各キャンペーンの横にあるチェックボックスをオンにします。
+1. 1つの制約を割り当てる各キャンペーンの横にあるチェックボックスをSelectします。
 
 1. 一括操作ツールバーで、**+[!UICONTROL Assign]** > **[!UICONTROL Constraint]**&#x200B;をクリックします。
 
-1. 制約を選択します。
+1. 制約をSelectします。
 
 1. **[!UICONTROL Assign Now]**&#x200B;をクリックします。
 
@@ -242,13 +242,13 @@ Search, Social, &amp; Commerceは、同期された[!DNL Google Ads]および[!D
 
 1. **[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Campaigns] >[!UICONTROL Campaigns]**&#x200B;で、アカウントコンポーネントビューを選択します。
 
-1. 各関連行の横にあるチェックボックスをオンにします。
+1. 各関連行の横にあるチェックボックスをSelectします。
 
-   複数の行を選択する際のヒントについては、「[複数の行を選択](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)」を参照してください。
+   複数行を選択する際のヒントについては、「[Select複数行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)」を参照してください。
 
 1. データテーブルの上にあるツールバーで、**[!UICONTROL More]**&#x200B;をクリックし、**[!UICONTROL Assign]** > **[!UICONTROL Constraint]**&#x200B;をクリックします。
 
-1. 適用可能な制約を選択します。
+1. 適用可能な制約をSelectします。
 
 1. （オプション）追加の詳細を入力します。
 
@@ -262,7 +262,7 @@ Search, Social, &amp; Commerceは、同期された[!DNL Google Ads]および[!D
 
 1. メインメニューで、**[!UICONTROL Manage]>[!UICONTROL Campaigns]**&#x200B;をクリックします。
 
-1. 制約の割り当てを解除する各キャンペーンの横にあるチェックボックスをオンにします。
+1. 制約の割り当てを解除する各キャンペーンの横にあるチェックボックスをSelectします。
 
 1. 一括操作ツールバーで、**-[!UICONTROL Unassign]** > **[!UICONTROL Constraint]**&#x200B;をクリックします。
 
@@ -276,9 +276,9 @@ Search, Social, &amp; Commerceは、同期された[!DNL Google Ads]および[!D
 
 1. **[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Campaigns] >[!UICONTROL Campaigns]**&#x200B;で、アカウントコンポーネントビューを選択します。
 
-1. 制約を削除する各コンポーネントの横にあるチェックボックスをオンにします。
+1. 拘束を解除する各コンポーネントの横にあるチェックボックスをSelectします。
 
-   複数の行を選択する際のヒントについては、「[複数の行を選択](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)」を参照してください。
+   複数行を選択する際のヒントについては、「[Select複数行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)」を参照してください。
 
 1. データテーブルの上にあるツールバーで、**[!UICONTROL More]**&#x200B;をクリックし、**[!UICONTROL Unassign]** > **[!UICONTROL Constraint]**&#x200B;をクリックします。
 
@@ -294,11 +294,11 @@ Search, Social, &amp; Commerceは、同期された[!DNL Google Ads]および[!D
 
 1. メインメニューで、**[!UICONTROL Manage]>[!UICONTROL Campaigns]**&#x200B;をクリックします。
 
-1. 1つのターゲット制約を割り当てる各キャンペーンの横にあるチェックボックスをオンにします。
+1. 1つのターゲット制約を割り当てる各キャンペーンの横にあるチェックボックスをSelectにします。
 
 1. 一括操作ツールバーで、**+[!UICONTROL Assign]** > **[!UICONTROL Target Constraint]**&#x200B;をクリックします。
 
-1. 制約を選択します。
+1. 制約をSelectします。
 
 1. **[!UICONTROL Assign Now]**&#x200B;をクリックします。
 
@@ -306,7 +306,7 @@ Search, Social, &amp; Commerceは、同期された[!DNL Google Ads]および[!D
 
 1. メインメニューで、**[!UICONTROL Manage]>[!UICONTROL Campaigns]**&#x200B;をクリックします。
 
-1. ターゲット制約の割り当てを解除する各キャンペーンの横にあるチェックボックスをオンにします。
+1. ターゲットの制約の割り当てを解除する各キャンペーンの横にあるチェックボックスをSelectします。
 
 1. 一括操作ツールバーで、**-[!UICONTROL Unassign]** > **[!UICONTROL Target Constraint]**&#x200B;をクリックします。
 
@@ -322,9 +322,9 @@ Search, Social, &amp; Commerceは、同期された[!DNL Google Ads]および[!D
 
 1. メインメニューで、**[!UICONTROL Manage]>[!UICONTROL Campaigns]**&#x200B;をクリックします。
 
-1. ラベル値を割り当てる各キャンペーンの横にあるチェックボックスをオンにします。
+1. ラベル値を割り当てる各キャンペーンの横にあるチェックボックスをSelectします。
 
-   複数の行を選択する際のヒントについては、「[複数の行を選択](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)」を参照してください。
+   複数行を選択する際のヒントについては、「[Select複数行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)」を参照してください。
 
 1. 一括操作ツールバーで、**+[!UICONTROL Assign]** > **[!UICONTROL Label Classification]**&#x200B;をクリックします。
 
@@ -354,13 +354,13 @@ Search, Social, &amp; Commerceは、同期された[!DNL Google Ads]および[!D
 
 1. メインメニューで、**[!UICONTROL Manage]>[!UICONTROL Campaigns]**&#x200B;をクリックします。
 
-1. ラベル値を削除する各キャンペーンの横にあるチェックボックスをオンにします。
+1. ラベル値を削除する各キャンペーンの横にあるチェックボックスをSelectします。
 
-   複数の行を選択する際のヒントについては、「[複数の行を選択](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)」を参照してください。
+   複数行を選択する際のヒントについては、「[Select複数行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)」を参照してください。
 
 1. 一括操作ツールバーで、**[!UICONTROL Unassign]** > **[!UICONTROL Label Classification]**&#x200B;をクリックします。
 
-1. 選択したエンティティから削除する各分類値の横にあるチェックボックスをオンにします。
+1. 選択したエンティティから削除するには、各分類値の横にあるチェックボックスをSelectします。
 
    割り当てられたすべての値を選択するには、**[!UICONTROL Select All]**&#x200B;をクリックします。 割り当てられた値をすべて選択解除するには、**[!UICONTROL Deselect All]**&#x200B;をクリックします。
 
@@ -444,7 +444,7 @@ Search, Social, &amp; Commerceは、同期された[!DNL Google Ads]および[!D
 
 1. メインメニューで、**[!UICONTROL Manage]** > **[!UICONTROL Campaigns]**&#x200B;をクリックします。
 
-1. 同期する各キャンペーンの名前の横にあるチェックボックスをオンにします。
+1. Select同期する各キャンペーンの名前の横にあるチェックボックス。
 
 1. 一括操作ツールバーで、**[!UICONTROL ... More Actions]** > **[!UICONTROL Sync]**&#x200B;をクリックします。
 

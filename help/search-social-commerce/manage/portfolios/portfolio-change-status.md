@@ -10,7 +10,7 @@ feature_v2:
     internal-label: Search Portfolios
   - id: ae57d55f-b168-5358-b114-c3974b1b3d77
     internal-label: Search Optimization
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '457'
 ht-degree: 0%
@@ -43,7 +43,7 @@ ht-degree: 0%
 
    * アクティブなポートフォリオを最適化（起動）するには：
 
-     1. **[!UICONTROL Optimized]**&#x200B;を選択します。
+     1. Select **[!UICONTROL Optimized]**。
 
      1. 確認メッセージで、**[!UICONTROL Update]**&#x200B;をクリックします。
 
@@ -52,7 +52,7 @@ ht-degree: 0%
      >[!NOTE]
      >
      >* ステータスを「最適化」に変更できるのは、ポートフォリオが既にアクティブで、少なくとも1つのアクティブな広告とキーワード/プレースメントを含む少なくとも1つのアクティブなキャンペーンが含まれている場合のみです。
-     >* ステータスを「最適化」に変更する前に、広告主のweb ページにコンバージョントラッキングタグを実装する必要があります。 さらに、ベースライン分析を実行することをお勧めします。
+     >* ステータスを「最適化」に変更する前に、広告主のweb ページにコンバージョントラッキングタグを実装する必要があります。 さらに、ベストプラクティスは、[&#x200B; ベースライン分析](portfolio-establish-baseline.md)を実行することです。
      >* 新しいポートフォリオを起動する場合は、開始日が今日またはそれ以降であることを確認してください。
      >* パフォーマンスが不安定であっても、最適化後1週目にポートフォリオを変更するのは避けてください。
      >* Search, Social, &amp; Commerceがポートフォリオの最適化を開始したら、今後のキャンペーン予算と（該当する場合）入札変更（該当する場合）をすべて管理します。 Search, Social, &amp; Commerceは、広告ネットワーク内から加えた変更を上書きします。
@@ -74,7 +74,7 @@ ht-degree: 0%
 
    * 1つ以上の非アクティブなポートフォリオを削除するには：
 
-     1. 削除する非アクティブな各ポートフォリオの横にあるチェックボックスをオンにします。
+     1. 削除する各非アクティブなポートフォリオの横にあるチェックボックスをSelectします。
 
      1. 一括操作ツールバーで、![削除](/help/search-social-commerce/assets/delete-new.png "削除")をクリックします。
 

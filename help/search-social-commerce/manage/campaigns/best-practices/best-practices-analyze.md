@@ -16,9 +16,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '255'
+source-wordcount: '240'
 ht-degree: 0%
 ---
 # レポートを分析して、キーワードとキャンペーン設定を調整する
@@ -31,7 +31,7 @@ ht-degree: 0%
 
 * コンテンツや市場の変化によってサイトのトラフィック価値が急速に変化する可能性があるため、キャンペーンからweb サイトを除外する際は慎重に検討する必要があります。
 
-キーワードとキャンペーンの設定を調整する方法について詳しくは、Search, Social, &amp; Commerce内から入手できる最適化ガイドの「ポートフォリオ」セクションの「ポートフォリオ戦略の調整」を参照してください。<!-- verify convention for referencing Optimization Guide here -->
+キーワードとキャンペーン設定の調整について詳しくは、「[&#x200B; ポートフォリオパフォーマンスの監視と管理](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md#growth-opportunities)」を参照してください。
 
 >[!TIP]
 >

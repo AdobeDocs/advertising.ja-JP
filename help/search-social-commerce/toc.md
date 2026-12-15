@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '2398'
+source-wordcount: '2420'
 ht-degree: 2%
 ---
 # Adobe Advertising Search, Social &amp; Commerce ガイド {#search-social-commerce}
@@ -80,14 +80,18 @@ ht-degree: 2%
   + [キャンペーンとポートフォリオの管理について](/help/search-social-commerce/manage/manage-about.md)
   + ポートフォリオ {#portfolios}
     + [ポートフォリオについて](/help/search-social-commerce/manage/portfolios/portfolio-about.md)
-    + [ポートフォリオグループの管理](/help/search-social-commerce/manage/portfolios/portfolio-group-manage.md)
+    + [ポートフォリオの立ち上げと管理の概要](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md)
     + [ポートフォリオの作成](/help/search-social-commerce/manage/portfolios/portfolio-create.md)
     + [ポートフォリオの複製](/help/search-social-commerce/manage/portfolios/portfolio-duplicate.md)
     + [ポートフォリオの詳細を編集](/help/search-social-commerce/manage/portfolios/portfolio-edit.md)
     + [バルクシートファイルを使用したポートフォリオ設定の一括編集](/help/search-social-commerce/manage/portfolios/portfolio-bulksheets.md)
     + [ポートフォリオ名の変更](/help/search-social-commerce/manage/portfolios/portfolio-rename.md)
-    + [ポートフォリオのステータスの変更](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)
     + [Portfolioの設定](/help/search-social-commerce/manage/portfolios/portfolio-settings.md)
+    + [ポートフォリオパフォーマンスのベースラインの確立](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md)
+    + [ポートフォリオのステータスの変更](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)
+    + [ポートフォリオパフォーマンスの監視と管理](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md)
+    + [ポートフォリオの自動入札サイクル](/help/search-social-commerce/manage/portfolios/portfolio-automated-bid-cycles.md)
+    + [ポートフォリオグループの管理](/help/search-social-commerce/manage/portfolios/portfolio-group-manage.md)
     + [[!UICONTROL Portfolios] ビューからシミュレーションを実行してダウンロードします](/help/search-social-commerce/manage/portfolios/portfolio-create-simulation.md)
     + [[!UICONTROL Portfolios] ビューでのパフォーマンス グラフの表示](/help/search-social-commerce/manage/portfolios/portfolio-view-performance-graph.md)
     + [ポートフォリオパフォーマンスの詳細の表示](/help/search-social-commerce/manage/portfolios/portfolio-details.md)
