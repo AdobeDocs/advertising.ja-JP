@@ -27,13 +27,13 @@ ht-degree: 0%
 
 ポートフォリオを立ち上げた後、実際のパフォーマンスと予測パフォーマンスを継続的に監視し、トレンドを分析し、必要に応じて設定を調整します。 Service level agreementによっては、Adobeアカウントチーム、エージェンシーチーム、広告主がこれらのタスクを実行します。
 
-使用可能な最適化制御は、ポートフォリオの種類とキャンペーン入札戦略によって異なります。 機能の適用性については、「[ ポートフォリオについて](portfolio-about.md)」を参照してください。 実行時間については、「[ ポートフォリオの自動入札サイクル ](portfolio-automated-bid-cycles.md)」を参照してください。
+使用可能な最適化制御は、ポートフォリオの種類とキャンペーン入札戦略によって異なります。 機能の適用性については、「[&#x200B; ポートフォリオについて](portfolio-about.md)」を参照してください。 実行時間については、「[&#x200B; ポートフォリオの自動入札サイクル &#x200B;](portfolio-automated-bid-cycles.md)」を参照してください。
 
 ## パフォーマンスの問題の監視 {#monitor-issues}
 
 アカウント、キャンペーン、ポートフォリオに関する現在または潜在的な問題について、カスタムアラートを毎日確認します。 アラートがトリガーされると、指定された受信者にメール通知が送信され、アラートが[!UICONTROL Custom Alerts] パネルの[!UICONTROL Triggered Alerts] ビューに表示されます。
 
-コンバージョンなしの高コストや、無コストのアクティブなキャンペーンなど、目標に関連する条件のアラートを設定します。 評価期間を選択する際に、通常のレポートとアトリビューションの遅延を考慮します。 アラートは、原因ではなく条件を識別します。 「[ カスタムアラートの管理](/help/search-social-commerce/common-tasks/alerts-manage.md)」を参照してください。
+コンバージョンなしの高コストや、無コストのアクティブなキャンペーンなど、目標に関連する条件のアラートを設定します。 評価期間を選択する際に、通常のレポートとアトリビューションの遅延を考慮します。 アラートは、原因ではなく条件を識別します。 「[&#x200B; カスタムアラートの管理](/help/search-social-commerce/common-tasks/alerts-manage.md)」を参照してください。
 
 ## 実際のパフォーマンスの監視 {#monitor-actual}
 
@@ -41,9 +41,9 @@ ht-degree: 0%
 
 ### Portfolio パフォーマンス
 
-* [!UICONTROL Portfolios] ビューを使用してポートフォリオを比較し、広告ネットワーク、アカウント、キャンペーン、子エンティティをドリルダウンします。 ポートフォリオグループを使用して、組み合わせたパフォーマンスを表示します。 「[ ポートフォリオについて](portfolio-about.md)」および「[ ポートフォリオグループの管理](portfolio-group-manage.md)」を参照してください。
+* [!UICONTROL Portfolios] ビューを使用してポートフォリオを比較し、広告ネットワーク、アカウント、キャンペーン、子エンティティをドリルダウンします。 ポートフォリオグループを使用して、組み合わせたパフォーマンスを表示します。 「[&#x200B; ポートフォリオについて](portfolio-about.md)」および「[&#x200B; ポートフォリオグループの管理](portfolio-group-manage.md)」を参照してください。
 
-* ポートフォリオの詳細を確認し、実際の指標と予測される指標、モデルの精度、ターゲットと実際の費用を比較できます。 「[ ポートフォリオパフォーマンスの詳細を表示](portfolio-details.md)」を参照してください。
+* ポートフォリオの詳細を確認し、実際の指標と予測される指標、モデルの精度、ターゲットと実際の費用を比較できます。 「[&#x200B; ポートフォリオパフォーマンスの詳細を表示](portfolio-details.md)」を参照してください。
 
 * 設定可能な「[[!UICONTROL Portfolio Report]](/help/search-social-commerce/reports/management/basic-advanced/portfolio-report.md)」を実行して結果を時系列で比較し、目標にコンバージョン指標を含めます。
 
@@ -73,7 +73,7 @@ CPC キャンペーンを実施しているポートフォリオの場合、イ�
 
 Portfolioのシミュレーションでは、現在の支出目標と、より低く、より高い目標で期待されるトラフィックと客観的価値を推定します。 少なくとも週に1回、毎週のシミュレーションを確認し、カスタムシミュレーションを使用して、支出戦略やその他の設定の変更を適用する前に評価します。
 
-「[ シミュレーションについて](/help/search-social-commerce/plan/simulations/simulation-about.md)」および「[ シミュレーションを実行して[!UICONTROL Portfolios] ビュー](portfolio-create-simulation.md)からダウンロードする」を参照してください。
+「[&#x200B; シミュレーションについて](/help/search-social-commerce/plan/simulations/simulation-about.md)」および「[&#x200B; シミュレーションを実行して[!UICONTROL Portfolios] ビュー](portfolio-create-simulation.md)からダウンロードする」を参照してください。
 
 ### モデル精度 {#model-accuracy}
 
@@ -84,7 +84,7 @@ Portfolioのシミュレーションでは、現在の支出目標と、より�
 | コスト | 10% | 実際の支出は、予測された支出の90%～110%です。 |
 | 収益 | 15% | 実際の売上は、売上予測の85～115%に達しています。 |
 
-より大きな偏差を調査する： 「[ ポートフォリオパフォーマンスの詳細を表示](portfolio-details.md)」で、ポートフォリオのモデル精度の傾向と、その下にある入札単位の予測と履歴を確認します。 広告主レベル「[[!UICONTROL Forecast Accuracy Report]](/help/search-social-commerce/reports/management/model-accuracy/forecast-accuracy-report.md)」では、ポートフォリオ間の日次の予測精度を比較できます。
+より大きな偏差を調査する： 「[&#x200B; ポートフォリオパフォーマンスの詳細を表示](portfolio-details.md)」で、ポートフォリオのモデル精度の傾向と、その下にある入札単位の予測と履歴を確認します。 広告主レベル「[[!UICONTROL Forecast Accuracy Report]](/help/search-social-commerce/reports/management/model-accuracy/forecast-accuracy-report.md)」では、ポートフォリオ間の日次の予測精度を比較できます。
 
 ### ポートフォリオをまたいだ予算配分
 
@@ -92,7 +92,7 @@ Portfolioのシミュレーションでは、現在の支出目標と、より�
 
 ## ポートフォリオ戦略の調整 {#adjust-strategies}
 
-実際のパフォーマンスと予測パフォーマンス、変化するビジネス目標、市場の状況をもとに、調整が必要な設定を決定します。 手順については、「[ ポートフォリオを編集](portfolio-edit.md)」を参照してください。
+実際のパフォーマンスと予測パフォーマンス、変化するビジネス目標、市場の状況をもとに、調整が必要な設定を決定します。 手順については、「[&#x200B; ポートフォリオを編集](portfolio-edit.md)」を参照してください。
 
 ### シミュレーションを使用した予算の調整 {#adjust-budget}
 
@@ -110,11 +110,11 @@ Portfolioのシミュレーションでは、現在の支出目標と、より�
 
 ビジネスの優先順位が変更されたときに指標を追加または削除します。 コンバージョン前の指標は、収益性の高いテール条件の価値を特定するのに役立ちます。利用可能なコンバージョン前データをAdobeアカウントチームと共有して分析します。 該当する場合は、目標のクリック値を調整して、コンバージョンに対するクリックの重みを変更します。
 
-「[目標を編集](/help/search-social-commerce/goals/objectives/objective-edit.md)」を参照してください。 ポートフォリオに別の目的を割り当てるには、「[ ポートフォリオを編集](portfolio-edit.md)」を参照してください。
+「[目標を編集](/help/search-social-commerce/goals/objectives/objective-edit.md)」を参照してください。 ポートフォリオに別の目的を割り当てるには、「[&#x200B; ポートフォリオを編集](portfolio-edit.md)」を参照してください。
 
 ### モデリングパラメーターの調整 {#adjust-modeling}
 
-学習、半減期、日付の除外事項に関する背景については、「[ ポートフォリオについて](portfolio-about.md#forecasting-models)」を参照してください。 設定の詳細については、Search, Social, &amp; Commerce内から入手できる最適化ガイドを使用してください。
+学習、半減期、日付の除外事項に関する背景については、「[&#x200B; ポートフォリオについて](portfolio-about.md#forecasting-models)」を参照してください。 設定の詳細については、Search, Social, &amp; Commerce内から入手できる最適化ガイドを使用してください。
 
 #### 学習とインプレッションのゼロ露出
 
@@ -182,7 +182,7 @@ Portfolioのシミュレーションでは、現在の支出目標と、より�
 >* [!DNL Google Ads]および[!DNL Microsoft Advertising] キャンペーンでは、キーワードの一致タイプを変更すると、既存のキーワードが削除され、新しいキーワードが作成されます。
 >* 従来のキーワードレベルの最適化では、新しい入札単位をテストできるように、入札単位を追加するか一致タイプを変更した後、学習を有効にし、インプレッションの露出をゼロにすることを検討してください。
 
-手順については、「[ キーワードの管理](/help/search-social-commerce/manage/keywords/keyword-manage.md)」を参照してください。
+手順については、「[&#x200B; キーワードの管理](/help/search-social-commerce/manage/keywords/keyword-manage.md)」を参照してください。
 
 #### 否定的なキーワードを追加
 
@@ -210,7 +210,7 @@ Portfolioのシミュレーションでは、現在の支出目標と、より�
 
 「[[!UICONTROL Geo Distribution Report]](/help/search-social-commerce/reports/management/basic-advanced/geo-distribution-report.md)」を使用して、コンバージョンのパフォーマンスが高い地域を特定します。 例えば、ある施策がカリフォルニア州でよりコンバージョン率が大幅に向上した場合、その地域により焦点を絞ったターゲティングを検討します。
 
-キャンペーン設定と、サポートされている場合は広告グループ設定を使用して、地理的ターゲットを更新します。 適用可能な広告グループの設定は、キャンペーンの設定を上書きします。 「[ キャンペーンの管理](/help/search-social-commerce/manage/campaigns/campaign-manage.md)」を参照してください。
+キャンペーン設定と、サポートされている場合は広告グループ設定を使用して、地理的ターゲットを更新します。 適用可能な広告グループの設定は、キャンペーンの設定を上書きします。 「[&#x200B; キャンペーンの管理](/help/search-social-commerce/manage/campaigns/campaign-manage.md)」を参照してください。
 
 >[!CAUTION]
 >
@@ -220,13 +220,13 @@ Portfolioのシミュレーションでは、現在の支出目標と、より�
 
 参照ドメインと使用可能なコンバージョンデータを評価するには、「[[!UICONTROL Domain Referral Report]](/help/search-social-commerce/reports/management/basic-advanced/domain-referral-report.md)」を使用します。 広告ネットワークのパートナーサイトや特定のweb サイトが、コンバージョンなしでトラフィックを継続的に生成している場合は、該当するキャンペーンや広告グループのコントロールを使用して、そのサイトを除外することを検討してください。
 
-コンテンツや市場の状況によってサイトの価値が急速に変化する可能性があるため、サイトを除外する際は慎重に行う必要があります。 使用可能な設定については、「[ キャンペーンの管理](/help/search-social-commerce/manage/campaigns/campaign-manage.md)」を参照してください。
+コンテンツや市場の状況によってサイトの価値が急速に変化する可能性があるため、サイトを除外する際は慎重に行う必要があります。 使用可能な設定については、「[&#x200B; キャンペーンの管理](/help/search-social-commerce/manage/campaigns/campaign-manage.md)」を参照してください。
 
 >[!MORELIKETHIS]
 >
->* [ ポートフォリオについて](portfolio-about.md)
->* [ ポートフォリオの起動と管理の概要](portfolio-launch-manage.md)
->* [ ポートフォリオの編集](portfolio-edit.md)
->* [ ポートフォリオパフォーマンスの詳細を表示](portfolio-details.md)
->* [ シミュレーションを[!UICONTROL Portfolios] ビューから実行してダウンロード ](portfolio-create-simulation.md)
->* [ カスタムアラートの管理](/help/search-social-commerce/common-tasks/alerts-manage.md)
+>* [&#x200B; ポートフォリオについて](portfolio-about.md)
+>* [&#x200B; ポートフォリオの起動と管理の概要](portfolio-launch-manage.md)
+>* [&#x200B; ポートフォリオの編集](portfolio-edit.md)
+>* [&#x200B; ポートフォリオパフォーマンスの詳細を表示](portfolio-details.md)
+>* [&#x200B; シミュレーションを[!UICONTROL Portfolios] ビューから実行してダウンロード &#x200B;](portfolio-create-simulation.md)
+>* [&#x200B; カスタムアラートの管理](/help/search-social-commerce/common-tasks/alerts-manage.md)

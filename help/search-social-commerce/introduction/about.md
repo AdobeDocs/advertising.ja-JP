@@ -45,7 +45,7 @@ Search, Social, &amp; Commerceに加えて、入札の最適化に対するア�
 
 役割に応じて、ポートフォリオパフォーマンスシミュレーションを表示できる場合があります。このシミュレーションでは、予測モデリングを使用して最適な支出ポイントを特定し、詳細な予測精度レポートを表示します。 すべてのユーザーは、「予算分配の推奨」ツールを使用して、ポートフォリオ全体で最適な予算配分を特定できます。
 
-詳しくは、「[ ポートフォリオについて](/help/search-social-commerce/manage/portfolios/portfolio-about.md)」および「[ ポートフォリオの起動と管理の概要](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md)」を参照してください。
+詳しくは、「[&#x200B; ポートフォリオについて](/help/search-social-commerce/manage/portfolios/portfolio-about.md)」および「[&#x200B; ポートフォリオの起動と管理の概要](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md)」を参照してください。
 
 ## 広告管理インターフェイス
 
@@ -65,7 +65,7 @@ Search, Social, &amp; Commerceは、広告ネットワークをまたいだ包�
 
   * ポートフォリオでは、規範的なインサイトにより、パフォーマンスを向上させるために利用できる、視覚的で実用的なデータも提供されます。
 
-様々な広告ネットワークと広告タイプのサポートについて詳しくは、「[ サポートされているインベントリ ](/help/search-social-commerce/introduction/supported-inventory.md)」を参照してください。
+様々な広告ネットワークと広告タイプのサポートについて詳しくは、「[&#x200B; サポートされているインベントリ &#x200B;](/help/search-social-commerce/introduction/supported-inventory.md)」を参照してください。
 
 ## Adobe CX Enterpriseのソリューションやサービスとの統合
 
@@ -83,5 +83,5 @@ Adobe Advertisingでは、web サイトにリンクする広告のオンライ�
 
 >[!MORELIKETHIS]
 >
->* [ サポートされているインベントリ ](supported-inventory.md)
+>* [&#x200B; サポートされているインベントリ &#x200B;](supported-inventory.md)
 >* [Adobe CX Enterprise ソリューションおよびサービスとの統合](integrations.md)

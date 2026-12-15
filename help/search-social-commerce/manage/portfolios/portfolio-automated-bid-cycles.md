@@ -48,13 +48,13 @@ Search, Social, &amp; Commerceは、以下のタイミングで、最適化さ�
 
 [!UICONTROL Enable Intraday Model And Optimize]を持つ従来のキーワードレベルのポートフォリオの場合、[!DNL Google Ads]および[!DNL Microsoft Advertising]のキャンペーン予算に必要な変更は、正午まで待つのではなく、1時間後に実行されます。 例えば、10:30に変更を行うと、11:00に予算調整が行われる場合があります。
 
-ハイブリッドポートフォリオでは、キャンペーン予算を1日に複数回調整する個別の[!UICONTROL Enable Intraday Pacing] オプションがあります。 これは、従来の日中の入札実行スケジュールではありません。 適用性と両方のオプションの概要については、「[ ポートフォリオについて](portfolio-about.md#intraday-bidding)」を参照してください。
+ハイブリッドポートフォリオでは、キャンペーン予算を1日に複数回調整する個別の[!UICONTROL Enable Intraday Pacing] オプションがあります。 これは、従来の日中の入札実行スケジュールではありません。 適用性と両方のオプションの概要については、「[&#x200B; ポートフォリオについて](portfolio-about.md#intraday-bidding)」を参照してください。
 
-「[ ポートフォリオの変更履歴と入札変更履歴を表示](portfolio-view-change-history.md)」を使用して、入札変更を確認できます。
+「[&#x200B; ポートフォリオの変更履歴と入札変更履歴を表示](portfolio-view-change-history.md)」を使用して、入札変更を確認できます。
 
 >[!MORELIKETHIS]
 >
->* [ ポートフォリオについて](portfolio-about.md)
+>* [&#x200B; ポートフォリオについて](portfolio-about.md)
 >* [Portfolio設定](portfolio-settings.md)
->* [ ポートフォリオの変更履歴と入札変更履歴を表示](portfolio-view-change-history.md)
->* [ ポートフォリオパフォーマンスの監視と管理](portfolio-monitor-manage-performance.md)
+>* [&#x200B; ポートフォリオの変更履歴と入札変更履歴を表示](portfolio-view-change-history.md)
+>* [&#x200B; ポートフォリオパフォーマンスの監視と管理](portfolio-monitor-manage-performance.md)

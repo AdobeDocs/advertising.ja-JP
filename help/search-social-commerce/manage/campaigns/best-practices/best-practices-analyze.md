@@ -31,7 +31,7 @@ ht-degree: 0%
 
 * コンテンツや市場の変化によってサイトのトラフィック価値が急速に変化する可能性があるため、キャンペーンからweb サイトを除外する際は慎重に検討する必要があります。
 
-キーワードとキャンペーン設定の調整について詳しくは、「[ ポートフォリオパフォーマンスの監視と管理](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md#growth-opportunities)」を参照してください。
+キーワードとキャンペーン設定の調整について詳しくは、「[&#x200B; ポートフォリオパフォーマンスの監視と管理](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md#growth-opportunities)」を参照してください。
 
 >[!TIP]
 >
