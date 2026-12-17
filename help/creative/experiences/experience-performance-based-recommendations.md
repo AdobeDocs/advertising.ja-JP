@@ -17,9 +17,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f89723691b6140a47782006518a8d49f1598ca09
+source-git-commit: 273269b586b491c3891d9d28b89615223611f0a5
 workflow-type: tm+mt
-source-wordcount: '1202'
+source-wordcount: '1182'
 ht-degree: 0%
 ---
 # 標準的な広告のパフォーマンスベースのレコメンデーション
@@ -36,7 +36,7 @@ ht-degree: 0%
 
 ## 対象 {#availability}
 
-アカウントで&#x200B;**[!UICONTROL Recommendations]**&#x200B;機能を有効にする必要があります。 **[!UICONTROL Recommendations]**&#x200B;列は、**[!UICONTROL Metrics]**&#x200B;が有効であるかどうかを問わず、この機能にアクセスできるユーザーに対して、**[!UICONTROL Experiences]**&#x200B;のカード ビューとテーブル ビューの両方で利用できます。
+Adobe アカウントチームに連絡して、**[!UICONTROL Recommendations]**&#x200B;機能をオプトインしてください。
 
 レコメンデーションベースの広告ジェネレーションは、柔軟性に優れたHTML 5のディスプレイクリエイターが利用できます。 決定木ターゲティングを使用するエクスペリエンスの場合、選択したバンドルには、少なくとも1つの柔軟なクリエイティブが含まれている必要があります。 決定木ターゲティングのないエクスペリエンスの場合、選択したクリエイティブは柔軟である必要があります。
 

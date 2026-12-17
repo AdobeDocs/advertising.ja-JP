@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 44bb4cdb1d132bbc25e39f8b63efea3a507dff40
+source-git-commit: 273269b586b491c3891d9d28b89615223611f0a5
 workflow-type: tm+mt
-source-wordcount: '2126'
+source-wordcount: '2188'
 ht-degree: 0%
 ---
 # [!DNL Creative] 2.0の新機能
@@ -35,6 +35,7 @@ ht-degree: 0%
 
 | 日付 | 機能 | 説明 | 詳細 |
 | ---- | ------- | ----------- | -------------------- |
+| 2026年11月19日（PT） | 標準的な広告のパフォーマンスベースのレコメンデーション | （Beta機能） [!UICONTROL Experiences]の[!UICONTROL Recommendations]列の標準広告に対するパフォーマンスベースの提案を確認します。 レコメンデーションをダウンロードするか、[!UICONTROL Ad Variations Generator]を使用して、対象となる柔軟なHTML5 ディスプレイクリエイティブのバリエーションを作成し、新しい広告を保存してエクスペリエンスに割り当てます。<br><br>この機能を使用するには、Adobe アカウントチームにお問い合わせください。 | 「[標準広告に関するパフォーマンスベースの推奨事項](/help/creative/experiences/experience-performance-based-recommendations.md)」を参照してください。 |
 | 2026年11月6日（PT） | 新しい[!DNL Creative Library] ユーザーインターフェイス | サードパーティ広告サーバーでホストされている1つ以上のクリエイターの広告タグを、人身売買シートを使用して読み込めるようになりました。 従来のユーザーインターフェイスでは、引き続き、単一のサードパーティクリエイティブの広告タグの入力をサポートしています。 | 「[&#x200B; クリエイティブライブラリについて](/help/creative/creative-libraries/creative-libraries-about.md)」および「[標準クリエイティブをクリエイティブライブラリに追加](/help/creative/creative-libraries/creative-add-standard.md)」を参照してください。 |
 | 2026年11月4日（PT） | [!DNL Creative Studio] | （もはやベータ版ではありません） AIを活用して、既存の静的なディスプレイ広告画像またはテキストプロンプトからディスプレイ広告テンプレートを生成します。 | 「[[!UICONTROL Creative Studio]](/help/creative/creative-studio/creative-studio-manage-templates.md)の広告テンプレートの管理」を参照してください。 |
 | 2026年10月28日（PT） | AIを活用した意思決定ツリーエディター | （Betaの機能） AIを利用したエディターを使用して、決定木ターゲティングでエクスペリエンスを作成および編集できるようになりました。 自然言語による会話で必要なターゲティング構造や変更を記述し、結果の決定ツリーを確認します。 キャンバスを直接編集して、ターゲットノードの管理、クリエイティブバンドルの割り当て、クリエイティブの最適化、スケジューリング、トラッキング URLの設定を行うこともできます。 AI駆動のエディターがデフォルトで開き、手動エディターは引き続き使用できます。 | 「[決定木レイアウト &#x200B;](/help/creative/experiences/experience-decision-tree.md)」、「[&#x200B; ターゲティングでエクスペリエンスを作成](/help/creative/experiences/experience-create-targeting.md)」、「[&#x200B; ターゲティングでエクスペリエンスを編集](/help/creative/experiences/experience-edit-targeting.md)」を参照してください。 |
