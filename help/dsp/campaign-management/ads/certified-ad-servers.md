@@ -18,7 +18,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 424bac9295474bd7b7ce34e5fa7b644b96902c60
+source-git-commit: 0b7806f8c36e6768d26e8b686ff59f658dc4ecf5
 workflow-type: tm+mt
 source-wordcount: '364'
 ht-degree: 0%
@@ -34,7 +34,7 @@ ht-degree: 0%
 | [!DNL Adform] | X | X | | X | |
 | [!DNL ADITION Technologies] | | X | | | |
 | [!DNL ADman Media] | X | | | | |
-| [!DNL Adobe Advertising Creative] | X |  | | X | |
+| [!DNL Adobe Advertising Creative] |  | X | | X | |
 | [!DNL ADventori] | | X | | | |
 | [!DNL Artsai] | | X | | X | |
 | [!DNL Atlas] | | | | X | |
