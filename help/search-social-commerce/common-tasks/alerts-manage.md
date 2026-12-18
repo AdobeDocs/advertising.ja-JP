@@ -31,7 +31,7 @@ ht-degree: 0%
 
 パフォーマンスの問題とアカウント設定のギャップを特定するには、次の例を使用します。 サンプルのしきい値をビジネスに適した値に置き換え、目標を表すコンバージョン指標を選択します。
 
-[!UICONTROL Alert me when]で使用可能な列は、広告主と[!UICONTROL What entity to monitor?]で選択されたエンティティによって異なります。 そのエンティティで使用可能な列と演算子のみを使用します。 CPA、ROI、トラッキング比率などの計算された指標の場合は、既存の指標を選択するか、最初に[ カスタム指標を作成し](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-create.md)条件リストに表示されることを確認します。 アラート条件に数式を直接入力することはできません。
+[!UICONTROL Alert me when]で使用可能な列は、広告主と[!UICONTROL What entity to monitor?]で選択されたエンティティによって異なります。 そのエンティティで使用可能な列と演算子のみを使用します。 CPA、ROI、トラッキング比率などの計算された指標の場合は、既存の指標を選択するか、最初に[&#x200B; カスタム指標を作成し](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-create.md)条件リストに表示されることを確認します。 アラート条件に数式を直接入力することはできません。
 
 アラート内のすべての条件は、ANDを使用して結合されます。 複数の条件のいずれかが満たされたときにアラートをトリガーするには、各条件に対して個別のアラートテンプレートを作成します。
 
@@ -56,7 +56,7 @@ ht-degree: 0%
 
 ## [!UICONTROL Custom Alerts] ビュー
 
-[!UICONTROL Custom Alerts] パネルを開くには、右上の![ カスタムアラート ](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ")をクリックします。
+[!UICONTROL Custom Alerts] パネルを開くには、右上の![&#x200B; カスタムアラート &#x200B;](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ")をクリックします。
 
 [!UICONTROL Custom Alerts] パネルには、[!UICONTROL Alert Templates] ビューが含まれています。このビューには、アカウント用に作成されたすべてのアラートテンプレートが一覧表示され、そこからアラートテンプレートを作成、編集、一時停止、再アクティブ化および削除できます。 [!UICONTROL Triggered Alerts] ビューには、生成されたアラート インスタンスが一覧表示されます。
 
@@ -80,7 +80,7 @@ ht-degree: 0%
 
 ## トリガーされたアラートの表示 {#alert-view}
 
-1. 任意のページの右上にある「![ カスタムアラート ](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ")」をクリックします。
+1. 任意のページの右上にある「![&#x200B; カスタムアラート &#x200B;](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ")」をクリックします。
 
 1. 「**[!UICONTROL Triggered Alerts]**」タブをクリックします。
 
@@ -88,11 +88,11 @@ ht-degree: 0%
 
 ## カスタムアラートテンプレートの表示 {#alert-template-view}
 
-1. 任意のページの右上にある「![ カスタムアラート ](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ")」をクリックすると、[!UICONTROL Alert Templates] タブが開きます。
+1. 任意のページの右上にある「![&#x200B; カスタムアラート &#x200B;](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ")」をクリックすると、[!UICONTROL Alert Templates] タブが開きます。
 
 1. （オプション）リストをフィルタリングして、特定のエンティティタイプのアラートを含めるか、テンプレート名内のテキスト文字列を検索します。 検索クエリでは、大文字と小文字は区別されません。
 
-1. （オプション）アラートテンプレートのすべての条件を表示するには、条件の数をクリックします（![ カスタムアラート条件の例ボタン ](/help/search-social-commerce/assets/custom-alert-criteria.png " カスタムアラート条件の例ボタン ")など）。
+1. （オプション）アラートテンプレートのすべての条件を表示するには、条件の数をクリックします（![&#x200B; カスタムアラート条件の例ボタン &#x200B;](/help/search-social-commerce/assets/custom-alert-criteria.png " カスタムアラート条件の例ボタン ")など）。
 
 ## カスタムアラートテンプレートの作成 {#alert-template-create}
 
@@ -100,23 +100,23 @@ ht-degree: 0%
 
 1. 次のいずれかの操作を行います。
 
-   * 任意のページの右上で、![ カスタムアラート ](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ") > **[!UICONTROL Create Custom Alert]**&#x200B;をクリックします。
+   * 任意のページの右上で、![&#x200B; カスタムアラート &#x200B;](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ") > **[!UICONTROL Create Custom Alert]**&#x200B;をクリックします。
 
-   * 任意のページの右上にある「![ カスタムアラート ](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ") > **[!UICONTROL View Custom Alerts]**」をクリックすると、「[!UICONTROL Alert Templates]」タブが開きます。 **[!UICONTROL Create Alert]**&#x200B;をクリックします。
+   * 任意のページの右上にある「![&#x200B; カスタムアラート &#x200B;](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ") > **[!UICONTROL View Custom Alerts]**」をクリックすると、「[!UICONTROL Alert Templates]」タブが開きます。 **[!UICONTROL Create Alert]**&#x200B;をクリックします。
 
-1. [!UICONTROL Create Custom Alert] フォームで、[ アラート設定](#alert-template-settings)を指定します：**[!UICONTROL Alert name]**、**[!UICONTROL What entity to monitor?]**、**[!UICONTROL Alert me when]**、**[!UICONTROL Data Window]**、および&#x200B;**[!UICONTROL Notify me]**。
+1. [!UICONTROL Create Custom Alert] フォームで、[&#x200B; アラート設定](#alert-template-settings)を指定します：**[!UICONTROL Alert name]**、**[!UICONTROL What entity to monitor?]**、**[!UICONTROL Alert me when]**、**[!UICONTROL Data Window]**、および&#x200B;**[!UICONTROL Notify me]**。
 
 1. **[!UICONTROL Create Alert]**&#x200B;をクリックします。
 
 ## カスタムアラートテンプレートの編集 {#alert-template-edit}
 
-1. 右上の「![ カスタムアラート ](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ") > **[!UICONTROL View Custom Alerts]**」をクリックすると、「[!UICONTROL Alert Templates]」タブが開きます。
+1. 右上の「![&#x200B; カスタムアラート &#x200B;](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ") > **[!UICONTROL View Custom Alerts]**」をクリックすると、「[!UICONTROL Alert Templates]」タブが開きます。
 
 1. （オプション）リストをフィルタリングして、特定のエンティティタイプのアラートを含めるか、テンプレート名内のテキスト文字列を検索します。 検索クエリでは、大文字と小文字は区別されません。
 
 1. テンプレート名の横にある「![編集](/help/search-social-commerce/assets/edit-new.png "編集")」をクリックします。
 
-1. [!UICONTROL Edit Custom Alert] フォームで、**[!UICONTROL Alert name]**&#x200B;と&#x200B;**[!UICONTROL Alert me when]**、**[!UICONTROL Data Window]**、**[!UICONTROL Notify me]**&#x200B;の設定を含む[ アラート設定](#alert-template-settings)を編集します。
+1. [!UICONTROL Edit Custom Alert] フォームで、**[!UICONTROL Alert name]**&#x200B;と&#x200B;**[!UICONTROL Alert me when]**、**[!UICONTROL Data Window]**、**[!UICONTROL Notify me]**&#x200B;の設定を含む[&#x200B; アラート設定](#alert-template-settings)を編集します。
 
    アラートテンプレートの編集時に、監視対象エンティティのタイプを変更することはできません。
 
@@ -124,7 +124,7 @@ ht-degree: 0%
 
 ## カスタムアラートテンプレートの一時停止 {#alert-template-pause}
 
-1. 右上の「![ カスタムアラート ](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ") > **[!UICONTROL View Custom Alerts]**」をクリックすると、「[!UICONTROL Alert Templates]」タブが開きます。
+1. 右上の「![&#x200B; カスタムアラート &#x200B;](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ") > **[!UICONTROL View Custom Alerts]**」をクリックすると、「[!UICONTROL Alert Templates]」タブが開きます。
 
 1. （オプション）リストをフィルタリングして、特定のエンティティタイプのアラートを含めるか、テンプレート名内のテキスト文字列を検索します。 検索クエリでは、大文字と小文字は区別されません。
 
@@ -132,7 +132,7 @@ ht-degree: 0%
 
 ## カスタムアラートテンプレートのアクティベーション {#alert-template-activate}
 
-1. 右上の「![ カスタムアラート ](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ") > **[!UICONTROL View Custom Alerts]**」をクリックすると、「[!UICONTROL Alert Templates]」タブが開きます。
+1. 右上の「![&#x200B; カスタムアラート &#x200B;](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ") > **[!UICONTROL View Custom Alerts]**」をクリックすると、「[!UICONTROL Alert Templates]」タブが開きます。
 
 1. （オプション）リストをフィルタリングして、特定のエンティティタイプのアラートを含めるか、テンプレート名内のテキスト文字列を検索します。 検索クエリでは、大文字と小文字は区別されません。
 
@@ -142,7 +142,7 @@ ht-degree: 0%
 
 削除できるのは、作成したアラートテンプレートのみです。
 
-1. 右上の「![ カスタムアラート ](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ") > **[!UICONTROL View Custom Alerts]**」をクリックすると、「[!UICONTROL Alert Templates]」タブが開きます。
+1. 右上の「![&#x200B; カスタムアラート &#x200B;](/help/search-social-commerce/assets/custom-alert.png " カスタムアラート ") > **[!UICONTROL View Custom Alerts]**」をクリックすると、「[!UICONTROL Alert Templates]」タブが開きます。
 
 1. （オプション）リストをフィルタリングして、特定のエンティティタイプのアラートを含めるか、テンプレート名内のテキスト文字列を検索します。 検索クエリでは、大文字と小文字は区別されません。
 
