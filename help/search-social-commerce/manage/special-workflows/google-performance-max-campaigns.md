@@ -25,7 +25,7 @@ ht-degree: 0%
 
 [!DNL Google Ads] パフォーマンスの最大キャンペーンでは、広告グループ、広告、キーワードを設定していません。 代わりに、キャンペーン設定内で、見出し、説明、アップロードされた画像、ロゴ、および[!DNL YouTube videos]を含む1つ以上のアセットグループを指定します。 [!DNL Google Ads]は、チャネル （[!DNL YouTube]、[!DNL Gmail]、または[!DNL Search]など）に基づいて、アセットを自動的に組み合わせて広告を配信します。
 
-パフォーマンス データを表およびトレンドチャート形式で表示する既存のパフォーマンスの最大キャンペーンは、[!UICONTROL Manage] > [!UICONTROL Campaigns] ビューで表示できます。 キャンペーンレベルのパフォーマンスデータは、レポートおよびAdobe Analyticsでも利用できます（[Analyticsとの統合](/help/integrations/analytics/overview.md)を持つ広告主向け）。 アセットグループのパフォーマンスデータは、「[[!UICONTROL Google Asset Group Performance Report]](/help/search-social-commerce/reports/management/specialty/google-asset-group-performance-report.md)」で利用できます。 パフォーマンスの最大キャンペーンのパフォーマンスデータを[!DNL Analytics]で表示するには、キャンペーンで[&#x200B; アップグレードされたAMO ID トラッキングコード &#x200B;](https://experienceleague.adobe.com/ja/docs/analytics/components/dimensions/amo-id#dimension-items) （キャンペーン IDと広告グループ IDをトラッキング）を使用する必要があります。
+パフォーマンス データを表およびトレンドチャート形式で表示する既存のパフォーマンスの最大キャンペーンは、[!UICONTROL Manage] > [!UICONTROL Campaigns] ビューで表示できます。 キャンペーンレベルのパフォーマンスデータは、レポートおよびAdobe Analyticsでも利用できます（[Analyticsとの統合](/help/integrations/analytics/overview.md)を持つ広告主向け）。 アセットグループのパフォーマンスデータは、「[[!UICONTROL Google Asset Group Performance Report]](/help/search-social-commerce/reports/management/specialty/google-asset-group-performance-report.md)」で利用できます。 パフォーマンスの最大キャンペーンのパフォーマンスデータを[!DNL Analytics]で表示するには、キャンペーンで[ アップグレードされたAMO ID トラッキングコード ](https://experienceleague.adobe.com/en/docs/analytics/components/dimensions/amo-id#dimension-items) （キャンペーン IDと広告グループ IDをトラッキング）を使用する必要があります。
 
 >[!NOTE]
 >
@@ -37,7 +37,7 @@ ht-degree: 0%
 
 パフォーマンスの最大キャンペーンは、[!UICONTROL Manage] > [!UICONTROL Campaigns] ビューから個別に設定できます。
 
-1. [&#x200B; 「[!UICONTROL Basic Settings]」タブで&#x200B;**[!UICONTROL Campaign Type]**&#x200B;を&#x200B;**[!UICONTROL Performance Max]**&#x200B;に設定してキャンペーン &#x200B;](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-create)を作成します。
+1. [ 「[!UICONTROL Basic Settings]」タブで&#x200B;**[!UICONTROL Campaign Type]**&#x200B;を&#x200B;**[!UICONTROL Performance Max]**&#x200B;に設定してキャンペーン ](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-create)を作成します。
 
    [!UICONTROL Campaign Details]、[!UICONTROL Budget Options]、[!UICONTROL Campaign Targeting]、[!UICONTROL URL Options]の各タブの設定を指定してください。 「[!UICONTROL Additional Campaign Information]」タブで、オプションで「**[!UICONTROL Negative Keywords]**」と入力し、「**[!UICONTROL Negative Websites]**」と入力するか、**[!UICONTROL Campaign Tracking]** オプションを上書きします。
 
@@ -45,7 +45,7 @@ ht-degree: 0%
 
    1. 画像、ロゴ、オプションの[!DNL YouTube]動画など、最初のアセットグループの設定を指定します。 画像やロゴをアップロードしたり、[!UICONTROL Asset Library]から選択したりできます。ビデオの場合は、URLを入力したり、[!UICONTROL Asset Library]からビデオを選択したりできます。
 
-      要件と仕様については、[&#x200B; アセットグループ設定の説明](/help/search-social-commerce/manage/campaigns/campaign-settings-google.md)を参照してください。
+      要件と仕様については、[ アセットグループ設定の説明](/help/search-social-commerce/manage/campaigns/campaign-settings-google.md)を参照してください。
 
    1. 必要に応じてアセットグループを追加します。
 
@@ -55,9 +55,9 @@ ht-degree: 0%
 
 ## ベストプラクティス
 
-* 製品カテゴリやサービスの種類など、共通のテーマを中心に各アセットグループを整理します。 同じグループのアセットを組み合わせて広告を作成することもできるので、それらが一緒に動作することを確認します。 より多くの広告フォーマットやインベントリに対応するために、高品質なテキスト、画像、動画のアセットを幅広く提供します。 [!DNL Google Ads]のヘルプ「[&#x200B; アセットグループの仕組み](https://support.google.com/google-ads/answer/10724748?hl=en)」を参照してください。
+* 製品カテゴリやサービスの種類など、共通のテーマを中心に各アセットグループを整理します。 同じグループのアセットを組み合わせて広告を作成することもできるので、それらが一緒に動作することを確認します。 より多くの広告フォーマットやインベントリに対応するために、高品質なテキスト、画像、動画のアセットを幅広く提供します。 [!DNL Google Ads]のヘルプ「[ アセットグループの仕組み](https://support.google.com/google-ads/answer/10724748?hl=en)」を参照してください。
 
-* 新しいキャンペーンを少なくとも6週間実行して、[!DNL Google Ads]人にマシンラーニングでデータを収集し、結果を評価する前にパフォーマンスを最適化する時間を提供します。 この最初の学習期間中は、予算、入札戦略、キャンペーン状況の頻繁な変更を避けます。 [!DNL Google Ads]のヘルプ「[すべてのビジネスタイプのPerformance Max キャンペーンの最適化のヒント &#x200B;](https://support.google.com/google-ads/answer/11385582?hl=en)」を参照してください。
+* 新しいキャンペーンを少なくとも6週間実行して、[!DNL Google Ads]人にマシンラーニングでデータを収集し、結果を評価する前にパフォーマンスを最適化する時間を提供します。 この最初の学習期間中は、予算、入札戦略、キャンペーン状況の頻繁な変更を避けます。 [!DNL Google Ads]のヘルプ「[すべてのビジネスタイプのPerformance Max キャンペーンの最適化のヒント ](https://support.google.com/google-ads/answer/11385582?hl=en)」を参照してください。
 
 ## 検索キャンペーンとのインタラクション
 
@@ -75,4 +75,4 @@ Performance maxのキャンペーンは、キーワードベースの検索キ�
 
 ## [!DNL Google Ads]の旅行目標のパフォーマンスの最大値
 
-[!DNL Google Ads]では、ホテルが広告チャネル全体で予約を促進できるよう、旅行目標のパフォーマンスの最大値も提供しています。 プロパティに特化したアセットグループを使用して、ホテルデータから画像、見出し、説明、URLを提案できます。 [!DNL Google Ads]でプロパティ リストを作成するか、既存の[!DNL Hotel Center] アカウントをリンクし、プロパティ固有のレポートを使用して各ホテルのパフォーマンスを評価できます。 [!DNL Google Ads]内で直接旅行目標キャンペーンを設定します。 プロパティ固有の設定とレポートについては、[!DNL Google Ads]のヘルプ「[旅行の目標に関するパフォーマンスの最大値](https://support.google.com/google-ads/answer/12200336?hl=en)」および「[旅行の目標に関するオンボーディング &#x200B;](https://support.google.com/google-ads/answer/12415140?hl=en)」を参照してください。
+[!DNL Google Ads]では、ホテルが広告チャネル全体で予約を促進できるよう、旅行目標のパフォーマンスの最大値も提供しています。 プロパティに特化したアセットグループを使用して、ホテルデータから画像、見出し、説明、URLを提案できます。 [!DNL Google Ads]でプロパティ リストを作成するか、既存の[!DNL Hotel Center] アカウントをリンクし、プロパティ固有のレポートを使用して各ホテルのパフォーマンスを評価できます。 [!DNL Google Ads]内で直接旅行目標キャンペーンを設定します。 プロパティ固有の設定とレポートについては、[!DNL Google Ads]のヘルプ「[旅行の目標に関するパフォーマンスの最大値](https://support.google.com/google-ads/answer/12200336?hl=en)」および「[旅行の目標に関するオンボーディング ](https://support.google.com/google-ads/answer/12415140?hl=en)」を参照してください。
